@@ -1,0 +1,99 @@
+context canceled
+pod awal: ueransim-gnb-ues-5f567f5864-bmp9w
+[1/30] restart pod ueransim-gnb-ues-5f567f5864-bmp9w ...
+    imsi 999700000000001: reg=176.0ms pdu=355.0ms total=531.0ms
+    imsi 999700000000002: reg=155.0ms pdu=524.0ms total=679.0ms
+[2/30] restart pod ueransim-gnb-ues-5f567f5864-ss8gg ...
+    imsi 999700000000002: reg=59.0ms pdu=249.0ms total=308.0ms
+    imsi 999700000000001: reg=480.0ms pdu=272.0ms total=752.0ms
+[3/30] restart pod ueransim-gnb-ues-5f567f5864-7vvsj ...
+    imsi 999700000000001: reg=176.0ms pdu=281.0ms total=457.0ms
+    imsi 999700000000002: reg=205.0ms pdu=369.0ms total=574.0ms
+[4/30] restart pod ueransim-gnb-ues-5f567f5864-dqxqf ...
+    imsi 999700000000002: reg=159.0ms pdu=167.0ms total=326.0ms
+    imsi 999700000000001: reg=205.0ms pdu=287.0ms total=492.0ms
+[5/30] restart pod ueransim-gnb-ues-5f567f5864-6z9wd ...
+    imsi 999700000000001: reg=103.0ms pdu=271.0ms total=374.0ms
+    imsi 999700000000002: INCOMPLETE, missing=['t_rrc', 't_reg_ok', 't_pdu_req', 't_pdu_ok']
+[6/30] restart pod ueransim-gnb-ues-5f567f5864-rcwsg ...
+    imsi 999700000000002: reg=345.0ms pdu=343.0ms total=688.0ms
+    imsi 999700000000001: reg=237.0ms pdu=454.0ms total=691.0ms
+[7/30] restart pod ueransim-gnb-ues-5f567f5864-2xpf9 ...
+    imsi 999700000000002: reg=227.0ms pdu=381.0ms total=608.0ms
+    imsi 999700000000001: reg=174.0ms pdu=291.0ms total=465.0ms
+[8/30] restart pod ueransim-gnb-ues-5f567f5864-np269 ...
+    imsi 999700000000002: reg=258.0ms pdu=158.0ms total=416.0ms
+    imsi 999700000000001: reg=288.0ms pdu=312.0ms total=600.0ms
+[9/30] restart pod ueransim-gnb-ues-5f567f5864-rwfg4 ...
+    imsi 999700000000002: reg=500.0ms pdu=143.0ms total=643.0ms
+    imsi 999700000000001: reg=539.0ms pdu=230.0ms total=769.0ms
+[10/30] restart pod ueransim-gnb-ues-5f567f5864-r9ld6 ...
+    imsi 999700000000002: reg=225.0ms pdu=549.0ms total=774.0ms
+    imsi 999700000000001: reg=643.0ms pdu=272.0ms total=915.0ms
+[11/30] restart pod ueransim-gnb-ues-5f567f5864-4pdc8 ...
+    imsi 999700000000002: reg=271.0ms pdu=131.0ms total=402.0ms
+    imsi 999700000000001: reg=325.0ms pdu=224.0ms total=549.0ms
+[12/30] restart pod ueransim-gnb-ues-5f567f5864-pmcmb ...
+    imsi 999700000000002: reg=340.0ms pdu=353.0ms total=694.0ms
+    imsi 999700000000001: reg=583.0ms pdu=363.0ms total=946.0ms
+[13/30] restart pod ueransim-gnb-ues-5f567f5864-llx7q ...
+    imsi 999700000000002: reg=430.0ms pdu=167.0ms total=597.0ms
+    imsi 999700000000001: reg=486.0ms pdu=152.0ms total=638.0ms
+[14/30] restart pod ueransim-gnb-ues-5f567f5864-tv9vc ...
+    imsi 999700000000001: reg=178.0ms pdu=476.0ms total=654.0ms
+    imsi 999700000000002: reg=398.0ms pdu=508.0ms total=906.0ms
+[15/30] restart pod ueransim-gnb-ues-5f567f5864-74wvh ...
+    imsi 999700000000002: reg=202.0ms pdu=455.0ms total=657.0ms
+    imsi 999700000000001: reg=150.0ms pdu=358.0ms total=508.0ms
+[16/30] restart pod ueransim-gnb-ues-5f567f5864-kqbkq ...
+    imsi 999700000000002: reg=364.0ms pdu=144.0ms total=508.0ms
+    imsi 999700000000001: reg=230.0ms pdu=197.0ms total=427.0ms
+[17/30] restart pod ueransim-gnb-ues-5f567f5864-l7mst ...
+    imsi 999700000000002: reg=705.0ms pdu=335.0ms total=1040.0ms
+    imsi 999700000000001: reg=705.0ms pdu=319.0ms total=1024.0ms
+[18/30] restart pod ueransim-gnb-ues-5f567f5864-92k79 ...
+    imsi 999700000000002: reg=340.0ms pdu=560.0ms total=900.0ms
+    imsi 999700000000001: reg=358.0ms pdu=323.0ms total=681.0ms
+[19/30] restart pod ueransim-gnb-ues-5f567f5864-mxg8h ...
+    imsi 999700000000002: reg=154.0ms pdu=368.0ms total=522.0ms
+    imsi 999700000000001: reg=338.0ms pdu=292.0ms total=630.0ms
+[20/30] restart pod ueransim-gnb-ues-5f567f5864-pm47l ...
+    imsi 999700000000001: reg=247.0ms pdu=384.0ms total=631.0ms
+    imsi 999700000000002: reg=640.0ms pdu=700.0ms total=1340.0ms
+[21/30] restart pod ueransim-gnb-ues-5f567f5864-qg8kf ...
+    imsi 999700000000001: reg=321.0ms pdu=172.0ms total=493.0ms
+    imsi 999700000000002: reg=278.0ms pdu=174.0ms total=452.0ms
+[22/30] restart pod ueransim-gnb-ues-5f567f5864-mc9fv ...
+    imsi 999700000000002: reg=313.0ms pdu=138.0ms total=451.0ms
+    imsi 999700000000001: reg=362.0ms pdu=110.0ms total=474.0ms
+[23/30] restart pod ueransim-gnb-ues-5f567f5864-wm2s4 ...
+    imsi 999700000000001: reg=2971.0ms pdu=430.0ms total=3401.0ms
+    imsi 999700000000002: reg=1736.0ms pdu=1322.0ms total=3058.0ms
+[24/30] restart pod ueransim-gnb-ues-5f567f5864-6mw7x ...
+    imsi 999700000000002: reg=573.0ms pdu=329.0ms total=902.0ms
+    imsi 999700000000001: reg=269.0ms pdu=378.0ms total=647.0ms
+[25/30] restart pod ueransim-gnb-ues-5f567f5864-hlj6n ...
+    imsi 999700000000002: reg=238.0ms pdu=315.0ms total=553.0ms
+    imsi 999700000000001: reg=205.0ms pdu=311.0ms total=516.0ms
+[26/30] restart pod ueransim-gnb-ues-5f567f5864-2tcz9 ...
+    imsi 999700000000002: reg=662.0ms pdu=319.0ms total=981.0ms
+    imsi 999700000000001: reg=634.0ms pdu=167.0ms total=801.0ms
+[27/30] restart pod ueransim-gnb-ues-5f567f5864-474s5 ...
+    imsi 999700000000002: reg=407.0ms pdu=222.0ms total=629.0ms
+    imsi 999700000000001: reg=554.0ms pdu=192.0ms total=746.0ms
+[28/30] restart pod ueransim-gnb-ues-5f567f5864-mzjcn ...
+    imsi 999700000000002: reg=226.0ms pdu=128.0ms total=354.0ms
+    imsi 999700000000001: reg=280.0ms pdu=171.0ms total=451.0ms
+[29/30] restart pod ueransim-gnb-ues-5f567f5864-cwwm6 ...
+    imsi 999700000000002: reg=240.0ms pdu=282.0ms total=523.0ms
+    imsi 999700000000001: reg=360.0ms pdu=271.0ms total=631.0ms
+[30/30] restart pod ueransim-gnb-ues-5f567f5864-rpdl8 ...
+    imsi 999700000000002: reg=321.0ms pdu=490.0ms total=811.0ms
+    imsi 999700000000001: reg=530.0ms pdu=258.0ms total=788.0ms
+
+CSV tersimpan: /home/dean/skripsi/results/attach_latency.csv (59 baris)
+
+=== Ringkasan statistik (baseline, no Zero Trust) ===
+reg_latency_ms: n=59 mean=408.10ms p50=321.00ms p95=705.00ms p99=1736.00ms min=59.00ms max=2971.00ms
+pdu_latency_ms: n=59 mean=320.27ms p50=292.00ms p95=549.00ms p99=700.00ms min=110.00ms max=1322.00ms
+total_latency_ms: n=59 mean=728.44ms p50=631.00ms p95=1040.00ms p99=3058.00ms min=308.00ms max=3401.00ms
