@@ -1,3 +1,8 @@
+# Rencana awal: STRICT. Diturunkan ke PERMISSIVE karena Open5GS melakukan SBI
+# discovery berbasis pod IP langsung (bukan nama Service K8s), yang menyebabkan
+# sebagian traffic (mis. SCP->AUSF) lewat Istio PassthroughCluster tanpa mTLS
+# origination -- STRICT menolaknya (filter_chain_not_found). Detail & implikasi
+# di reports/tahap2-mtls.md bagian 3.3 dan 6.
 apiVersion: security.istio.io/v1
 kind: PeerAuthentication
 metadata:
@@ -5,4 +10,4 @@ metadata:
   namespace: open5gs
 spec:
   mtls:
-    mode: STRICT
+    mode: PERMISSIVE
