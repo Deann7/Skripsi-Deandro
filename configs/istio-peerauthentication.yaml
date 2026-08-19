@@ -1,0 +1,8 @@
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata:
+  name: open5gs-strict-mtls
+  namespace: open5gs
+spec:
+  mtls:
+    mode: STRICT
