@@ -33,4 +33,4 @@ Eksperimen awalnya dijalankan di atas VM (6 vCPU/9.5GB). Host dikonfigurasi ulan
 
 ## Status
 
-Tahap 1 (baseline, bare-metal) selesai — lihat [reports/tahap1-baseline.md](reports/tahap1-baseline.md). Tahap 2 (Istio mTLS) sedang dikerjakan.
+Tahap 1 (baseline, bare-metal) dan Tahap 2 (Istio mTLS, mode PERMISSIVE) selesai — lihat [reports/tahap1-baseline.md](reports/tahap1-baseline.md) dan [reports/tahap2-mtls.md](reports/tahap2-mtls.md). Overhead attach total: +193.8% (mean), signifikan secara statistik (Mann-Whitney U, p≈0). Tahap 3 (replikasi ke AKS) berikutnya.
