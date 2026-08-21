@@ -29,4 +29,4 @@ reports/    Laporan tertulis per tahap eksperimen
 
 ## Status
 
-Tahap 1 (baseline, bare-metal) dan Tahap 2 (Istio mTLS, mode PERMISSIVE) selesai — lihat [reports/tahap1-baseline.md](reports/tahap1-baseline.md) dan [reports/tahap2-mtls.md](reports/tahap2-mtls.md). Overhead attach total: +193.8% (mean), signifikan secara statistik (Mann-Whitney U, p≈0). Tahap 3 (replikasi ke AKS) berikutnya.
+Tahap 1 (baseline, bare-metal) dan Tahap 2 (Istio mTLS, mode PERMISSIVE) selesai — lihat [reports/tahap1-baseline.md](reports/tahap1-baseline.md) dan [reports/tahap2-mtls.md](reports/tahap2-mtls.md). Overhead attach total: +193.8% (mean), signifikan secara statistik (Mann-Whitney U, p≈0). Tahap 3 (replikasi ke AKS) berikutnya — rencana & runbook sudah disiapkan di [reports/tahap3-aks-plan.md](reports/tahap3-aks-plan.md), menunggu environment Azure siap.
