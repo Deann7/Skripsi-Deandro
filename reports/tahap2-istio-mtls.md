@@ -1,6 +1,6 @@
 # Rencana & Runbook Tahap 2 — Istio Strict mTLS (on-prem, cluster sama)
 
-Status: **rencana/belum dieksekusi**. Dokumen ini adalah runbook untuk dijalankan langsung di VM k3s (cluster yang sama dengan Tahap 1), supaya perbandingan Tahap 1 vs Tahap 2 apple-to-apple (topologi identik, hanya menambahkan layer mTLS).
+Status: **rencana/belum dieksekusi**. Dokumen ini adalah runbook untuk dijalankan langsung di cluster k3s (host yang sama dengan Tahap 1), supaya perbandingan Tahap 1 vs Tahap 2 apple-to-apple (topologi identik, hanya menambahkan layer mTLS).
 
 ## 1. Tujuan
 
@@ -23,7 +23,7 @@ Pod yang **dikecualikan** dari injection: `mongodb`, `webui`, `upf`, dan seluruh
 
 Untuk **AMF** perlu perhatian khusus: pod yang sama menghadap dua interface (SBI/HTTP2 ke NF lain, dan N2/SCTP ke gNB). Solusinya exclude port N2 (38412) dari intersepsi Envoy lewat annotation, bukan exclude seluruh pod (karena AMF tetap harus ikut mTLS di sisi SBI-nya).
 
-## 3. Langkah Eksekusi (jalankan di VM k3s)
+## 3. Langkah Eksekusi (jalankan di host k3s)
 
 ### 3.1 Install Istio
 
@@ -32,7 +32,7 @@ curl -L https://istio.io/downloadIstio | ISTIO_VERSION=1.24.2 sh -
 cd istio-1.24.2
 export PATH=$PWD/bin:$PATH
 
-# profil "minimal" -> hemat resource, VM cuma 6 vCPU/9.5GB dan sudah dipakai penuh oleh Open5GS + monitoring
+# profil "minimal" -> hemat resource, host dipakai bersama untuk Open5GS + monitoring
 istioctl install --set profile=minimal -y
 ```
 
@@ -115,9 +115,9 @@ Mengacu ke limitasi statistik yang dicatat di [`reports/tahap1-baseline.md`](tah
 - Effect size (mis. Cliff's delta) untuk kuantifikasi besar perbedaan, bukan hanya signifikansi.
 - Overhead resource (CPU/RAM) per pod SBI dibandingkan sebelum/sesudah sidecar injection — sidecar Envoy sendiri menambah baseline resource usage per pod, ini bagian dari trade-off yang diukur, bukan noise.
 
-## 5. Risiko/Catatan untuk VM Resource-Constrained
+## 5. Risiko/Catatan untuk Resource Host
 
-VM Tahap 1 sudah menunjukkan CPU jitter di bawah beban (lihat kendala #10, #13 di `tahap1-baseline.md`) dengan resource 6 vCPU/9.5GB tanpa Istio. Menambah istiod + ~10 sidecar Envoy akan menambah tekanan CPU/RAM lebih lanjut. Ini **diharapkan** secara substantif (memang bagian dari trade-off yang diukur), tapi perlu dibedakan dari confound tak terduga — pantau resource VM (`kubectl top nodes/pods`) sebelum mulai pengukuran untuk memastikan sistem sudah stabil pasca-instalasi Istio (bukan masih dalam masa startup/warm-up).
+Host bisa mengalami tekanan CPU/RAM tambahan saat Istio diinstal di atas beban Open5GS + monitoring yang sudah berjalan. Menambah istiod + ~10 sidecar Envoy akan menambah tekanan CPU/RAM lebih lanjut. Ini **diharapkan** secara substantif (memang bagian dari trade-off yang diukur), tapi perlu dibedakan dari confound tak terduga — pantau resource host (`kubectl top nodes/pods`) sebelum mulai pengukuran untuk memastikan sistem sudah stabil pasca-instalasi Istio (bukan masih dalam masa startup/warm-up).
 
 ## 6. Selanjutnya
 
