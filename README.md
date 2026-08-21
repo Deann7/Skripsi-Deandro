@@ -22,14 +22,10 @@ reports/    Laporan tertulis per tahap eksperimen
 
 ## Stack
 
-- **Orkestrasi**: k3s v1.36.3+k3s1 (single-node control-plane, bare-metal dual boot — sebelumnya VM, lihat catatan di bawah)
+- **Orkestrasi**: k3s v1.36.3+k3s1 (single-node control-plane, bare-metal dual boot)
 - **5G Core**: Open5GS (Helm chart `gradiant/open5gs` v2.2.0, app v2.7.0) — 5G Standalone (SA) only
 - **gNB + UE Simulator**: UERANSIM v3.2.6 (Helm chart `gradiant/ueransim-gnb` v0.2.6), RF-simulation mode
 - **Monitoring**: kube-prometheus-stack (Prometheus + Grafana + kube-state-metrics + node-exporter)
-
-## Catatan Environment
-
-Eksperimen awalnya dijalankan di atas VM (6 vCPU/9.5GB). Host dikonfigurasi ulang menjadi dual boot (k3s bare-metal langsung di OS), sehingga Tahap 1 diulang penuh di environment baru agar seluruh tahap konsisten dijalankan di host yang sama. Lihat [reports/tahap1-baseline.md § 0](reports/tahap1-baseline.md#0-perubahan-environment--migrasi-vm--bare-metal-dual-boot) untuk detail dan [reports/tahap1-baseline-vm-archive.md](reports/tahap1-baseline-vm-archive.md) untuk data VM lama (arsip, tidak dipakai sebagai pembanding aktif).
 
 ## Status
 
