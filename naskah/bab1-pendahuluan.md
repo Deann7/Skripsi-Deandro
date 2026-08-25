@@ -36,9 +36,10 @@ Selaras dengan rumusan masalah, tujuan penelitian ini adalah:
 
 1. Mengukur latensi prosedural (waktu *UE Registration* dan *PDU Session Establishment*) pada 5G Core SBA tanpa dan dengan Zero Trust/mTLS berbasis Istio, pada cluster Kubernetes on-premises dan AKS.
 2. Mengukur overhead utilisasi CPU dan RAM yang ditimbulkan oleh *sidecar* Envoy (Istio) terhadap Network Function 5G Core, pada kedua platform.
-3. Menguji signifikansi statistik dari overhead yang terukur (uji nonparametrik, mengingat karakteristik data — lihat `reports/tahap1-baseline.md` Bagian 6 dan `reports/tahap2-mtls.md` Bagian 5).
-4. Membandingkan besar overhead Zero Trust/mTLS antara platform on-premises dan AKS, untuk mengidentifikasi apakah *trade-off* ini bersifat konsisten lintas platform atau dipengaruhi karakteristik infrastruktur cloud.
-5. Mendokumentasikan tantangan implementasi praktis penerapan Istio mTLS pada arsitektur 5G Core berbasis Open5GS, termasuk keterbatasan yang ditemukan (lihat `reports/tahap2-mtls.md` Bagian 3 dan 6).
+3. Memverifikasi apakah overhead Zero Trust/mTLS pada *control plane* (SBI) berdampak pada throughput *data plane* (N3/N6), mengingat UPF berada di luar cakupan *mesh*.
+4. Menguji signifikansi statistik dari overhead yang terukur (uji nonparametrik, mengingat karakteristik data — lihat `reports/tahap1-baseline.md` Bagian 6 dan `reports/tahap2-mtls.md` Bagian 5).
+5. Membandingkan besar overhead Zero Trust/mTLS antara platform on-premises dan AKS, untuk mengidentifikasi apakah *trade-off* ini bersifat konsisten lintas platform atau dipengaruhi karakteristik infrastruktur cloud.
+6. Mendokumentasikan tantangan implementasi praktis penerapan Istio mTLS pada arsitektur 5G Core berbasis Open5GS, termasuk keterbatasan yang ditemukan (lihat `reports/tahap2-mtls.md` Bagian 3 dan 6).
 
 ## 1.4 Manfaat Penelitian
 
@@ -52,7 +53,7 @@ Selaras dengan rumusan masalah, tujuan penelitian ini adalah:
 2. **Simulasi RAN**: UERANSIM (mode RF-simulation), 2 UE simulasi dengan slice S-NSSAI tunggal (SST=1, SD=0x111111).
 3. **Zero Trust/mTLS**: diimplementasikan menggunakan Istio *service mesh*, dengan cakupan *mesh* dibatasi pada Network Function yang berkomunikasi via SBI (HTTP/2) — UPF, MongoDB, WebUI, dan komponen RAN (gNB/UE) berada di luar cakupan *mesh* karena menggunakan protokol non-HTTP (GTP-U, PFCP, RF-simulation). **Mode PeerAuthentication yang digunakan adalah PERMISSIVE, bukan STRICT** — keterbatasan ini ditemukan bersifat struktural pada arsitektur *service discovery* Open5GS (registrasi NF ke NRF menggunakan pod IP langsung, bukan nama Service Kubernetes) dan didokumentasikan secara eksplisit sebagai bagian dari temuan penelitian, bukan disembunyikan sebagai kegagalan eksperimen (lihat `reports/tahap2-mtls.md` Bagian 3 dan 6).
 4. **Platform**: (a) Kubernetes on-premises *single-node* (k3s, *bare-metal*), (b) Azure Kubernetes Service (AKS) *single-node pool* pada spesifikasi *vCPU*/RAM yang disamakan sedekat mungkin dengan (a) — lihat `reports/tahap3-aks-plan.md` untuk detail keputusan spesifikasi node.
-5. **Metrik evaluasi**: latensi prosedural (waktu Registration, waktu PDU Session Establishment), utilisasi CPU dan RAM per Network Function. **Throughput data-plane tidak termasuk dalam cakupan pengukuran** — penelitian ini berfokus pada *procedural signaling latency* dan overhead resource pada bidang kontrol (*control plane*/SBI), bukan pada kinerja *user-plane* (N3/N6 GTP-U).
+5. **Metrik evaluasi**: latensi prosedural (waktu Registration, waktu PDU Session Establishment), utilisasi CPU dan RAM per Network Function, dan throughput data-plane (via `iperf3` melalui tunnel PDU session UE) sebagai pembanding — untuk memverifikasi apakah overhead Zero Trust pada *control plane* (SBI) merembet ke *user plane* (N3/N6 GTP-U) atau tidak, mengingat UPF sengaja berada di luar cakupan *mesh* Istio (lihat Bagian 1.5 poin 3).
 6. **Batasan teknis**: pengujian dilakukan pada skala laboratorium (2 UE simulasi per platform), bukan pada skala *deployment* produksi. Evaluasi tidak mencakup analisis keamanan siber tingkat lanjut (mis. pengujian penetrasi terhadap *service mesh*), hanya pengukuran overhead performa akibat penerapan mTLS.
 
 ## 1.6 Sistematika Penulisan
