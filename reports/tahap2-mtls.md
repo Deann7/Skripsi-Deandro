@@ -30,6 +30,7 @@ Hanya NF SBI (AMF, AUSF, BSF, NRF, NSSF, PCF, SCP, SMF, UDM, UDR) yang di-inject
 | 3 | **[Kendala utama]** Setelah fix #2, panggilan `POST /nausf-auth/v1/ue-authentications` (AMF→SCP→AUSF) tetap gagal dengan `filter_chain_not_found` di sisi AUSF, walau `istioctl proxy-status` semua SYNCED dan `PeerAuthentication` STRICT ter-apply dengan benar | Open5GS mendaftarkan NF ke NRF menggunakan **pod IP langsung**, bukan nama Service Kubernetes. Saat SCP meneruskan request ke AUSF via pod IP (bukan ClusterIP), Envoy tidak mengenalinya sebagai cluster mesh yang dikenal → traffic jatuh ke `PassthroughCluster` yang **tidak** meng-origin-kan mTLS. Sisi AUSF (STRICT, hanya menerima mTLS) menolak koneksi plaintext ini → connection reset | Turunkan `PeerAuthentication` dari STRICT ke **PERMISSIVE** (lihat Bagian 6 untuk implikasi) |
 | 4 | Setelah fix #3, Registration berhasil tapi **PDU Session Establishment** gagal terus (`HTTP response error [403]` dari NSSF, `Cannot find NSI by S-NSSAI[SST:1 SD:0x111111]`) | Config `nssf.config.nsiList` di chart Helm hanya mendefinisikan `sst: 1` tanpa `sd` — pola bug yang sama seperti kesalahan konfigurasi S-NSSAI pada umumnya di chart Open5GS (lihat juga bug OP key di [`tahap1-baseline.md`](tahap1-baseline.md#3-kendala-teknis--resolusi)), kali ini pada sisi NSSF (bukan AMF) | Patch ConfigMap `open5gs-nssf` menambahkan `sd: "0x111111"` pada entri `nsi`, restart NSSF |
 | 5 | Setelah fix #4, error berubah jadi `HTTP response error [400]`, SCP log: `(NF discover) No NF-Instance [nnssf-nsselection:AMF]` | AMF/SCP masih menyimpan cache **NF instance ID lama** milik NSSF (dari sebelum NSSF di-restart untuk fix #4) — NRF sudah tidak mengenali ID lama tsb, tapi AMF terus query dengan ID stale itu | Restart AMF untuk memaksa re-discovery NSSF yang fresh (diikuti restart gNB lagi, lihat kendala #1) |
+| 6 | Saat toggle mesh on/off berulang (untuk pengukuran baseline vs mTLS di sesi yang sama), UDR dan PCF sesekali gagal connect ke MongoDB tepat saat startup (`Failed to connect to server [mongodb://open5gs-mongodb/open5gs]`) — Kubernetes otomatis me-restart pod tsb dan berhasil pada percobaan kedua, tapi pod mendapat **IP baru**. NF lain yang sudah lebih dulu selesai restart (AMF/AUSF/SCP/UDM) masih menyimpan cache IP UDR/PCF yang **lama** dari NRF-discovery sebelumnya → semua request yang butuh UDR/PCF (termasuk `Nudm_UEAuthentication` via rantai AUSF→UDM→UDR) hang 10 detik (timeout Envoy) lalu gagal, `Registration failed [PAYLOAD_NOT_FORWARDED]` | Race timing MongoDB readiness saat banyak pod restart bersamaan — UDR/PCF start lebih cepat dari yang lain secara kebetulan, gagal connect DB, restart, dan telat "kembali" ke kondisi siap dibanding NF lain yang sudah mulai discovery lebih dulu | Setelah rollout restart massal, **cek `restartCount` semua pod** sebelum lanjut — kalau ada yang > 0, restart proaktif NF-NF yang bergantung padanya (mis. AMF, AUSF, SCP, UDM kalau UDR/PCF yang crash) untuk memaksa re-discovery IP baru. Tunggu minimal 60-120 detik pasca-restart massal sebelum uji attach |
 
 Setelah kelima fix di atas, attach cycle (Registration + PDU Session Establishment) berjalan stabil dan konsisten pada pengujian berulang.
 
@@ -68,22 +69,37 @@ Detail penuh (p95/p99/min/max):
 
 U=0 menunjukkan **separasi sempurna** — setiap sampel Tahap 2 lebih besar dari setiap sampel Tahap 1 untuk ketiga metrik. Perbedaan sangat signifikan secara statistik (p≈0) dengan effect size maksimum (r=1.0), bukan kebetulan/noise pengukuran.
 
-## 5.1 Resource Usage (CPU/RAM) — Kondisi mTLS
+## 5.1 Resource Usage (CPU/RAM) — Baseline vs mTLS
 
-**Status: hanya kondisi mTLS yang sudah terukur.** Baseline tanpa Istio (untuk pembanding langsung) belum diukur ulang — data historis dari sesi pengukuran awal hilang karena Prometheus sebelumnya memakai ephemeral storage (sudah diperbaiki dengan menambahkan PVC 10Gi + retensi 15 hari, lihat catatan di bawah). Bagian ini akan dilengkapi baseline pada sesi berikutnya.
+Diukur via query langsung ke Prometheus HTTP API (`container_cpu_usage_seconds_total`, `container_memory_working_set_bytes`), rata-rata selama window ±41-50 detik yang tumpang tindih dengan 10 iterasi siklus attach (representatif dari beban kerja normal). PVC 10Gi + retensi 15 hari sudah ditambahkan ke Prometheus (lihat catatan infrastruktur di bawah) sebelum pengukuran ini diambil, sehingga data persisten.
 
-Diukur via query langsung ke Prometheus HTTP API (`container_cpu_usage_seconds_total`, `container_memory_working_set_bytes`), rata-rata selama window ±50 detik yang tumpang tindih dengan 10 iterasi siklus attach (representatif dari beban kerja normal).
+| Kondisi | CPU total 10 NF SBI (millicore) | RAM total 10 NF SBI (MiB) |
+|---|---|---|
+| Tanpa Zero Trust (baseline) | 12.54 | 96.83 |
+| Dengan mTLS (app + sidecar) | 48.08 (app: 9.83, sidecar: 38.25) | 495.62 (app: 142.03, sidecar: 353.59) |
+| **Overhead** | **+283.6%** | **+411.8%** |
 
-| Komponen | CPU app-only (millicore) | CPU istio-proxy (millicore) | RAM app-only (MiB) | RAM istio-proxy (MiB) |
+Rincian per-NF/per-container tersimpan di [`results/resource_usage_no-zt.json`](../results/resource_usage_no-zt.json) dan [`results/resource_usage_mtls.json`](../results/resource_usage_mtls.json) (raw Prometheus API response, termasuk breakdown app-only vs `istio-proxy`).
+
+**Temuan kunci**: sidecar Envoy (`istio-proxy`) secara individual mengonsumsi resource **lebih besar** daripada proses NF Open5GS yang diamankannya (sidecar/app CPU 3.67×, RAM 3.32× — dihitung dari kondisi mTLS saja), dan dibandingkan terhadap kondisi tanpa Zero Trust sama sekali, total resource footprint 10 NF SBI naik **+283.6% CPU** dan **+411.8% RAM**. NF Open5GS memang ringan (C-based, single-purpose), sementara Envoy adalah proxy serba-guna dengan baseline memory footprint tetap terlepas dari besar-kecilnya beban NF yang diproksikannya. Temuan ini konsisten arah dengan Bremler-Barr et al. (2024) yang mendapati Istio memakai CPU 2–3× lebih besar dibanding service mesh lain (lihat [`literature/slr-kajian-literatur.md`](../literature/slr-kajian-literatur.md), entri No. 4).
+
+**Catatan infrastruktur**: Prometheus awalnya berjalan tanpa PersistentVolumeClaim (ephemeral/emptyDir), sehingga data historis dari sesi pengukuran pertama (kondisi mTLS) sempat hilang saat pod Prometheus restart akibat insiden sertifikat k3s kedaluwarsa (host idle beberapa hari). Sudah diperbaiki via `helm upgrade` menambahkan `storageSpec` dengan PVC 10Gi (`local-path` storage class) dan retensi 15 hari.
+
+**Catatan validitas pengukuran baseline**: percobaan pengukuran baseline pertama menghasilkan angka CPU SCP anomali (251.70 millicore, ~25× lipat dari kondisi normal) karena diambil saat sistem masih dalam kondisi gagal registrasi (`PAYLOAD_NOT_FORWARDED`) akibat cache NF endpoint basi pasca-restart massal (lihat root cause di bawah). Data tersebut dibuang dan pengukuran diulang setelah sistem dikonfirmasi stabil (2× siklus attach berhasil berturut-turut) — angka pada tabel di atas adalah hasil pengukuran ulang yang valid.
+
+## 5.2 Throughput Data-Plane
+
+Diukur via `iperf3` dari UE (bound ke interface `uesimtun0`) ke server iperf3 di namespace `open5gs`, 10 iterasi × 10 detik per kondisi.
+
+| Kondisi | n | mean received (Mbps) | min | max |
 |---|---|---|---|---|
-| **Total 10 NF SBI** | **11.60** | **42.52** | **118.11** | **392.31** |
-| Rasio sidecar/app | — | **3.67×** | — | **3.32×** |
+| Tanpa Zero Trust | 9 | 307.04 | 302.95 | 315.75 |
+| Dengan mTLS | 10 | 306.80 | 302.45 | 313.34 |
+| **Selisih** | | **-0.24 Mbps (-0.08%)** | | |
 
-Rincian per-NF tersimpan di [`results/cpu_usage_tahap2.json`](../results/cpu_usage_tahap2.json) dan [`results/mem_usage_tahap2.json`](../results/mem_usage_tahap2.json) (raw Prometheus API response).
+Data mentah: [`results/throughput_no-zt.csv`](../results/throughput_no-zt.csv), [`results/throughput_mtls.csv`](../results/throughput_mtls.csv).
 
-**Temuan kunci**: sidecar Envoy (`istio-proxy`) secara individual mengonsumsi resource **lebih besar** daripada proses NF Open5GS yang diamankannya — pada beberapa NF (mis. BSF: app 5.79 MiB vs sidecar 32.12 MiB, hampir 5.5×) selisihnya sangat mencolok karena NF Open5GS memang ringan (C-based, single-purpose), sementara Envoy adalah proxy serba-guna dengan baseline memory footprint tetap terlepas dari besar-kecilnya beban NF yang diproksikannya. Temuan ini konsisten arah dengan Bremler-Barr et al. (2024) yang mendapati Istio memakai CPU 2–3× lebih besar dibanding service mesh lain (lihat [`literature/slr-kajian-literatur.md`](../literature/slr-kajian-literatur.md), entri No. 4) — di sini perbandingannya terhadap NF itu sendiri (bukan mesh lain), dan rasio yang didapat (3.3–3.7×) berada di kisaran yang sama.
-
-**Catatan infrastruktur**: Prometheus awalnya berjalan tanpa PersistentVolumeClaim (ephemeral/emptyDir), sehingga seluruh data historis hilang saat pod Prometheus restart akibat insiden sertifikat k3s kedaluwarsa (host idle beberapa hari). Sudah diperbaiki via `helm upgrade` menambahkan `storageSpec` dengan PVC 10Gi (`local-path` storage class) dan retensi 15 hari, supaya kejadian serupa tidak mengulang kehilangan data pada Tahap 3/4.
+**Temuan kunci — mengonfirmasi hipotesis desain mesh**: throughput data-plane **praktis tidak terpengaruh** oleh penerapan mTLS (selisih -0.08%, dalam rentang noise pengukuran). Ini sesuai ekspektasi arsitektural: UPF (yang menangani trafik data-plane N3/N6, termasuk jalur yang dilewati iperf3 di eksperimen ini) sengaja **tidak** dimasukkan ke dalam cakupan *mesh* Istio (lihat Bagian 3.1) karena menggunakan protokol non-HTTP (GTP-U). Overhead Zero Trust/mTLS yang signifikan (Bagian 5.1) murni terjadi pada *control plane* (SBI), tidak merembet ke *user plane*. Temuan ini penting untuk pembahasan skripsi: klaim "overhead Zero Trust" harus dibatasi eksplisit pada control-plane signaling, bukan pada kualitas layanan data pengguna.
 
 ## 6. Catatan & Limitasi Penting
 
