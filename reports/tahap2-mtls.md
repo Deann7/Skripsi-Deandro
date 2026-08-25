@@ -68,6 +68,23 @@ Detail penuh (p95/p99/min/max):
 
 U=0 menunjukkan **separasi sempurna** — setiap sampel Tahap 2 lebih besar dari setiap sampel Tahap 1 untuk ketiga metrik. Perbedaan sangat signifikan secara statistik (p≈0) dengan effect size maksimum (r=1.0), bukan kebetulan/noise pengukuran.
 
+## 5.1 Resource Usage (CPU/RAM) — Kondisi mTLS
+
+**Status: hanya kondisi mTLS yang sudah terukur.** Baseline tanpa Istio (untuk pembanding langsung) belum diukur ulang — data historis dari sesi pengukuran awal hilang karena Prometheus sebelumnya memakai ephemeral storage (sudah diperbaiki dengan menambahkan PVC 10Gi + retensi 15 hari, lihat catatan di bawah). Bagian ini akan dilengkapi baseline pada sesi berikutnya.
+
+Diukur via query langsung ke Prometheus HTTP API (`container_cpu_usage_seconds_total`, `container_memory_working_set_bytes`), rata-rata selama window ±50 detik yang tumpang tindih dengan 10 iterasi siklus attach (representatif dari beban kerja normal).
+
+| Komponen | CPU app-only (millicore) | CPU istio-proxy (millicore) | RAM app-only (MiB) | RAM istio-proxy (MiB) |
+|---|---|---|---|---|
+| **Total 10 NF SBI** | **11.60** | **42.52** | **118.11** | **392.31** |
+| Rasio sidecar/app | — | **3.67×** | — | **3.32×** |
+
+Rincian per-NF tersimpan di [`results/cpu_usage_tahap2.json`](../results/cpu_usage_tahap2.json) dan [`results/mem_usage_tahap2.json`](../results/mem_usage_tahap2.json) (raw Prometheus API response).
+
+**Temuan kunci**: sidecar Envoy (`istio-proxy`) secara individual mengonsumsi resource **lebih besar** daripada proses NF Open5GS yang diamankannya — pada beberapa NF (mis. BSF: app 5.79 MiB vs sidecar 32.12 MiB, hampir 5.5×) selisihnya sangat mencolok karena NF Open5GS memang ringan (C-based, single-purpose), sementara Envoy adalah proxy serba-guna dengan baseline memory footprint tetap terlepas dari besar-kecilnya beban NF yang diproksikannya. Temuan ini konsisten arah dengan Bremler-Barr et al. (2024) yang mendapati Istio memakai CPU 2–3× lebih besar dibanding service mesh lain (lihat [`literature/slr-kajian-literatur.md`](../literature/slr-kajian-literatur.md), entri No. 4) — di sini perbandingannya terhadap NF itu sendiri (bukan mesh lain), dan rasio yang didapat (3.3–3.7×) berada di kisaran yang sama.
+
+**Catatan infrastruktur**: Prometheus awalnya berjalan tanpa PersistentVolumeClaim (ephemeral/emptyDir), sehingga seluruh data historis hilang saat pod Prometheus restart akibat insiden sertifikat k3s kedaluwarsa (host idle beberapa hari). Sudah diperbaiki via `helm upgrade` menambahkan `storageSpec` dengan PVC 10Gi (`local-path` storage class) dan retensi 15 hari, supaya kejadian serupa tidak mengulang kehilangan data pada Tahap 3/4.
+
 ## 6. Catatan & Limitasi Penting
 
 - **mTLS coverage tidak 100% — ini temuan substantif, bukan sekadar keterbatasan teknis.** Karena PeerAuthentication diturunkan ke PERMISSIVE (kendala #3), dan karena Open5GS melakukan SBI discovery berbasis **pod IP langsung** (bukan nama Service K8s), sebagian jalur komunikasi NF-ke-NF — termasuk jalur kritis **AMF→SCP→AUSF untuk autentikasi UE** (`POST /nausf-auth/v1/ue-authentications`) — terverifikasi tetap berjalan sebagai **plaintext melalui `PassthroughCluster`**, bukan benar-benar terenkripsi mTLS, walau tetap melewati sidecar Envoy. Ini diverifikasi langsung dari access log Envoy (`istio-proxy`) pada saat pengujian: koneksi SCP→AUSF konsisten muncul dengan tag `PassthroughCluster ... allow_any`, bukan `outbound|7777||open5gs-ausf-sbi...` (cluster bernama yang berarti mTLS-terkelola). Sebaliknya, traffic yang dialamatkan lewat nama Service K8s (mis. NF→NRF) berhasil ter-mTLS dengan benar (cluster bernama, "default" TLS transport socket).
