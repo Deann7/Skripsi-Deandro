@@ -1,0 +1,26 @@
+sequenceDiagram
+    participant UE
+    participant gNB
+    participant AMF
+    participant AUSF
+    participant UDM
+    participant SMF
+    participant UPF
+
+    UE->>gNB: 1. RRC Setup Request
+    gNB->>AMF: 2. Registration Request (NAS)
+    AMF->>AUSF: 3. Nausf_UEAuthentication
+    AUSF->>UDM: 4. Get Auth Vector
+    UDM-->>AUSF: 5. Auth Vector Response
+    AUSF-->>AMF: 6. 5G-AKA Confirmation
+    AMF->>UE: 7. Authentication Request/Response (5G-AKA)
+    AMF->>UE: 8. Registration Accept
+    Note over UE,AMF: reg_latency_ms
+
+    UE->>AMF: 9. PDU Session Establishment Request
+    AMF->>SMF: 10. Nsmf_PDUSession_CreateSMContext
+    SMF->>UPF: 11. N4 Session Establishment (PFCP)
+    UPF-->>SMF: 12. N4 Session Response
+    SMF-->>AMF: 13. N1N2MessageTransfer
+    AMF->>UE: 14. PDU Session Establishment Accept
+    Note over UE,AMF: pdu_latency_ms

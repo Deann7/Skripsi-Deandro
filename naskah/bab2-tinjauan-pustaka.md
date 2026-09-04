@@ -1,8 +1,10 @@
 # BAB 2 TINJAUAN PUSTAKA
 
-*Draft — mengikuti sistematika UI. Sumber utama: `literature/slr-kajian-literatur.md` (SLR 16 sumber, PRISMA). Status: draft awal, perlu direview pembimbing. Nomor sitasi [1]-[16] mengikuti nomor pada matriks literatur SLR; [17] ke atas adalah rujukan standar/fondasi tambahan yang perlu diverifikasi format sitasi persisnya sebelum final (3GPP, NIST, dokumentasi resmi).*
+*Draft — mengikuti sistematika UI. Sumber utama: `Referensi/Data-Skripsi-main/SLR-ZeroTrust-5G-AKS/SLR-Dokumentasi-Gap-Analysis.md` (kajian literatur 16 sumber inti + tambahan, mengikuti alur PRISMA; berkas PDF sumber tersedia di `Referensi/Data-Skripsi-main/SLR-ZeroTrust-5G-AKS/papers/`). Status: draft awal, perlu direview pembimbing. Nomor sitasi [1]-[16] mengikuti nomor pada matriks literatur SLR; [17] ke atas adalah rujukan standar/fondasi dan sumber tambahan yang ditemukan setelah SLR awal — seluruh nomor akan disatukan dan diurutkan ulang saat Daftar Pustaka final disusun.*
 
-Bab ini memaparkan landasan teoretis dan kajian pustaka yang menjadi fondasi penelitian trade-off kinerja dan keamanan Zero Trust berbasis mTLS pada 5G Core Service-Based Architecture. Pembahasan diorganisasikan ke dalam tiga bagian utama. Pertama, Sub-bab 2.1 menguraikan landasan teori yang mencakup arsitektur 5G Core, prosedur signaling utama, konsep Zero Trust Architecture, mutual TLS, *service mesh* Istio, serta perbedaan platform Kubernetes on-premises dan *managed cloud*. Kedua, Sub-bab 2.2 menyajikan kajian pustaka sistematis (*systematic literature review*, SLR) terhadap 16 sumber yang relevan dengan topik penelitian. Ketiga, Sub-bab 2.3 memetakan posisi penelitian ini terhadap literatur yang ditemukan, sekaligus mengidentifikasi kesenjangan penelitian yang menjadi justifikasi kontribusi karya ini.
+Bab ini memaparkan landasan teoretis dan kajian pustaka yang menjadi fondasi penelitian trade-off kinerja dan keamanan Zero Trust berbasis mTLS pada 5G Core Service-Based Architecture. Pembahasan diorganisasikan ke dalam tiga bagian utama. Pertama, Sub-bab 2.1 menguraikan landasan teori yang mencakup arsitektur 5G Core, prosedur signaling utama, konsep Zero Trust Architecture, mutual TLS, *service mesh* Istio, serta perbedaan platform Kubernetes on-premises dan *managed cloud*. Kedua, Sub-bab 2.2 menyajikan kajian pustaka sistematis terhadap sumber-sumber yang relevan dengan topik penelitian. Ketiga, Sub-bab 2.3 memetakan posisi penelitian ini terhadap literatur yang ditemukan, sekaligus mengidentifikasi kesenjangan penelitian yang menjadi justifikasi kontribusi karya ini.
+
+**Catatan keterbatasan metodologi**: pencarian literatur pada Sub-bab 2.2 dilakukan melalui penelusuran bertahap di sumber terbuka (termasuk arXiv) dan belum melalui akses langsung ke basis data akademik berlangganan seperti Scopus, Web of Science, atau IEEE Xplore. Kajian ini karena itu diperlakukan sebagai kajian literatur pendahuluan (*preliminary scoping review*) yang memadai untuk justifikasi kesenjangan penelitian pada tahap skripsi ini, bukan tinjauan sistematis (SLR) penuh untuk keperluan publikasi jurnal. Seluruh berkas PDF sumber yang dikutip telah diperoleh dan dapat diverifikasi langsung (lihat `Referensi/Data-Skripsi-main/SLR-ZeroTrust-5G-AKS/papers/`).
 
 ---
 
@@ -46,16 +48,17 @@ Dua prosedur signaling yang menjadi metrik utama penelitian ini didefinisikan ol
 - **Registration Procedure**: prosedur di mana UE mendaftarkan dirinya ke jaringan melalui AMF. Melibatkan pertukaran pesan NAS (*Non-Access Stratum*) antara UE dan AMF, serta pemanggilan berantai AMF→AUSF (autentikasi 5G-AKA), AUSF→UDM (pengambilan *authentication vector*), AMF→UDM (registrasi konteks), dan AMF→NSSF (validasi *slice*). Prosedur ini menghasilkan konteks UE yang valid di jaringan (status *registered*).
 - **PDU Session Establishment Procedure**: prosedur pembentukan sesi data setelah registrasi berhasil. AMF meneruskan permintaan ke SMF, SMF berinteraksi dengan PCF (kebijakan) dan UPF (via protokol PFCP pada N4) untuk membentuk *tunnel* data, menghasilkan alokasi alamat IP dan aktivasi *user plane*.
 
-**[Gambar 2.2 — Diagram Sekuens Registration dan PDU Session Establishment]**
-*Saran isi: sequence diagram (UE — gNB — AMF — AUSF — UDM — SMF — UPF sebagai lifeline vertikal) yang menunjukkan urutan pesan utama: Registration Request → Authentication Request/Response (5G-AKA) → Registration Accept, dilanjutkan PDU Session Establishment Request → N4 Session Establishment (SMF-UPF) → PDU Session Establishment Accept. Beri highlight/anotasi pada titik mana saja pengukuran `reg_latency_ms` dan `pdu_latency_ms` diambil (lihat `scripts/measure_attach_latency.py`) — ini akan langsung menjustifikasi definisi metrik di Bab 3.*
+![Gambar 2.2 — Diagram Sekuens Registration dan PDU Session Establishment](figures/gambar-2.2-sequence.png)
 
-Kedua prosedur ini dipilih sebagai metrik utama karena (a) merupakan prosedur yang paling sering terjadi secara operasional (setiap kali UE menyambung ulang ke jaringan), (b) sensitif terhadap latensi dari perspektif pengalaman pengguna, dan (c) merupakan metrik yang sama persis digunakan oleh Kulkarni (2025) [15], studi rujukan utama penelitian ini (lihat Bagian 2.2.6), sehingga hasil dapat diperbandingkan secara metodologis.
+Gambar 2.2 menunjukkan urutan pesan utama pada kedua prosedur, dari `RRC Setup Request` hingga `Registration Accept` (rentang pengukuran `reg_latency_ms`), dilanjutkan `PDU Session Establishment Request` hingga `PDU Session Establishment Accept` (rentang pengukuran `pdu_latency_ms`) — definisi ini identik dengan yang diimplementasikan pada `scripts/measure_attach_latency.py` dan dijustifikasi lebih lanjut pada Bab 3.
+
+Kedua prosedur ini dipilih sebagai metrik utama karena (a) merupakan prosedur yang paling sering terjadi secara operasional (setiap kali UE menyambung ulang ke jaringan), (b) sensitif terhadap latensi dari perspektif pengalaman pengguna, dan (c) merupakan metrik yang sama persis digunakan oleh Kulkarni & Fahmy [20][15], kelompok riset rujukan utama penelitian ini (lihat Bagian 2.2.6), sehingga hasil dapat diperbandingkan secara metodologis.
 
 ### 2.1.4 Zero Trust Architecture (ZTA)
 
 Zero Trust Architecture adalah paradigma keamanan yang berangkat dari prinsip "*never trust, always verify*" — tidak ada entitas, baik di dalam maupun di luar batas jaringan tradisional, yang dipercaya secara *default* [19]. Ini adalah pergeseran dari model keamanan *perimeter-based* konvensional, yang mengasumsikan bahwa trafik di dalam batas jaringan (mis. dalam satu *data center* atau *cluster* yang sama) secara inheren aman. Kerangka acuan formal yang paling banyak dirujuk untuk ZTA adalah NIST Special Publication 800-207 [19], yang menetapkan prinsip inti: setiap permintaan akses harus diautentikasi dan diotorisasi secara eksplisit, tanpa memandang lokasi jaringan asal permintaan tersebut.
 
-Dalam konteks 5G Core, penerapan ZTA relevan karena SBA memperluas permukaan serangan (*attack surface*) dibanding arsitektur generasi sebelumnya — komunikasi antar-NF yang berbasis HTTP generik, jika tidak diamankan, berpotensi disusupi jika satu NF (atau *pod* yang menjalankannya) berhasil dikompromikan, memungkinkan *lateral movement* penyerang ke NF lain yang secara implisit dipercaya. 3GPP TS 33.501 [18] mensyaratkan proteksi *mutual authentication* dan enkripsi pada SBI sebagai bagian dari kerangka keamanan 5G Core.
+Dalam konteks 5G Core, penerapan ZTA relevan karena SBA memperluas permukaan serangan (*attack surface*) dibanding arsitektur generasi sebelumnya — komunikasi antar-NF yang berbasis HTTP generik, jika tidak diamankan, berpotensi disusupi jika satu NF (atau *pod* yang menjalankannya) berhasil dikompromikan, memungkinkan *lateral movement* penyerang ke NF lain yang secara implisit dipercaya. 3GPP TS 33.501 [25] mensyaratkan proteksi *mutual authentication* dan enkripsi pada SBI sebagai bagian dari kerangka keamanan 5G Core.
 
 ### 2.1.5 Mutual TLS (mTLS)
 
@@ -69,8 +72,9 @@ Konsekuensi performa dari mTLS berasal dari dua sumber utama: (1) **overhead kom
 
 **Istio** adalah salah satu implementasi *service mesh* paling banyak diadopsi di ekosistem Kubernetes [3][4]. Komponen kontrolnya (`istiod`) mengelola *lifecycle* sertifikat untuk setiap *sidecar* Envoy dan mendistribusikan kebijakan keamanan, termasuk **`PeerAuthentication`** — sumber daya (*Custom Resource*) yang menentukan apakah trafik antar-*pod* wajib mTLS (**mode `STRICT`**) atau boleh menerima trafik plaintext maupun mTLS (**mode `PERMISSIVE`**). Studi benchmark oleh Bremler-Barr et al. (2024) [4] mendapati bahwa Istio mengonsumsi CPU 2–3× lebih besar dibanding *service mesh* generik lain (Linkerd, Kuma, Consul) pada beban kerja yang setara, namun mTLS itu sendiri (dibandingkan mode tanpa enkripsi pada mesh yang sama) tidak signifikan menambah latensi — overhead utamanya berasal dari pemrosesan proksi itu sendiri, bukan murni dari operasi kriptografi.
 
-**[Gambar 2.3 — Pola Sidecar Proxy pada Service Mesh Istio]**
-*Saran isi: dua Pod Kubernetes berdampingan (mis. Pod AMF dan Pod AUSF), masing-masing berisi dua kotak container: container aplikasi NF (mis. `open5gs-amf`) dan container `istio-proxy` (Envoy) di sampingnya. Gambar panah trafik: NF app → (localhost, plaintext) → Envoy lokal → (mTLS terenkripsi, garis putus-putus/gembok) → Envoy pod tujuan → (localhost, plaintext) → NF app tujuan. Ini adalah diagram paling penting di BAB 2 karena langsung menjelaskan mekanisme yang diuji di seluruh skripsi.*
+![Gambar 2.3 — Pola Sidecar Proxy pada Service Mesh Istio](figures/gambar-2.3-sidecar.png)
+
+Gambar 2.3 mengilustrasikan mekanisme yang diuji di seluruh skripsi ini: aplikasi NF berkomunikasi dengan sidecar Envoy lokal secara plaintext (dalam batas Pod, via localhost), sementara komunikasi antar-sidecar lintas Pod dienkripsi mTLS secara transparan tanpa modifikasi kode aplikasi NF.
 
 ### 2.1.7 Kubernetes On-Premises vs Managed Cloud (Azure Kubernetes Service)
 
@@ -85,7 +89,7 @@ Perbedaan mendasar antara kedua model ini yang berpotensi memengaruhi hasil peng
 
 ## 2.2 Studi Pustaka Penelitian Sejenis
 
-Sub-bab ini menyajikan hasil kajian literatur sistematis (SLR) yang dilakukan mengikuti kerangka PRISMA, menghasilkan 16 sumber relevan setelah proses penyaringan dari 36 kandidat awal (metodologi pencarian lengkap tersedia di `literature/slr-kajian-literatur.md`). Studi-studi ini dikelompokkan ke dalam lima tema untuk memudahkan pemetaan terhadap penelitian ini.
+Sub-bab ini menyajikan hasil kajian literatur sistematis (SLR) yang dilakukan mengikuti kerangka PRISMA, menghasilkan 16 sumber relevan setelah proses penyaringan dari 36 kandidat awal (metodologi pencarian lengkap tersedia di `Referensi/Data-Skripsi-main/SLR-ZeroTrust-5G-AKS/SLR-Dokumentasi-Gap-Analysis.md`). Studi-studi ini dikelompokkan ke dalam lima tema untuk memudahkan pemetaan terhadap penelitian ini.
 
 ### 2.2.1 Taksonomi dan Implementasi Zero Trust Architecture
 
@@ -103,7 +107,7 @@ Rodigari et al. (2021) [5] mengklaim sebagai studi *multi-cloud* pertama untuk p
 
 ### 2.2.3 Zero Trust pada Konteks 5G
 
-Sebuah makalah konseptual tahun 2026 [6] (arXiv, tanpa testbed) mengusulkan skema *post-quantum identity-based TLS* untuk SBA 5G dan infrastruktur cloud-native, namun bersifat desain teoretis murni tanpa validasi empiris.
+Rathi, Chopra, dan Rajput (2026) [6], dalam preprint arXiv dari Universitas Delhi dan coRAN Labs, mengusulkan skema *post-quantum identity-based TLS* untuk SBA 5G dan infrastruktur cloud-native, namun bersifat desain teoretis murni (tanpa *testbed*) tanpa validasi empiris.
 
 Zhang, Zhang, dan Chen (2025) [7] menyajikan analisis kesenjangan konseptual antara teknik keamanan eksisting dan ZTA penuh pada konteks *5G Industrial Internet Collaboration Systems* — cakupannya adalah *Industrial Internet*/edge, bukan 5G Core SBA berbasis cloud-native.
 
@@ -123,15 +127,19 @@ Khan (2024) [13], tesis magister KTH/Aalto, membandingkan AWS EKS dan Azure AKS 
 
 ### 2.2.5 Testbed 5G Core Cloud-Native dan Service Mesh
 
+Atalay dkk. (2023) [21], dalam preprint arXiv "A First Look at 5G Core Deployments on Public Cloud", memberikan salah satu evaluasi kinerja pertama terhadap *deployment* 5G Core pada *public cloud* (AWS). Studi ini relevan karena secara langsung menyentuh performa 5G Core di infrastruktur cloud publik, namun berfokus murni pada kinerja jaringan — **tidak menyertakan pengukuran terhadap mekanisme keamanan Zero Trust atau mTLS**, dan tidak membandingkan terhadap *deployment* on-premises maupun AKS secara spesifik. Studi ini memperkuat gambaran bahwa evaluasi 5G Core pada *public cloud* baru mulai dilakukan komunitas riset, tapi dimensi keamanannya masih kosong.
+
 Aldas dan Babakian (2023) [12], hasil kolaborasi Intel dan VMware yang dipublikasikan di IEEE Access, membangun *testbed* Free5GC di atas Kubernetes *cluster* tunggal dengan Istio, Envoy, dan UERANSIM, mengukur latensi komunikasi UDM-UDR. Studi ini memvalidasi kelayakan kombinasi Free5GC + Istio + Envoy + UERANSIM sebagai *testbed* yang dapat direproduksi — meski menggunakan Free5GC (bukan Open5GS seperti penelitian ini) dan tidak membandingkan platform cloud vs on-premises.
 
 Dab et al. (2020) [14], dari Orange Labs, membangun *Cloud-Native Service Function Chaining* untuk 5G menggunakan Kubernetes (Kind) dengan *Network Service Mesh*, dibandingkan pendekatan berbasis VM. Temuan: pendekatan container jauh lebih cepat dari VM. Studi ini tidak melibatkan Istio, mTLS, atau AKS.
 
 ### 2.2.6 Studi Paling Relevan: Pengukuran Overhead Zero Trust pada 5G Core Berbasis Kubernetes
 
-Kulkarni (2025) [15], disertasi doktoral di Purdue University (pembimbing Sonia Fahmy), Bab 4 ("ZTX-SEM"), adalah studi **paling relevan** yang ditemukan dalam kajian literatur ini. Kulkarni membangun sistem keamanan Zero Trust kustom (ZTX-SEM) dan mengujinya pada *testbed* Open5GS di atas Kubernetes (CloudLab, *cluster* tunggal *bare-metal*), membandingkannya dengan Istio v1.22.1 sebagai *baseline* pembanding. Metrik yang digunakan — waktu *UE Registration*, waktu *PDU Session Establishment*, serta utilisasi CPU/memori — **identik** dengan metrik utama penelitian ini. Temuan utamanya: sistem ZTX-SEM kustom menghasilkan latensi 28–32% lebih rendah dan CPU 75% lebih rendah dibanding Istio, namun studi ini **sama sekali tidak melibatkan perbandingan platform cloud** (AKS atau platform *managed* lainnya) — seluruh eksperimen dilakukan pada satu *cluster bare-metal* tunggal.
+Kulkarni dan Fahmy dari Purdue University adalah kelompok riset **paling relevan** yang ditemukan dalam kajian literatur ini, dengan dua publikasi yang saling melengkapi. Pertama, makalah IEEE MILCOM 2024 "Securing the Cloud-Native 5G Control Plane" [20] memperkenalkan ZTX-SEM (*Zero Trust X Security Enforcement Microservice*), sebuah *sidecar* keamanan *protocol-agnostic* yang diuji pada *testbed* Open5GS di atas Kubernetes, dibandingkan terhadap Istio. Kedua, disertasi doktoral Kulkarni (2025) [15], Bab 4, menyajikan versi lebih lengkap dari eksperimen yang sama. Kedua publikasi mengukur waktu *UE Registration*, waktu *PDU Session Establishment*, serta utilisasi CPU/memori — **identik** dengan metrik utama penelitian ini — pada *cluster* Kubernetes tunggal (CloudLab, *bare-metal*), dengan Istio v1.22.1 sebagai *baseline* pembanding.
 
-Karena kesamaan metodologis yang tinggi (Network Function Open5GS yang sama, metrik pengukuran yang sama, penggunaan Istio sebagai mekanisme mTLS pembanding yang sama), penelitian ini diposisikan sebagai **perluasan langsung** dari metodologi Kulkarni (2025), dengan menambahkan dimensi perbandingan platform (AKS vs on-premises) yang belum pernah dieksplorasi olehnya maupun studi lain yang ditemukan (lihat Bagian 2.3).
+Temuan utamanya, yang telah diverifikasi langsung terhadap naskah lengkap kedua publikasi: ZTX-SEM menghasilkan penurunan waktu transaksi sebesar 28%, 26%, dan 32% berturut-turut untuk *UE Registration*, *PDU Session Establishment*, dan prosedur inti lain, serta penurunan utilisasi resource sebesar 75% dibanding Istio. Namun kedua publikasi **sama sekali tidak melibatkan perbandingan platform cloud** (AKS atau platform *managed* lainnya) — seluruh eksperimen dilakukan pada satu *cluster bare-metal* tunggal.
+
+Karena kesamaan metodologis yang tinggi (Network Function Open5GS yang sama, metrik pengukuran yang sama, penggunaan Istio sebagai mekanisme mTLS pembanding yang sama), penelitian ini memosisikan kontribusinya sebagai kelanjutan dari jalur riset Kulkarni dan Fahmy, dengan menambahkan dimensi perbandingan platform (AKS vs on-premises) yang belum pernah dieksplorasi oleh kelompok riset tersebut maupun studi lain yang ditemukan (lihat Bagian 2.3).
 
 ---
 
@@ -146,28 +154,30 @@ Tabel 2.2 memetakan posisi setiap studi kunci terhadap tiga dimensi penelitian y
 | Straesser et al. (2023) [8] | Ya (GKE vs self-hosted) | Tidak | Tidak |
 | Cardas et al. (2025) [9] | Ya (EKS vs Nomad) | Tidak | Tidak |
 | Khan (2024) [13] | Ya (AKS vs EKS) | Tidak | Tidak |
+| Atalay dkk. (2023) [21] | Sebagian (AWS, tanpa on-prem) | Ya | Tidak |
 | Aldas & Babakian (2023) [12] | Tidak (cluster tunggal) | Ya | Sebagian (mTLS inheren pada Istio, tidak diukur terpisah) |
-| Kulkarni (2025) [15] | Tidak (cluster tunggal) | Ya | Ya |
+| Kulkarni & Fahmy (2024, 2025) [20][15] | Tidak (cluster tunggal) | Ya | Ya |
 | **Penelitian ini** | **Ya (AKS vs on-premises)** | **Ya** | **Ya** |
 
-**[Gambar 2.4 — Diagram Venn Tiga Dimensi Posisi Penelitian]**
-*Saran isi: diagram Venn 3 lingkaran berlabel "Perbandingan Platform Cloud", "Konteks 5G Core SBA", "Overhead ZT/mTLS Terukur". Tempatkan setiap studi dari Tabel 2.2 pada irisan yang sesuai (mis. Kulkarni di irisan 5G+ZT tapi bukan platform; Khan di irisan platform saja). Beri highlight/warna berbeda pada irisan ketiga lingkaran (tengah) yang kosong sebelum penelitian ini, dengan label "Penelitian Ini" ditempatkan tepat di irisan tersebut — secara visual ini adalah gambar paling persuasif untuk mengomunikasikan novelty ke pembaca/penguji sidang.*
+![Gambar 2.4 — Diagram Venn Tiga Dimensi Posisi Penelitian](figures/gambar-2.4-venn.png)
 
-Tidak ditemukan satu pun studi dalam kajian literatur ini yang memenuhi ketiga dimensi sekaligus. Studi yang paling mendekati, Kulkarni (2025) [15], memenuhi dua dari tiga dimensi (konteks 5G dan pengukuran overhead ZT), namun sama sekali tidak menyentuh dimensi perbandingan platform. Sebaliknya, tiga studi perbandingan platform (Straesser et al. [8], Cardas et al. [9], Khan [13]) tidak satu pun membahas konteks 5G maupun dimensi keamanan.
+Gambar 2.4 menegaskan secara visual bahwa irisan ketiga dimensi (tengah diagram) kosong sebelum penelitian ini — setiap studi yang ditemukan hanya menempati satu atau dua dari tiga lingkaran, sementara irisan platform ∩ overhead ZT tanpa konteks 5G (kiri-bawah) bahkan tidak terisi satu studi pun.
 
-**Kombinasi elemen yang sudah banyak diteliti** mencakup: konsep Zero Trust Architecture secara umum [1][2][3], performa *service mesh* generik [4][5], dan perbandingan platform cloud tanpa dimensi keamanan [8][9][10][11][13]. **Kombinasi elemen yang masih jarang diteliti**: irisan spesifik antara perbandingan platform (AKS vs on-premises), konteks 5G Core SBA, dan pengukuran overhead ZT/mTLS — tidak ditemukan pada satu pun dari 16 studi yang dikaji.
+Tidak ditemukan satu pun studi dalam kajian literatur ini yang memenuhi ketiga dimensi sekaligus. Studi yang paling mendekati, Kulkarni & Fahmy (2024, 2025) [20][15], memenuhi dua dari tiga dimensi (konteks 5G dan pengukuran overhead ZT), namun sama sekali tidak menyentuh dimensi perbandingan platform. Atalay dkk. (2023) [21] menyentuh konteks 5G Core pada cloud publik namun tanpa pembanding on-premises dan tanpa dimensi keamanan. Sebaliknya, tiga studi perbandingan platform (Straesser et al. [8], Cardas et al. [9], Khan [13]) tidak satu pun membahas konteks 5G maupun dimensi keamanan.
 
-**Framing kontribusi penelitian**: berdasarkan analisis kesenjangan di atas, penelitian ini diposisikan sebagai **perluasan (extension)** dari metodologi pengukuran overhead Zero Trust yang telah divalidasi oleh Kulkarni (2025) [15], dengan menambahkan dimensi perbandingan platform (AKS vs on-premises) yang belum pernah diteliti secara bersamaan dengan dua dimensi lainnya. Framing sebagai perluasan metodologis — bukan klaim topik yang sepenuhnya baru — lebih presisi dan dapat dipertanggungjawabkan secara akademis, sekaligus menegaskan bahwa desain eksperimen penelitian ini berpijak pada metodologi yang sudah tervalidasi di literatur, bukan dirancang dari nol.
+**Kombinasi elemen yang sudah banyak diteliti** mencakup: konsep Zero Trust Architecture secara umum [1][2][3], performa *service mesh* generik [4][5], dan perbandingan platform cloud tanpa dimensi keamanan [8][9][10][11][13]. **Kombinasi elemen yang masih jarang diteliti**: irisan spesifik antara perbandingan platform (AKS vs on-premises), konteks 5G Core SBA, dan pengukuran overhead ZT/mTLS — tidak ditemukan pada satu pun studi yang dikaji, termasuk pada studi yang secara individual sudah menyentuh dua dari tiga dimensi tersebut.
+
+**Framing kontribusi penelitian**: mengacu pada kesenjangan yang dipetakan di atas, kontribusi penelitian ini paling tepat digambarkan sebagai kelanjutan dari jalur metodologi pengukuran overhead Zero Trust milik Kulkarni & Fahmy [20][15], dengan satu perbedaan mendasar: eksperimen dijalankan pada dua platform (AKS dan on-premises) alih-alih satu *cluster bare-metal* tunggal, sehingga dimensi platform yang belum tersentuh pada literatur yang dikaji dapat terisi. Framing ini — perluasan metodologis, bukan klaim topik yang sepenuhnya baru — lebih presisi dan dapat dipertanggungjawabkan secara akademis, sekaligus menegaskan bahwa desain eksperimen penelitian ini berpijak pada metodologi yang sudah tervalidasi di literatur, bukan dirancang dari nol.
 
 ---
 
 ## Ringkasan Kebutuhan Gambar (untuk memudahkan pembuatan)
 
-| No. | Judul Gambar | Jenis | Prioritas |
+| No. | Judul Gambar | Jenis | Status |
 |---|---|---|---|
-| 2.1 | Arsitektur 5G Core SBA (star topology NF + SBI) | Diagram arsitektur | Tinggi — wajib ada |
-| 2.2 | Sequence diagram Registration + PDU Session Establishment | Sequence diagram | Tinggi — langsung menjustifikasi metrik Bab 3 |
-| 2.3 | Pola sidecar proxy Istio (2 Pod, app+Envoy, alur mTLS) | Diagram komponen | Tinggi — paling sering dirujuk di Bab 3 & 4 |
-| 2.4 | Diagram Venn posisi penelitian (3 dimensi gap) | Diagram Venn | Sedang — kuat untuk sidang, opsional untuk draft awal |
+| 2.1 | Arsitektur 5G Core SBA (star topology NF + SBI) | Diagram arsitektur | Belum dibuat — masih rekomendasi konten (lihat placeholder di atas) |
+| 2.2 | Sequence diagram Registration + PDU Session Establishment | Sequence diagram | ✅ Selesai — `figures/gambar-2.2-sequence.svg`/`.png` |
+| 2.3 | Pola sidecar proxy Istio (2 Pod, app+Envoy, alur mTLS) | Diagram komponen | ✅ Selesai — `figures/gambar-2.3-sidecar.svg`/`.png` |
+| 2.4 | Diagram Venn posisi penelitian (3 dimensi gap) | Diagram Venn | ✅ Selesai — `figures/gambar-2.4-venn.svg`/`.png` |
 
-*Catatan: keempat gambar di atas belum dibuat filenya — ini baru rekomendasi konten dan penempatan. Beri tahu saya kalau mau saya buatkan draft visualnya (SVG/diagram) satu per satu.*
+*Catatan: Gambar 2.1 belum dibuat filenya. Sumber SVG (bisa diedit langsung) untuk 2.2–2.4 tersimpan di `naskah/figures/`.*

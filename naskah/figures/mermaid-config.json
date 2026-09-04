@@ -1,0 +1,17 @@
+{
+  "theme": "neutral",
+  "themeVariables": {
+    "primaryColor": "#eef1f5",
+    "primaryBorderColor": "#333333",
+    "primaryTextColor": "#1a1a1a",
+    "lineColor": "#333333",
+    "actorBorder": "#333333",
+    "actorBkg": "#eef1f5",
+    "actorTextColor": "#1a1a1a",
+    "signalColor": "#222222",
+    "signalTextColor": "#1a1a1a",
+    "noteBkgColor": "#ffffff",
+    "noteBorderColor": "#3a5a78",
+    "noteTextColor": "#3a5a78"
+  }
+}

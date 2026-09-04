@@ -29,4 +29,6 @@ reports/    Laporan tertulis per tahap eksperimen
 
 ## Status
 
-Tahap 1 (baseline, bare-metal) dan Tahap 2 (Istio mTLS, mode PERMISSIVE) selesai — lihat [reports/tahap1-baseline.md](reports/tahap1-baseline.md) dan [reports/tahap2-mtls.md](reports/tahap2-mtls.md). Overhead attach total: +193.8% (mean), signifikan secara statistik (Mann-Whitney U, p≈0). Tahap 3 (replikasi ke AKS) berikutnya — rencana & runbook sudah disiapkan di [reports/tahap3-aks-plan.md](reports/tahap3-aks-plan.md), menunggu environment Azure siap.
+Tahap 1 (baseline, bare-metal), Tahap 2 (Istio mTLS on-prem, mode PERMISSIVE), dan Tahap 3 (replikasi ke AKS) selesai — lihat [reports/tahap1-baseline.md](reports/tahap1-baseline.md), [reports/tahap2-mtls.md](reports/tahap2-mtls.md), dan status eksekusi Tahap 3 di [reports/tahap3-aks-plan.md](reports/tahap3-aks-plan.md) (laporan naratif lengkap Tahap 3 menyusul).
+
+Overhead attach total mTLS PERMISSIVE: **+193.8%** on-prem, **+195.1%** AKS (keduanya signifikan secara statistik, Mann-Whitney U p≈0, effect size maksimum) — overhead relatif konsisten lintas platform. STRICT mTLS gagal identik di kedua platform karena keterbatasan arsitektur service discovery Open5GS (pod IP langsung, tidak kompatibel dengan STRICT). Tahap 4 (sweep beban UE) berikutnya.

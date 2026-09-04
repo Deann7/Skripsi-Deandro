@@ -1,6 +1,12 @@
 # Rencana & Runbook Tahap 3 — Replikasi ke Azure Kubernetes Service (AKS)
 
-Status: **rencana/belum dieksekusi** — menunggu environment Azure siap. Dokumen ini disiapkan lebih dulu supaya begitu subscription/akses Azure tersedia, deployment bisa langsung jalan tanpa perlu debugging ulang dari nol (semua kendala yang sudah ditemukan di Tahap 1 & 2 dibakar langsung ke runbook ini).
+Status: **selesai dieksekusi** (AKS region `indonesiacentral`, `Standard_D4s_v5`, 1 node — deviasi dari rekomendasi Bagian 0 karena keterbatasan kuota subscription trial). Hasil mentah di `results/*_aks_*`, config live-export di `configs/*-aks.yaml`. Laporan naratif lengkap menyusul di `reports/tahap3-aks-mtls.md` (belum ditulis). Ringkasan cepat:
+
+- **Overhead mTLS PERMISSIVE (AKS)**: attach latency mean +195.1% (vs +193.8% on-prem) — overhead relatif konsisten lintas platform meski baseline absolut AKS ~63.6% lebih cepat (beda spek VM, bukan efek platform murni — lihat catatan deviasi Bagian 0 di atas).
+- **STRICT mTLS**: gagal identik dengan on-prem (`connection_termination` pada trafik SBI yang di-route via pod IP langsung/`PassthroughCluster`) — mengonfirmasi root cause adalah keterbatasan arsitektur Open5GS (service discovery berbasis pod IP), bukan spesifik platform.
+- **Throughput data-plane**: nyaris tidak berubah (no-ZT 615.03 Mbps vs mTLS 608.74 Mbps, -1.0%) — sesuai ekspektasi karena UPF dikeluarkan total dari mesh (N3/N4/N6 bukan lingkup SBI).
+- **Resource overhead**: +38.2 millicore CPU dan +424.5 MiB RAM total untuk 14 NF ter-mesh (~2.7m CPU, ~30.3 MiB RAM per sidecar `istio-proxy`).
+- **Temuan tambahan (khusus AKS, tidak muncul di on-prem)**: CIS Benchmark node AKS memblokir modul kernel SCTP secara default (perlu `modprobe` manual tiap node di-recreate); UPF harus dikeluarkan total dari mesh (bukan cuma exclude port) karena trafik NAT outbound-nya ikut ter-intercept Envoy dan merusak throughput; MTU mismatch `ogstun` (1500) vs tunnel UE (1400) dikombinasikan dengan Azure yang memblokir ICMP menyebabkan PMTU black-hole silent.
 
 ## 0. Keputusan Terbuka (perlu diputuskan sebelum eksekusi)
 

@@ -1,0 +1,1420 @@
+{
+  "label": "mtls",
+  "start": 1788524200,
+  "end": 1788524243,
+  "cpu": [
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod19ace900_bc37_47b8_9bee_404e6c62a559.slice/cri-containerd-d8a003c9b4b0851dde5e3d43a04ed848b93fb473eea5cadb1a145ecc009619de.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "d8a003c9b4b0851dde5e3d43a04ed848b93fb473eea5cadb1a145ecc009619de",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nssf-676c9796bb-srr54",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0011426214869990248"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod442c0577_73d9_4d35_80ae_913dc38496df.slice/cri-containerd-dc19da33f2fecb0d7210df40c3bc67b4075ec33dfa46cef91214272a3e8d23bc.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "dc19da33f2fecb0d7210df40c3bc67b4075ec33dfa46cef91214272a3e8d23bc",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nrf-55d7b965f-pb42w",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0020232214908420705"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod4e595cea_053c_44c7_8b9c_57b122920e09.slice/cri-containerd-8ef8a097f632be81bbf41746493d87724390b28fa4b1a31275e9df543b98a5c4.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "8ef8a097f632be81bbf41746493d87724390b28fa4b1a31275e9df543b98a5c4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-ausf-54db678945-gqzz6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0021962117397046235"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod53b95632_20f8_4fdb_8809_be4ab9b11908.slice/cri-containerd-25937871ff89d25aa0f07a98a9322ba265ad5616a0106bf03cef9add8884126c.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "25937871ff89d25aa0f07a98a9322ba265ad5616a0106bf03cef9add8884126c",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-populate-574c54b746-jj62g",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0009893287299288693"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5428a906_70d3_45fd_bdd1_9d8ab2d9f106.slice/cri-containerd-1d6c495738b09cd0e0cf80a3cb02e5d7a181205239669b3cb0ad590f116ba63d.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "1d6c495738b09cd0e0cf80a3cb02e5d7a181205239669b3cb0ad590f116ba63d",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-webui-bbc584679-xlkkc",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0011053826557207754"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5817d14f_3294_4d28_b100_efb190266471.slice/cri-containerd-d9ec29b7c61d16cf4d81958d5dae3990105e5649e4eb1e51f66d4e3927899058.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "d9ec29b7c61d16cf4d81958d5dae3990105e5649e4eb1e51f66d4e3927899058",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udm-664f8b577c-kdccb",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0032405461022444746"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod80362d7a_f35f_4c71_a315_8565d7b206c0.slice/cri-containerd-bbb0e250b3e942f5ad85a2aa747b5da5a5bdf35c69826d22dca717826a749748.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "bbb0e250b3e942f5ad85a2aa747b5da5a5bdf35c69826d22dca717826a749748",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-bsf-7548fb9fdd-ks7pk",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0011893738140417065"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod912da3dc_40b8_4e49_89ff_ad6fbcf51dc7.slice/cri-containerd-865779f66886363e51970f0008690f2cd5ef778ccd7b49f833027e8b5e72b213.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "865779f66886363e51970f0008690f2cd5ef778ccd7b49f833027e8b5e72b213",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-scp-75b5449775-4f89d",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.012055770384423046"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podb4e97caa_ce33_432b_8b76_eafa40d68a7e.slice/cri-containerd-29ac02356b37788ad209df7620a75349d0f71901d970f5c94a54ae5f53c88579.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "29ac02356b37788ad209df7620a75349d0f71901d970f5c94a54ae5f53c88579",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-mongodb-5bbd565b67-kv64v",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0015024278191760705"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podbb055279_39b5_4c2e_a0a2_182d390a96b7.slice/cri-containerd-0a28d1c72738914069213d01192146667589bd4e74e6a2ed4ca1f25867946478.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "0a28d1c72738914069213d01192146667589bd4e74e6a2ed4ca1f25867946478",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udr-c7c4c5b87-kjsq7",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0027529469376320784"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podd752c6c5_2dc9_4132_aa08_59ffad4e188e.slice/cri-containerd-fc09a74b1d9282f79727f0b71a7dacfa5541641190e02796ae3aa2ed40e296e9.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "fc09a74b1d9282f79727f0b71a7dacfa5541641190e02796ae3aa2ed40e296e9",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-sepp-664cd8fdb8-hjwth",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0012051933564699768"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-poddc4b95a1_5637_4112_ace0_488ebe4f69ce.slice/cri-containerd-3b2b9804841afe4a8919c1677b10bc4e3dcc89a809544ea808ec3a2349a45b8f.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "3b2b9804841afe4a8919c1677b10bc4e3dcc89a809544ea808ec3a2349a45b8f",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-amf-cb7fd89c5-42zpx",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.004322629176177632"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pode4b3243e_9811_4eb9_936e_2c45f5f536a6.slice/cri-containerd-da1c8d9ee1a8d71cf41d20a5c348751d15c49152c5b0f6838e938e67d8fa9297.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "da1c8d9ee1a8d71cf41d20a5c348751d15c49152c5b0f6838e938e67d8fa9297",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-smf-758d658776-7rfhm",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.002188064905897819"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podf8e2154f_dd48_4bd3_b7fc_c23798c65227.slice/cri-containerd-6e02f6f64309c1ad20e443faf12216d5e019c0541f32c34c141b1b060e988f82.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "6e02f6f64309c1ad20e443faf12216d5e019c0541f32c34c141b1b060e988f82",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-pcf-766c8c4d96-fgdk6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0022874688954720598"
+      ]
+    },
+    {
+      "metric": {
+        "container": "mongodb",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podb4e97caa_ce33_432b_8b76_eafa40d68a7e.slice/cri-containerd-70e0d7d0c07ad07537511ec9931eb3d6f5d0d57a783ad0493a7fcbef604aea3a.scope",
+        "image": "docker.io/bitnamilegacy/mongodb:8.0.13-debian-12-r0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "70e0d7d0c07ad07537511ec9931eb3d6f5d0d57a783ad0493a7fcbef604aea3a",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-mongodb-5bbd565b67-kv64v",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.05240308785251554"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-amf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-poddc4b95a1_5637_4112_ace0_488ebe4f69ce.slice/cri-containerd-75bf5687767b1f7c8a8dcc2d8705e8318a909a2b5e7c7f8781b0df6708aa0d96.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "75bf5687767b1f7c8a8dcc2d8705e8318a909a2b5e7c7f8781b0df6708aa0d96",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-amf-cb7fd89c5-42zpx",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0011022002114756018"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-ausf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod4e595cea_053c_44c7_8b9c_57b122920e09.slice/cri-containerd-135107f204446fc6e433be2154a01838f2869e445c2d9cfcf672569f5352d38d.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "135107f204446fc6e433be2154a01838f2869e445c2d9cfcf672569f5352d38d",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-ausf-54db678945-gqzz6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0004565301647096456"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-bsf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod80362d7a_f35f_4c71_a315_8565d7b206c0.slice/cri-containerd-6dbf7f3d6034a73357c53dfda6a965defe1005f9f96f5133a5c25338fac5eff3.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "6dbf7f3d6034a73357c53dfda6a965defe1005f9f96f5133a5c25338fac5eff3",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-bsf-7548fb9fdd-ks7pk",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0001748320919524517"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-nrf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod442c0577_73d9_4d35_80ae_913dc38496df.slice/cri-containerd-66a99b60b29841dc6f2fc066bc28bb88916412c35ce7d583fe7eeca879ae9ff4.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "66a99b60b29841dc6f2fc066bc28bb88916412c35ce7d583fe7eeca879ae9ff4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nrf-55d7b965f-pb42w",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0005306622199365111"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-nssf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod19ace900_bc37_47b8_9bee_404e6c62a559.slice/cri-containerd-ef07fc9ed26a170b4cfbeb34a98079a6cad14ceef7153c8d14c6845a2821f6ae.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "ef07fc9ed26a170b4cfbeb34a98079a6cad14ceef7153c8d14c6845a2821f6ae",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nssf-676c9796bb-srr54",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.00006469137890661653"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-pcf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podf8e2154f_dd48_4bd3_b7fc_c23798c65227.slice/cri-containerd-180d7e87eede9d3b8b2ccd09c8068a415b1070e690748fe4cb5101d6efb6a8c0.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "180d7e87eede9d3b8b2ccd09c8068a415b1070e690748fe4cb5101d6efb6a8c0",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-pcf-766c8c4d96-fgdk6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0005681185065902658"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-scp",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod912da3dc_40b8_4e49_89ff_ad6fbcf51dc7.slice/cri-containerd-6c63bb50477b2400c99b58c016db9a43c34f1364b854700126132bfeb33ade0e.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "6c63bb50477b2400c99b58c016db9a43c34f1364b854700126132bfeb33ade0e",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-scp-75b5449775-4f89d",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0031463134664154995"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-sepp",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podd752c6c5_2dc9_4132_aa08_59ffad4e188e.slice/cri-containerd-4e4a1675842ccfebae3827f232abca9a759395bb40f29065a7db5b392ec536e3.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.5",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "4e4a1675842ccfebae3827f232abca9a759395bb40f29065a7db5b392ec536e3",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-sepp-664cd8fdb8-hjwth",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0001626352013464119"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-smf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pode4b3243e_9811_4eb9_936e_2c45f5f536a6.slice/cri-containerd-f2e53c6c20efe01c35064c6074906a6162d27f175a477b72a6937412fabfe5e5.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "f2e53c6c20efe01c35064c6074906a6162d27f175a477b72a6937412fabfe5e5",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-smf-758d658776-7rfhm",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0008053582631665843"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-udm",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5817d14f_3294_4d28_b100_efb190266471.slice/cri-containerd-0ddee7e065e852c0e6a112e490584d56c3db1e0018d32abed87b2a0fc839d1d4.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "0ddee7e065e852c0e6a112e490584d56c3db1e0018d32abed87b2a0fc839d1d4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udm-664f8b577c-kdccb",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0011027979262959473"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-udr",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podbb055279_39b5_4c2e_a0a2_182d390a96b7.slice/cri-containerd-ba9e3b2057415850cd704e09494f9140d5636e513319618b70e1f97b97190e6f.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "ba9e3b2057415850cd704e09494f9140d5636e513319618b70e1f97b97190e6f",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udr-c7c4c5b87-kjsq7",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0005566366167341014"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-webui",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5428a906_70d3_45fd_bdd1_9d8ab2d9f106.slice/cri-containerd-69e501c0b9b5af4a99bc5e059ba009f005848d28cca599bc137ea8a6e92e0321.scope",
+        "image": "docker.io/gradiant/open5gs-webui:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "69e501c0b9b5af4a99bc5e059ba009f005848d28cca599bc137ea8a6e92e0321",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-webui-bbc584679-xlkkc",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.0006685912240184645"
+      ]
+    },
+    {
+      "metric": {
+        "container": "populate",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod53b95632_20f8_4fdb_8809_be4ab9b11908.slice/cri-containerd-36eeb3e306735abc3613e1c8274040b5270d15c797f86cbc7ce78bf4614750d5.scope",
+        "image": "docker.io/gradiant/open5gs-dbctl:0.10.3",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "36eeb3e306735abc3613e1c8274040b5270d15c797f86cbc7ce78bf4614750d5",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-populate-574c54b746-jj62g",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.000018734175620109127"
+      ]
+    },
+    {
+      "metric": {
+        "container": "iperf3-server",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod6c7914f0_9e20_4f21_9eab_a8f2d32a59aa.slice/cri-containerd-df0d9052a5bd7addb73e78f9b46dbb3d6a52353b5f0d660fd441779ea7661ec4.scope",
+        "image": "docker.io/networkstatic/iperf3:latest",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "df0d9052a5bd7addb73e78f9b46dbb3d6a52353b5f0d660fd441779ea7661ec4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "iperf3-server",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-upf",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-podbb796865_1160_43cd_b1b8_a9d115d60aa7.slice/cri-containerd-b8a068f53ecbf67e6593afc0188401893bb33f96bcd3a5384bfa2daba4d46838.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "b8a068f53ecbf67e6593afc0188401893bb33f96bcd3a5384bfa2daba4d46838",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-upf-6fd497f8bd-v7jpx",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.00013248960104317588"
+      ]
+    },
+    {
+      "metric": {
+        "container": "gnodeb",
+        "cpu": "total",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod2c403877_012d_4b57_95f7_16b3767b26e5.slice/cri-containerd-d04d8bce067d4894bd5f6e9a1523b1e7703e4c9a450613fe82c81161a4974b7b.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "d04d8bce067d4894bd5f6e9a1523b1e7703e4c9a450613fe82c81161a4974b7b",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-dfc6f4d4b-jxbb2",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "0.001374062172344482"
+      ]
+    }
+  ],
+  "mem": [
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod19ace900_bc37_47b8_9bee_404e6c62a559.slice/cri-containerd-d8a003c9b4b0851dde5e3d43a04ed848b93fb473eea5cadb1a145ecc009619de.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "d8a003c9b4b0851dde5e3d43a04ed848b93fb473eea5cadb1a145ecc009619de",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nssf-676c9796bb-srr54",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "30951424"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod442c0577_73d9_4d35_80ae_913dc38496df.slice/cri-containerd-dc19da33f2fecb0d7210df40c3bc67b4075ec33dfa46cef91214272a3e8d23bc.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "dc19da33f2fecb0d7210df40c3bc67b4075ec33dfa46cef91214272a3e8d23bc",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nrf-55d7b965f-pb42w",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "30830592"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod4e595cea_053c_44c7_8b9c_57b122920e09.slice/cri-containerd-8ef8a097f632be81bbf41746493d87724390b28fa4b1a31275e9df543b98a5c4.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "8ef8a097f632be81bbf41746493d87724390b28fa4b1a31275e9df543b98a5c4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-ausf-54db678945-gqzz6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "33026048"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod53b95632_20f8_4fdb_8809_be4ab9b11908.slice/cri-containerd-25937871ff89d25aa0f07a98a9322ba265ad5616a0106bf03cef9add8884126c.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "25937871ff89d25aa0f07a98a9322ba265ad5616a0106bf03cef9add8884126c",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-populate-574c54b746-jj62g",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "29822976"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5428a906_70d3_45fd_bdd1_9d8ab2d9f106.slice/cri-containerd-1d6c495738b09cd0e0cf80a3cb02e5d7a181205239669b3cb0ad590f116ba63d.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "1d6c495738b09cd0e0cf80a3cb02e5d7a181205239669b3cb0ad590f116ba63d",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-webui-bbc584679-xlkkc",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "30797824"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5817d14f_3294_4d28_b100_efb190266471.slice/cri-containerd-d9ec29b7c61d16cf4d81958d5dae3990105e5649e4eb1e51f66d4e3927899058.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "d9ec29b7c61d16cf4d81958d5dae3990105e5649e4eb1e51f66d4e3927899058",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udm-664f8b577c-kdccb",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "32202752"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod80362d7a_f35f_4c71_a315_8565d7b206c0.slice/cri-containerd-bbb0e250b3e942f5ad85a2aa747b5da5a5bdf35c69826d22dca717826a749748.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "bbb0e250b3e942f5ad85a2aa747b5da5a5bdf35c69826d22dca717826a749748",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-bsf-7548fb9fdd-ks7pk",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "30576640"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod912da3dc_40b8_4e49_89ff_ad6fbcf51dc7.slice/cri-containerd-865779f66886363e51970f0008690f2cd5ef778ccd7b49f833027e8b5e72b213.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "865779f66886363e51970f0008690f2cd5ef778ccd7b49f833027e8b5e72b213",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-scp-75b5449775-4f89d",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "33955840"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podb4e97caa_ce33_432b_8b76_eafa40d68a7e.slice/cri-containerd-29ac02356b37788ad209df7620a75349d0f71901d970f5c94a54ae5f53c88579.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "29ac02356b37788ad209df7620a75349d0f71901d970f5c94a54ae5f53c88579",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-mongodb-5bbd565b67-kv64v",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "31199232"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podbb055279_39b5_4c2e_a0a2_182d390a96b7.slice/cri-containerd-0a28d1c72738914069213d01192146667589bd4e74e6a2ed4ca1f25867946478.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "0a28d1c72738914069213d01192146667589bd4e74e6a2ed4ca1f25867946478",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udr-c7c4c5b87-kjsq7",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "33303210.666666668"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podd752c6c5_2dc9_4132_aa08_59ffad4e188e.slice/cri-containerd-fc09a74b1d9282f79727f0b71a7dacfa5541641190e02796ae3aa2ed40e296e9.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "fc09a74b1d9282f79727f0b71a7dacfa5541641190e02796ae3aa2ed40e296e9",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-sepp-664cd8fdb8-hjwth",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "31223808"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-poddc4b95a1_5637_4112_ace0_488ebe4f69ce.slice/cri-containerd-3b2b9804841afe4a8919c1677b10bc4e3dcc89a809544ea808ec3a2349a45b8f.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "3b2b9804841afe4a8919c1677b10bc4e3dcc89a809544ea808ec3a2349a45b8f",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-amf-cb7fd89c5-42zpx",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "32722944"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pode4b3243e_9811_4eb9_936e_2c45f5f536a6.slice/cri-containerd-da1c8d9ee1a8d71cf41d20a5c348751d15c49152c5b0f6838e938e67d8fa9297.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "da1c8d9ee1a8d71cf41d20a5c348751d15c49152c5b0f6838e938e67d8fa9297",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-smf-758d658776-7rfhm",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "31727616"
+      ]
+    },
+    {
+      "metric": {
+        "container": "istio-proxy",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podf8e2154f_dd48_4bd3_b7fc_c23798c65227.slice/cri-containerd-6e02f6f64309c1ad20e443faf12216d5e019c0541f32c34c141b1b060e988f82.scope",
+        "image": "docker.io/istio/proxyv2:1.24.2",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "6e02f6f64309c1ad20e443faf12216d5e019c0541f32c34c141b1b060e988f82",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-pcf-766c8c4d96-fgdk6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "32788480"
+      ]
+    },
+    {
+      "metric": {
+        "container": "mongodb",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podb4e97caa_ce33_432b_8b76_eafa40d68a7e.slice/cri-containerd-70e0d7d0c07ad07537511ec9931eb3d6f5d0d57a783ad0493a7fcbef604aea3a.scope",
+        "image": "docker.io/bitnamilegacy/mongodb:8.0.13-debian-12-r0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "70e0d7d0c07ad07537511ec9931eb3d6f5d0d57a783ad0493a7fcbef604aea3a",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-mongodb-5bbd565b67-kv64v",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "103612416"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-amf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-poddc4b95a1_5637_4112_ace0_488ebe4f69ce.slice/cri-containerd-75bf5687767b1f7c8a8dcc2d8705e8318a909a2b5e7c7f8781b0df6708aa0d96.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "75bf5687767b1f7c8a8dcc2d8705e8318a909a2b5e7c7f8781b0df6708aa0d96",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-amf-cb7fd89c5-42zpx",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "47634432"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-ausf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod4e595cea_053c_44c7_8b9c_57b122920e09.slice/cri-containerd-135107f204446fc6e433be2154a01838f2869e445c2d9cfcf672569f5352d38d.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "135107f204446fc6e433be2154a01838f2869e445c2d9cfcf672569f5352d38d",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-ausf-54db678945-gqzz6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "6811648"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-bsf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod80362d7a_f35f_4c71_a315_8565d7b206c0.slice/cri-containerd-6dbf7f3d6034a73357c53dfda6a965defe1005f9f96f5133a5c25338fac5eff3.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "6dbf7f3d6034a73357c53dfda6a965defe1005f9f96f5133a5c25338fac5eff3",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-bsf-7548fb9fdd-ks7pk",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "6500352"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-nrf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod442c0577_73d9_4d35_80ae_913dc38496df.slice/cri-containerd-66a99b60b29841dc6f2fc066bc28bb88916412c35ce7d583fe7eeca879ae9ff4.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "66a99b60b29841dc6f2fc066bc28bb88916412c35ce7d583fe7eeca879ae9ff4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nrf-55d7b965f-pb42w",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "10723328"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-nssf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod19ace900_bc37_47b8_9bee_404e6c62a559.slice/cri-containerd-ef07fc9ed26a170b4cfbeb34a98079a6cad14ceef7153c8d14c6845a2821f6ae.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "ef07fc9ed26a170b4cfbeb34a98079a6cad14ceef7153c8d14c6845a2821f6ae",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-nssf-676c9796bb-srr54",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "6225920"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-pcf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podf8e2154f_dd48_4bd3_b7fc_c23798c65227.slice/cri-containerd-180d7e87eede9d3b8b2ccd09c8068a415b1070e690748fe4cb5101d6efb6a8c0.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "180d7e87eede9d3b8b2ccd09c8068a415b1070e690748fe4cb5101d6efb6a8c0",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-pcf-766c8c4d96-fgdk6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "8101888"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-scp",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod912da3dc_40b8_4e49_89ff_ad6fbcf51dc7.slice/cri-containerd-6c63bb50477b2400c99b58c016db9a43c34f1364b854700126132bfeb33ade0e.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "6c63bb50477b2400c99b58c016db9a43c34f1364b854700126132bfeb33ade0e",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-scp-75b5449775-4f89d",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "16369664"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-sepp",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podd752c6c5_2dc9_4132_aa08_59ffad4e188e.slice/cri-containerd-4e4a1675842ccfebae3827f232abca9a759395bb40f29065a7db5b392ec536e3.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.5",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "4e4a1675842ccfebae3827f232abca9a759395bb40f29065a7db5b392ec536e3",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-sepp-664cd8fdb8-hjwth",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "6737920"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-smf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pode4b3243e_9811_4eb9_936e_2c45f5f536a6.slice/cri-containerd-f2e53c6c20efe01c35064c6074906a6162d27f175a477b72a6937412fabfe5e5.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "f2e53c6c20efe01c35064c6074906a6162d27f175a477b72a6937412fabfe5e5",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-smf-758d658776-7rfhm",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "29562880"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-udm",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5817d14f_3294_4d28_b100_efb190266471.slice/cri-containerd-0ddee7e065e852c0e6a112e490584d56c3db1e0018d32abed87b2a0fc839d1d4.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "0ddee7e065e852c0e6a112e490584d56c3db1e0018d32abed87b2a0fc839d1d4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udm-664f8b577c-kdccb",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "7817216"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-udr",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podbb055279_39b5_4c2e_a0a2_182d390a96b7.slice/cri-containerd-ba9e3b2057415850cd704e09494f9140d5636e513319618b70e1f97b97190e6f.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "ba9e3b2057415850cd704e09494f9140d5636e513319618b70e1f97b97190e6f",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-udr-c7c4c5b87-kjsq7",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "7477248"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-webui",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod5428a906_70d3_45fd_bdd1_9d8ab2d9f106.slice/cri-containerd-69e501c0b9b5af4a99bc5e059ba009f005848d28cca599bc137ea8a6e92e0321.scope",
+        "image": "docker.io/gradiant/open5gs-webui:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "69e501c0b9b5af4a99bc5e059ba009f005848d28cca599bc137ea8a6e92e0321",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-webui-bbc584679-xlkkc",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "48123904"
+      ]
+    },
+    {
+      "metric": {
+        "container": "populate",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod53b95632_20f8_4fdb_8809_be4ab9b11908.slice/cri-containerd-36eeb3e306735abc3613e1c8274040b5270d15c797f86cbc7ce78bf4614750d5.scope",
+        "image": "docker.io/gradiant/open5gs-dbctl:0.10.3",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "36eeb3e306735abc3613e1c8274040b5270d15c797f86cbc7ce78bf4614750d5",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-populate-574c54b746-jj62g",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "335872"
+      ]
+    },
+    {
+      "metric": {
+        "container": "iperf3-server",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod6c7914f0_9e20_4f21_9eab_a8f2d32a59aa.slice/cri-containerd-df0d9052a5bd7addb73e78f9b46dbb3d6a52353b5f0d660fd441779ea7661ec4.scope",
+        "image": "docker.io/networkstatic/iperf3:latest",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "df0d9052a5bd7addb73e78f9b46dbb3d6a52353b5f0d660fd441779ea7661ec4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "iperf3-server",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "999424"
+      ]
+    },
+    {
+      "metric": {
+        "container": "open5gs-upf",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-podbb796865_1160_43cd_b1b8_a9d115d60aa7.slice/cri-containerd-b8a068f53ecbf67e6593afc0188401893bb33f96bcd3a5384bfa2daba4d46838.scope",
+        "image": "docker.io/gradiant/open5gs:2.7.0",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "b8a068f53ecbf67e6593afc0188401893bb33f96bcd3a5384bfa2daba4d46838",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "open5gs-upf-6fd497f8bd-v7jpx",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "18771968"
+      ]
+    },
+    {
+      "metric": {
+        "container": "gnodeb",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod2c403877_012d_4b57_95f7_16b3767b26e5.slice/cri-containerd-d04d8bce067d4894bd5f6e9a1523b1e7703e4c9a450613fe82c81161a4974b7b.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "d04d8bce067d4894bd5f6e9a1523b1e7703e4c9a450613fe82c81161a4974b7b",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-dfc6f4d4b-jxbb2",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "4519936"
+      ]
+    },
+    {
+      "metric": {
+        "container": "ues",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod3d840ab6_803a_431c_b26c_0c8a8c19e708.slice/cri-containerd-cad49d065f0f784641ba1815fdd559e0ef4e3e26135009255efb4dcffab08ccc.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "cad49d065f0f784641ba1815fdd559e0ef4e3e26135009255efb4dcffab08ccc",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-ues-94d46fb8f-zzvgh",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "2719744"
+      ]
+    },
+    {
+      "metric": {
+        "container": "ues",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod5d06f4a9_4eb1_4b4b_957b_865a67d89257.slice/cri-containerd-8815d053a21773fc1e07b936a530471d60c68c9ce565b18c499d1e2b1149931a.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "8815d053a21773fc1e07b936a530471d60c68c9ce565b18c499d1e2b1149931a",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-ues-94d46fb8f-xcxxv",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "2732032"
+      ]
+    },
+    {
+      "metric": {
+        "container": "ues",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod6659cc95_cf8c_4356_b3ab_b8a456aa7c00.slice/cri-containerd-7f386fbb5e645acac647e3f09bca7eaee9e052eef988c547b002b66e314a353a.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "7f386fbb5e645acac647e3f09bca7eaee9e052eef988c547b002b66e314a353a",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-ues-94d46fb8f-74pvb",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "2752512"
+      ]
+    },
+    {
+      "metric": {
+        "container": "ues",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod3909b2a4_52ea_4f9b_8af0_448e913ba2cc.slice/cri-containerd-4f091466b6e9b78976fb0be9b3cf3467e19d521a01a36661401afa55112b9377.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "4f091466b6e9b78976fb0be9b3cf3467e19d521a01a36661401afa55112b9377",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-ues-94d46fb8f-26k8r",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "2736128"
+      ]
+    },
+    {
+      "metric": {
+        "container": "ues",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod4750113a_c67d_48b9_8e2a_a8f124c198e6.slice/cri-containerd-25357f15f8c935e35684b32e17de556d8556af9066c52a8a959e94aa6df0c6b4.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "25357f15f8c935e35684b32e17de556d8556af9066c52a8a959e94aa6df0c6b4",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-ues-94d46fb8f-tzjl4",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "2732032"
+      ]
+    },
+    {
+      "metric": {
+        "container": "ues",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod0ec78c7b_f4bc_4e1e_a6d9_8b70daa0aea2.slice/cri-containerd-87ca1f407b745d06f3bdca8be362f7970e3f4ac046fd92779c8486d8144d5be5.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "87ca1f407b745d06f3bdca8be362f7970e3f4ac046fd92779c8486d8144d5be5",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-ues-94d46fb8f-hkgqv",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "2756608"
+      ]
+    },
+    {
+      "metric": {
+        "container": "ues",
+        "endpoint": "https-metrics",
+        "id": "/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-podc9f90231_69fc_4734_95ef_831a26e4ca92.slice/cri-containerd-89471684696d1b3941a72ae99e20dfedaf9f291ee3aa8b149c6eeb6c7b970d72.scope",
+        "image": "docker.io/gradiant/ueransim:3.2.6",
+        "instance": "10.224.0.4:10250",
+        "job": "kubelet",
+        "metrics_path": "/metrics/cadvisor",
+        "name": "89471684696d1b3941a72ae99e20dfedaf9f291ee3aa8b149c6eeb6c7b970d72",
+        "namespace": "open5gs",
+        "node": "aks-nodepool1-97212732-vmss000002",
+        "pod": "ueransim-gnb-ues-94d46fb8f-hqft6",
+        "service": "kube-prometheus-stack-kubelet"
+      },
+      "value": [
+        1788524243,
+        "2727936"
+      ]
+    }
+  ]
+}

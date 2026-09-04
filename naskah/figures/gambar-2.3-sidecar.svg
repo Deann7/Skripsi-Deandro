@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#222222"/>
+    </marker>
+    <marker id="arrAccent" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#3a5a78"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="560" fill="#ffffff"/>
+
+  <!-- Node K8s label -->
+  <text x="500" y="30" text-anchor="middle" font-size="13" fill="#666666" font-style="italic">Kubernetes Node (namespace: open5gs)</text>
+
+  <!-- ===== Pod AMF ===== -->
+  <rect x="60" y="55" width="380" height="330" rx="4" fill="#fbfbfb" stroke="#333333" stroke-width="1.6" stroke-dasharray="7,4"/>
+  <text x="250" y="80" text-anchor="middle" font-size="15" font-weight="bold">Pod: open5gs-amf</text>
+
+  <rect x="95" y="105" width="310" height="90" fill="#dfe7ef" stroke="#333333" stroke-width="1.3"/>
+  <text x="250" y="140" text-anchor="middle" font-size="14" font-weight="bold">Container: open5gs-amf</text>
+  <text x="250" y="162" text-anchor="middle" font-size="12" fill="#444444">(aplikasi NF, HTTP/2 plaintext)</text>
+
+  <rect x="95" y="230" width="310" height="90" fill="#eef1f5" stroke="#333333" stroke-width="1.3"/>
+  <text x="250" y="265" text-anchor="middle" font-size="14" font-weight="bold">Container: istio-proxy</text>
+  <text x="250" y="287" text-anchor="middle" font-size="12" fill="#444444">(Envoy sidecar)</text>
+
+  <!-- localhost arrow inside pod AMF -->
+  <line x1="250" y1="195" x2="250" y2="230" stroke="#222222" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="270" y="216" font-size="11" fill="#555555">localhost : plaintext</text>
+
+  <!-- ===== Pod AUSF ===== -->
+  <rect x="560" y="55" width="380" height="330" rx="4" fill="#fbfbfb" stroke="#333333" stroke-width="1.6" stroke-dasharray="7,4"/>
+  <text x="750" y="80" text-anchor="middle" font-size="15" font-weight="bold">Pod: open5gs-ausf</text>
+
+  <rect x="595" y="105" width="310" height="90" fill="#dfe7ef" stroke="#333333" stroke-width="1.3"/>
+  <text x="750" y="140" text-anchor="middle" font-size="14" font-weight="bold">Container: open5gs-ausf</text>
+  <text x="750" y="162" text-anchor="middle" font-size="12" fill="#444444">(aplikasi NF, HTTP/2 plaintext)</text>
+
+  <rect x="595" y="230" width="310" height="90" fill="#eef1f5" stroke="#333333" stroke-width="1.3"/>
+  <text x="750" y="265" text-anchor="middle" font-size="14" font-weight="bold">Container: istio-proxy</text>
+  <text x="750" y="287" text-anchor="middle" font-size="12" fill="#444444">(Envoy sidecar)</text>
+
+  <!-- localhost arrow inside pod AUSF (reverse direction, going up) -->
+  <line x1="750" y1="230" x2="750" y2="195" stroke="#222222" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- ===== mTLS link between the two sidecars ===== -->
+  <line x1="405" y1="275" x2="595" y2="275" stroke="#3a5a78" stroke-width="2.6" marker-end="url(#arrAccent)"/>
+  <text x="500" y="255" text-anchor="middle" font-size="13" font-weight="bold" fill="#3a5a78">mTLS (terenkripsi)</text>
+
+  <!-- lock icon (simple) -->
+  <g transform="translate(486,285)">
+    <rect x="0" y="6" width="28" height="20" rx="3" fill="#ffffff" stroke="#3a5a78" stroke-width="2"/>
+    <path d="M5,6 v-6 a9,9 0 0 1 18,0 v6" fill="none" stroke="#3a5a78" stroke-width="2.2"/>
+  </g>
+
+  <!-- Legend -->
+  <g font-size="12" fill="#444444">
+    <line x1="60" y1="440" x2="100" y2="440" stroke="#222222" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="110" y="444">Trafik plaintext (dalam batas Pod, localhost)</text>
+
+    <line x1="60" y1="465" x2="100" y2="465" stroke="#3a5a78" stroke-width="2.6" marker-end="url(#arrAccent)"/>
+    <text x="110" y="469">Trafik mTLS terenkripsi (antar-Pod, dikelola Istio)</text>
+  </g>
+
+  <text x="500" y="530" text-anchor="middle" font-size="12" fill="#555555" font-style="italic">
+    Gambar 2.3 — Pola sidecar proxy pada service mesh Istio: aplikasi NF berkomunikasi ke sidecar lokal
+    secara plaintext, sidecar-ke-sidecar antar-Pod dienkripsi mTLS
+  </text>
+</svg>
