@@ -1,0 +1,201 @@
+########################################################
+# Pre-check: kondisi cluster sebelum mulai
+########################################################
+NAME                 STATUS   ROLES           AGE   VERSION
+dean-modern-14-c5m   Ready    control-plane   31d   v1.36.3+k3s1
+NAME                                READY   STATUS    RESTARTS         AGE
+open5gs-amf-84c78b4b79-pq8wx        2/2     Running   16 (4m19s ago)   21d
+open5gs-ausf-6d85668dbb-d8pxg       2/2     Running   16 (4m19s ago)   21d
+open5gs-bsf-856f658d8-7l4l9         2/2     Running   16 (4m19s ago)   21d
+open5gs-mongodb-766db86b48-tfxd6    1/1     Running   8 (4m19s ago)    21d
+open5gs-nrf-56c4b4f794-2bf5c        2/2     Running   16 (4m19s ago)   21d
+open5gs-nssf-77c76c5c6-wj6m6        2/2     Running   16 (4m19s ago)   21d
+open5gs-pcf-846bd7574-cccgn         2/2     Running   28 (4m2s ago)    21d
+open5gs-scp-5bf665767f-6jmfx        2/2     Running   16 (4m19s ago)   21d
+open5gs-smf-765ccc9c45-s2pkn        2/2     Running   20 (4m12s ago)   21d
+open5gs-udm-7bbc89bbc8-f5lrt        2/2     Running   16 (4m19s ago)   21d
+open5gs-udr-7557b46fb9-9sbzp        2/2     Running   30 (4m2s ago)    21d
+open5gs-upf-69f7646986-kvmlr        1/1     Running   8 (4m19s ago)    21d
+open5gs-webui-7bbbb9d978-6w6p6      1/1     Running   5 (66m ago)      21d
+ueransim-gnb-7d785b65d4-g24h2       1/1     Running   11 (4m12s ago)   21d
+ueransim-gnb-ues-6688f98bcc-bvmln   1/1     Running   12 (4m12s ago)   21d
+
+>>> Cek manual: semua NF SBI (amf,ausf,bsf,nrf,nssf,pcf,scp,smf,udm,udr) harus 2/2 READY.
+>>> Tekan Ctrl+C sekarang dalam 10 detik kalau ada yang TIDAK sehat.
+
+########################################################
+# BAGIAN A - Security Coverage Ratio
+########################################################
+[2026-09-19 22:31:49.163] [999700000000002|nas] [error] Initial Registration failed [SEMANTICALLY_INCORRECT_MESSAGE]
+[2026-09-19 22:31:49.163] [999700000000002|nas] [debug] Handling Registration Reject abnormal case
+[2026-09-19 22:31:49.163] [999700000000002|nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+[2026-09-19 22:31:49.170] [999700000000001|nas] [error] Initial Registration failed [SEMANTICALLY_INCORRECT_MESSAGE]
+[2026-09-19 22:31:49.170] [999700000000001|nas] [debug] Handling Registration Reject abnormal case
+[2026-09-19 22:31:49.170] [999700000000001|nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+
+--- [A.1] Memicu 5x siklus attach (restart pod UE manual, TIDAK memakai measure_attach_latency.py) ---
+[siklus 1/5]
+pod "ueransim-gnb-ues-6688f98bcc-bvmln" deleted from open5gs namespace
+[2026-09-19 22:35:58.550] [999700000000002|nas] [debug] Registration accept received
+[2026-09-19 22:35:58.550] [999700000000002|nas] [debug] Sending Registration Complete
+[2026-09-19 22:35:58.550] [999700000000002|nas] [info] Initial Registration is successful
+[2026-09-19 22:35:58.550] [999700000000002|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:35:58.584] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:35:58.584] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:35:58.595] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.2] is up.
+[2026-09-19 22:35:58.606] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:35:58.606] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:35:58.614] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.3] is up.
+[siklus 2/5]
+pod "ueransim-gnb-ues-6688f98bcc-62sp4" deleted from open5gs namespace
+[2026-09-19 22:36:17.772] [999700000000001|nas] [debug] Registration accept received
+[2026-09-19 22:36:17.772] [999700000000001|nas] [debug] Sending Registration Complete
+[2026-09-19 22:36:17.772] [999700000000001|nas] [info] Initial Registration is successful
+[2026-09-19 22:36:17.773] [999700000000001|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:36:17.790] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:36:17.790] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:36:17.806] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.4] is up.
+[2026-09-19 22:36:17.813] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:36:17.813] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:36:17.821] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.5] is up.
+[siklus 3/5]
+pod "ueransim-gnb-ues-6688f98bcc-gcx7b" deleted from open5gs namespace
+[2026-09-19 22:36:38.471] [999700000000002|nas] [debug] Registration accept received
+[2026-09-19 22:36:38.471] [999700000000002|nas] [debug] Sending Registration Complete
+[2026-09-19 22:36:38.471] [999700000000002|nas] [info] Initial Registration is successful
+[2026-09-19 22:36:38.471] [999700000000002|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:36:38.490] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:36:38.490] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:36:38.500] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.6] is up.
+[2026-09-19 22:36:38.508] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:36:38.508] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:36:38.516] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.7] is up.
+[siklus 4/5]
+pod "ueransim-gnb-ues-6688f98bcc-nwq2l" deleted from open5gs namespace
+[2026-09-19 22:36:58.235] [999700000000001|nas] [debug] Registration accept received
+[2026-09-19 22:36:58.235] [999700000000001|nas] [debug] Sending Registration Complete
+[2026-09-19 22:36:58.235] [999700000000001|nas] [info] Initial Registration is successful
+[2026-09-19 22:36:58.235] [999700000000001|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:36:58.252] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:36:58.252] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:36:58.261] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.8] is up.
+[2026-09-19 22:36:58.270] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:36:58.270] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:36:58.278] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.9] is up.
+[siklus 5/5]
+pod "ueransim-gnb-ues-6688f98bcc-sm6bn" deleted from open5gs namespace
+[2026-09-19 22:37:18.465] [999700000000002|nas] [debug] Registration accept received
+[2026-09-19 22:37:18.465] [999700000000002|nas] [debug] Sending Registration Complete
+[2026-09-19 22:37:18.465] [999700000000002|nas] [info] Initial Registration is successful
+[2026-09-19 22:37:18.465] [999700000000002|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:37:18.482] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:37:18.482] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:37:18.495] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.10] is up.
+[2026-09-19 22:37:18.501] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:37:18.501] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:37:18.509] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.11] is up.
+
+--- [A.2] Mengambil access log istio-proxy 10 NF SBI (jendela 5 menit terakhir) ---
+-rw-rw-r-- 1 dean dean  60451 Sep 20 05:37 logs/amf.log
+-rw-rw-r-- 1 dean dean  28451 Sep 20 05:37 logs/ausf.log
+-rw-rw-r-- 1 dean dean  15444 Sep 20 05:37 logs/bsf.log
+-rw-rw-r-- 1 dean dean 111882 Sep 20 05:37 logs/nrf.log
+-rw-rw-r-- 1 dean dean  10560 Sep 20 05:37 logs/nssf.log
+-rw-rw-r-- 1 dean dean  33858 Sep 20 05:37 logs/pcf.log
+-rw-rw-r-- 1 dean dean 437964 Sep 20 05:37 logs/scp.log
+-rw-rw-r-- 1 dean dean  38144 Sep 20 05:37 logs/smf.log
+-rw-rw-r-- 1 dean dean  83246 Sep 20 05:37 logs/udm.log
+-rw-rw-r-- 1 dean dean  48362 Sep 20 05:37 logs/udr.log
+
+--- [A.3] Analisis coverage ---
+=== Ringkasan Security Coverage (semua file) ===
+Total permintaan SBI teridentifikasi : 1254
+  - ter-mTLS (named cluster)          : 898
+  - plaintext (PassthroughCluster)     : 356
+Security Coverage Ratio               : 71.6%
+
+=== Rincian per NF (pod sumber log) ===
+amf         mtls=  170  plaintext=    0  coverage=100.0%
+ausf        mtls=   58  plaintext=    0  coverage=100.0%
+bsf         mtls=   30  plaintext=    0  coverage=100.0%
+nssf        mtls=   30  plaintext=    0  coverage=100.0%
+pcf         mtls=   68  plaintext=    0  coverage=100.0%
+scp         mtls=  302  plaintext=  356  coverage= 45.9%
+smf         mtls=   86  plaintext=    0  coverage=100.0%
+udm         mtls=  124  plaintext=    0  coverage=100.0%
+udr         mtls=   30  plaintext=    0  coverage=100.0%
+
+Salin baris 'Security Coverage Ratio' di atas ke Tabel 3.2 (baris (a), kolom Sumbu Cakupan Keamanan) pada Bab 3, gantikan placeholder '[Dihitung dari access log Envoy Tahap 2/3 -- lihat Catatan Implementasi]'.
+
+
+########################################################
+# BAGIAN B - Ablasi UPF-in-Mesh
+########################################################
+--- [B.1] Aktifkan sidecar injection pada UPF ---
+deployment.apps/open5gs-upf patched
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+deployment "open5gs-upf" successfully rolled out
+No resources found in open5gs namespace.
+
+--- [B.2] Kecualikan port N3/N4 (GTP-U 2152, PFCP 8805) dari intersepsi Envoy ---
+deployment.apps/open5gs-upf patched
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+deployment "open5gs-upf" successfully rolled out
+
+--- [B.3] Restart gNB + UE (asosiasi NGAP putus tiap topologi berubah) ---
+pod "ueransim-gnb-7d785b65d4-g24h2" deleted from open5gs namespace
+pod "ueransim-gnb-ues-6688f98bcc-7s5bp" deleted from open5gs namespace
+[2026-09-19 22:39:16.551] [999700000000001|nas] [debug] Registration accept received
+[2026-09-19 22:39:16.551] [999700000000001|nas] [debug] Sending Registration Complete
+[2026-09-19 22:39:16.551] [999700000000001|nas] [info] Initial Registration is successful
+[2026-09-19 22:39:16.551] [999700000000001|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:39:16.570] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:39:16.570] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:39:16.583] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.12] is up.
+[2026-09-19 22:39:16.588] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:39:16.588] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:39:16.595] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.13] is up.
+
+--- [B.4] Ukur throughput (10 iterasi, label upf-in-mesh) ---
+Error from server (NotFound): pods "iperf3-server" not found
+Traceback (most recent call last):
+  File "/home/dean/skripsi/scripts/measure_throughput.py", line 100, in <module>
+    main()
+  File "/home/dean/skripsi/scripts/measure_throughput.py", line 71, in main
+    server_ip = get_iperf_server_ip()
+  File "/home/dean/skripsi/scripts/measure_throughput.py", line 38, in get_iperf_server_ip
+    return subprocess.check_output(
+  File "/usr/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['kubectl', 'get', 'pod', 'iperf3-server', '-n', 'open5gs', '-o', 'jsonpath={.status.podIP}']' returned non-zero exit status 1.
+
+--- [B.5] (opsional) access log UPF untuk cek N3/N6 plaintext/mTLS ---
+
+Bagian A dan B selesai. Bagian C (cleanup) akan berjalan otomatis sekarang...
+
+=== [Bagian C - trap cleanup] Mengembalikan UPF ke kondisi normal (di luar mesh) ===
+deployment.apps/open5gs-upf patched
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+deployment "open5gs-upf" successfully rolled out
+No resources found in open5gs namespace.
+pod "ueransim-gnb-7d785b65d4-skms2" deleted from open5gs namespace
+pod "ueransim-gnb-ues-6688f98bcc-bl5fd" deleted from open5gs namespace
+--- Verifikasi attach setelah cleanup ---
+[2026-09-19 22:41:10.702] [999700000000001|nas] [debug] Registration accept received
+[2026-09-19 22:41:10.702] [999700000000001|nas] [debug] Sending Registration Complete
+[2026-09-19 22:41:10.702] [999700000000001|nas] [info] Initial Registration is successful
+[2026-09-19 22:41:10.702] [999700000000001|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:41:10.719] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:41:10.719] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:41:10.729] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.14] is up.
+[2026-09-19 22:41:10.737] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:41:10.737] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:41:10.746] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.15] is up.
+=== Bagian C selesai. UPF harus 1/1 READY di atas. ===
+
+Log lengkap run ini tersimpan di: results/pareto_validation_run_20260920-053544.log

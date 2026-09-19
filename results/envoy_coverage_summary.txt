@@ -1,0 +1,18 @@
+=== Ringkasan Security Coverage (semua file) ===
+Total permintaan SBI teridentifikasi : 1254
+  - ter-mTLS (named cluster)          : 898
+  - plaintext (PassthroughCluster)     : 356
+Security Coverage Ratio               : 71.6%
+
+=== Rincian per NF (pod sumber log) ===
+amf         mtls=  170  plaintext=    0  coverage=100.0%
+ausf        mtls=   58  plaintext=    0  coverage=100.0%
+bsf         mtls=   30  plaintext=    0  coverage=100.0%
+nssf        mtls=   30  plaintext=    0  coverage=100.0%
+pcf         mtls=   68  plaintext=    0  coverage=100.0%
+scp         mtls=  302  plaintext=  356  coverage= 45.9%
+smf         mtls=   86  plaintext=    0  coverage=100.0%
+udm         mtls=  124  plaintext=    0  coverage=100.0%
+udr         mtls=   30  plaintext=    0  coverage=100.0%
+
+Salin baris 'Security Coverage Ratio' di atas ke Tabel 3.2 (baris (a), kolom Sumbu Cakupan Keamanan) pada Bab 3, gantikan placeholder '[Dihitung dari access log Envoy Tahap 2/3 -- lihat Catatan Implementasi]'.

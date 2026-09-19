@@ -1,0 +1,108 @@
+########################################################
+# Pre-flight: pastikan iperf3-server ada & Ready
+########################################################
+iperf3-server tidak ada, deploy dari iperf3-server.yaml ...
+pod/iperf3-server created
+pod/iperf3-server condition met
+NAME            READY   STATUS    RESTARTS   AGE
+iperf3-server   1/1     Running   0          12s
+
+--- Cek cluster masih dalam kondisi normal sebelum mulai ---
+NAME                                READY   STATUS    RESTARTS       AGE
+iperf3-server                       1/1     Running   0              12s
+open5gs-amf-84c78b4b79-pq8wx        2/2     Running   16 (13m ago)   21d
+open5gs-ausf-6d85668dbb-d8pxg       2/2     Running   16 (13m ago)   21d
+open5gs-bsf-856f658d8-7l4l9         2/2     Running   16 (13m ago)   21d
+open5gs-mongodb-766db86b48-tfxd6    1/1     Running   8 (13m ago)    21d
+open5gs-nrf-56c4b4f794-2bf5c        2/2     Running   16 (13m ago)   21d
+open5gs-nssf-77c76c5c6-wj6m6        2/2     Running   16 (13m ago)   21d
+open5gs-pcf-846bd7574-cccgn         2/2     Running   28 (12m ago)   21d
+open5gs-scp-5bf665767f-6jmfx        2/2     Running   16 (13m ago)   21d
+open5gs-smf-765ccc9c45-s2pkn        2/2     Running   20 (12m ago)   21d
+open5gs-udm-7bbc89bbc8-f5lrt        2/2     Running   16 (13m ago)   21d
+open5gs-udr-7557b46fb9-9sbzp        2/2     Running   30 (12m ago)   21d
+open5gs-upf-dd99cb4c7-vcb7r         1/1     Running   0              4m54s
+open5gs-webui-7bbbb9d978-6w6p6      1/1     Running   5 (75m ago)    21d
+ueransim-gnb-7d785b65d4-ghtbc       1/1     Running   0              4m51s
+ueransim-gnb-ues-6688f98bcc-k4lw4   1/1     Running   0              3m21s
+
+########################################################
+# BAGIAN B - Ablasi UPF-in-Mesh
+########################################################
+--- [B.1] Aktifkan sidecar injection pada UPF ---
+deployment.apps/open5gs-upf patched
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+deployment "open5gs-upf" successfully rolled out
+No resources found in open5gs namespace.
+
+--- [B.2] Kecualikan port N3/N4 (GTP-U 2152, PFCP 8805) dari intersepsi Envoy ---
+deployment.apps/open5gs-upf patched (no change)
+deployment "open5gs-upf" successfully rolled out
+
+--- [B.3] Restart gNB + UE (asosiasi NGAP putus tiap topologi berubah) ---
+pod "ueransim-gnb-7d785b65d4-ghtbc" deleted from open5gs namespace
+pod "ueransim-gnb-ues-6688f98bcc-k4lw4" deleted from open5gs namespace
+[2026-09-19 22:46:11.559] [999700000000002|nas] [debug] Registration accept received
+[2026-09-19 22:46:11.559] [999700000000002|nas] [debug] Sending Registration Complete
+[2026-09-19 22:46:11.559] [999700000000002|nas] [info] Initial Registration is successful
+[2026-09-19 22:46:11.559] [999700000000002|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:46:11.582] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:46:11.582] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:46:11.593] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.16] is up.
+[2026-09-19 22:46:11.600] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:46:11.600] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:46:11.608] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.17] is up.
+
+--- [B.4] Ukur throughput (10 iterasi, label upf-in-mesh) ---
+UE pod: ueransim-gnb-ues-6688f98bcc-bw5lf, tun IP: 10.45.0.16, iperf3 server: 10.42.0.145
+kondisi: upf-in-mesh, 10 iterasi x 10s
+[1/10] iperf3 test ...
+    GAGAL, skip
+[2/10] iperf3 test ...
+    GAGAL, skip
+[3/10] iperf3 test ...
+    GAGAL, skip
+[4/10] iperf3 test ...
+    GAGAL, skip
+[5/10] iperf3 test ...
+    GAGAL, skip
+[6/10] iperf3 test ...
+    GAGAL, skip
+[7/10] iperf3 test ...
+    GAGAL, skip
+[8/10] iperf3 test ...
+    GAGAL, skip
+[9/10] iperf3 test ...
+    GAGAL, skip
+[10/10] iperf3 test ...
+    GAGAL, skip
+
+CSV tersimpan: /home/dean/skripsi/results/throughput_upf-in-mesh.csv (0 baris)
+
+--- [B.5] (opsional) access log UPF untuk cek N3/N6 plaintext/mTLS ---
+
+Bagian B selesai. Bagian C (cleanup) akan berjalan otomatis sekarang...
+
+=== [Bagian C - trap cleanup] Mengembalikan UPF ke kondisi normal (di luar mesh) ===
+deployment.apps/open5gs-upf patched
+Waiting for deployment "open5gs-upf" rollout to finish: 0 out of 1 new replicas have been updated...
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "open5gs-upf" rollout to finish: 1 old replicas are pending termination...
+deployment "open5gs-upf" successfully rolled out
+No resources found in open5gs namespace.
+pod "ueransim-gnb-7d785b65d4-t8ch9" deleted from open5gs namespace
+pod "ueransim-gnb-ues-6688f98bcc-bw5lf" deleted from open5gs namespace
+--- Verifikasi attach setelah cleanup ---
+[2026-09-19 22:48:35.597] [999700000000002|nas] [debug] Registration accept received
+[2026-09-19 22:48:35.597] [999700000000002|nas] [debug] Sending Registration Complete
+[2026-09-19 22:48:35.597] [999700000000002|nas] [info] Initial Registration is successful
+[2026-09-19 22:48:35.597] [999700000000002|nas] [debug] Sending PDU Session Establishment Request
+[2026-09-19 22:48:35.614] [999700000000001|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:48:35.614] [999700000000001|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:48:35.627] [999700000000001|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.18] is up.
+[2026-09-19 22:48:35.635] [999700000000002|nas] [debug] PDU Session Establishment Accept received
+[2026-09-19 22:48:35.635] [999700000000002|nas] [info] PDU Session establishment is successful PSI[1]
+[2026-09-19 22:48:35.642] [999700000000002|app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun1, 10.45.0.19] is up.
+=== Bagian C selesai. UPF harus 1/1 READY di atas. ===
+Log lengkap run ini tersimpan di: results/pareto_bagian_b_run_20260920-054416.log
