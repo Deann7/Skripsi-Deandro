@@ -1,0 +1,11 @@
+condition,concurrent_ues,repetitions,expected_ue_attaches,successful_ue_attaches,attach_success_rate_pct,total_attach_median_ms,total_attach_p95_ms,total_attach_mean_ms
+baseline_no_mtls,1,20,20,20,100.0,242.0,246.0,242.25
+baseline_no_mtls,2,20,40,40,100.0,65.0,239.2,80.25
+baseline_no_mtls,4,20,80,80,100.0,65.5,240.1,76.287
+baseline_no_mtls,8,20,160,160,100.0,96.0,241.2,105.094
+baseline_no_mtls,16,20,320,320,100.0,140.5,190.05,133.672
+sbi_mtls_permissive,1,20,20,20,100.0,301.5,307.0,301.6
+sbi_mtls_permissive,2,20,40,40,100.0,179.0,210.35,178.225
+sbi_mtls_permissive,4,20,80,80,100.0,174.0,296.0,177.2
+sbi_mtls_permissive,8,20,160,160,100.0,181.5,295.2,189.656
+sbi_mtls_permissive,16,20,320,320,100.0,223.0,300.0,222.262
