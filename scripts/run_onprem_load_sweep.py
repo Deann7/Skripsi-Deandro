@@ -249,13 +249,15 @@ def collect_resources(condition, load, run):
     return rows
 
 
-def coverage(condition, load, point_start):
+def coverage(condition, load, point_start, raw_log_writer):
     if condition != "sbi_mtls_permissive":
         return []
     mtls = plaintext = 0
     for nf in SIDECAR_NFS:
         output = kubectl("-n", NAMESPACE, "logs", f"deployment/open5gs-{nf}", "-c", "istio-proxy",
                          f"--since-time={point_start}", check=False)
+        raw_log_writer.writerow({"condition": condition, "concurrent_ues": load, "nf": nf,
+                                 "window_started_utc": point_start, "raw_envoy_log": output})
         mtls += len(NAMED_CLUSTER_RE.findall(output))
         plaintext += len(PASSTHROUGH_RE.findall(output))
     total = mtls + plaintext
@@ -321,15 +323,17 @@ def main():
     output_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     paths = {key: output_dir / f"load_sweep_{key}_{stamp}.csv" for key in ("raw", "resources", "coverage", "summary")}
+    paths["coverage_logs"] = output_dir / f"load_sweep_envoy_logs_{stamp}.csv"
     raw_fields = ["condition", "concurrent_ues", "run", "started_at_utc", "finished_at_utc", "imsi", "success", "failure_reason", "registration_latency_ms", "pdu_latency_ms", "total_attach_latency_ms"]
     resource_fields = ["condition", "concurrent_ues", "run", "collected_at_utc", "pod", "container", "cpu_millicores", "memory_mib"]
     coverage_fields = ["condition", "concurrent_ues", "window_started_utc", "mtls_requests", "plaintext_requests", "identified_sbi_requests", "mtls_coverage_pct", "status"]
+    coverage_log_fields = ["condition", "concurrent_ues", "nf", "window_started_utc", "raw_envoy_log"]
     try:
         validate_cluster()
         provision_subscribers(max(loads))
-        with paths["raw"].open("w", newline="") as raw_file, paths["resources"].open("w", newline="") as resource_file, paths["coverage"].open("w", newline="") as coverage_file:
-            raw_writer, resource_writer, coverage_writer = (csv.DictWriter(raw_file, fieldnames=raw_fields), csv.DictWriter(resource_file, fieldnames=resource_fields), csv.DictWriter(coverage_file, fieldnames=coverage_fields))
-            raw_writer.writeheader(); resource_writer.writeheader(); coverage_writer.writeheader()
+        with paths["raw"].open("w", newline="") as raw_file, paths["resources"].open("w", newline="") as resource_file, paths["coverage"].open("w", newline="") as coverage_file, paths["coverage_logs"].open("w", newline="") as coverage_logs_file:
+            raw_writer, resource_writer, coverage_writer, coverage_log_writer = (csv.DictWriter(raw_file, fieldnames=raw_fields), csv.DictWriter(resource_file, fieldnames=resource_fields), csv.DictWriter(coverage_file, fieldnames=coverage_fields), csv.DictWriter(coverage_logs_file, fieldnames=coverage_log_fields))
+            raw_writer.writeheader(); resource_writer.writeheader(); coverage_writer.writeheader(); coverage_log_writer.writeheader()
             raw_rows = []
             for condition in ("baseline_no_mtls", "sbi_mtls_permissive"):
                 print(f"\n=== Kondisi: {condition} ===", flush=True)
@@ -353,9 +357,9 @@ def main():
                         raw_file.flush(); resource_file.flush()
                         ok = sum(row["success"] for row in rows)
                         print(f"   run {run:02d}/{args.repetitions}: {ok}/{load} UE sukses", flush=True)
-                    for row in coverage(condition, load, point_start):
+                    for row in coverage(condition, load, point_start, coverage_log_writer):
                         coverage_writer.writerow(row)
-                    coverage_file.flush()
+                    coverage_file.flush(); coverage_logs_file.flush()
             summary_rows = summarise(raw_rows, args.repetitions, loads)
             with paths["summary"].open("w", newline="") as summary_file:
                 writer = csv.DictWriter(summary_file, fieldnames=list(summary_rows[0]))

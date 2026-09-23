@@ -1,0 +1,6 @@
+condition,concurrent_ues,window_started_utc,mtls_requests,plaintext_requests,identified_sbi_requests,mtls_coverage_pct,status,source,validation_status
+sbi_mtls_permissive,1,2026-09-22T06:36:51.312509Z,969,760,1729,56.044,ok,load_sweep_point,aggregate_only_raw_envoy_logs_not_archived
+sbi_mtls_permissive,8,2026-09-22T06:43:48.153907Z,6293,6080,12373,50.8607,ok,load_sweep_point,aggregate_only_raw_envoy_logs_not_archived
+sbi_mtls_permissive,16,2026-09-22T06:46:09.606108Z,12599,11100,23699,53.1626,ok,load_sweep_point,aggregate_only_raw_envoy_logs_not_archived
+sbi_mtls_permissive,32,2026-09-23T07:48:24.410177Z,26189,12179,38368,68.2574,ok,load_sweep_point,aggregate_only_raw_envoy_logs_not_archived
+sbi_mtls_permissive,not_attributable,,898,356,1254,71.6,legacy_aggregate_raw_lines_unavailable,prior_all_logs_aggregate,aggregate_only_raw_envoy_logs_not_archived
