@@ -151,7 +151,77 @@ Ketiga kendala pada Tabel 3.5 (Bab 3.4.3) — pemblokiran modul kernel SCTP oleh
 Bab 1.3 mengajukan tiga arah temuan yang mungkin muncul, tanpa dapat dipastikan sebelum eksperimen dijalankan. Berdasarkan hasil Sub-bab 4.1–4.4, ketiganya dapat dievaluasi sebagai berikut:
 
 1. **Salah atribusi sumber overhead** — **didukung sebagian**. Sub-bab 4.4.1 menunjukkan bahwa sebagian overhead yang terukur berasal dari *hop* proxy Envoy pada trafik yang bahkan tidak benar-benar terenkripsi (jalur `PassthroughCluster`), bukan murni dari komputasi kriptografi mTLS. Namun demikian, penelitian ini tidak mengisolasi lebih lanjut proporsi overhead yang berasal dari *proxying* semata vs kriptografi murni vs virtualisasi jaringan cloud — pemisahan ketiga komponen ini menjadi arah kerja lanjutan yang dicatat pada Bab 5.
-2. **Titik *crossover*, bukan penurunan kinerja yang konsisten** — **tidak didukung** pada skala beban yang diuji (2 UE, pengukuran *cold-attach* tunggal per iterasi). AKS tidak menunjukkan kinerja lebih baik dari on-premises pada kondisi baseline (justru sedikit lebih lambat, +7,0%, Sub-bab 4.3.1), dan overhead mTLS-nya konsisten meningkat pada kedua platform tanpa indikasi titik balik. Pengujian pada beban lebih tinggi (Tahap 4, Bab 5) diperlukan untuk menyimpulkan arah ini secara lebih meyakinkan.
+2. **Titik *crossover*, bukan penurunan kinerja yang konsisten** — hasil pengukuran awal dua UE tidak cukup untuk menguji hubungan beban. Load sweep tambahan pada Sub-bab 4.6 menguji 1–32 UE: tidak ditemukan penurunan keberhasilan attach, sedangkan latency per-run berubah secara tidak monoton. Karena titik 32 UE berasal dari sesi akuisisi berbeda, hasil ini menunjukkan pola empiris dalam rentang uji, bukan bukti titik *crossover* atau model beban tertentu.
 3. **Disparitas latensi rata-rata vs latensi ekor (*tail latency*)** — **didukung**, khususnya pada AKS. Sub-bab 4.2.1 menunjukkan p95 PDU Session Establishment pada AKS melonjak ke 222,00 ms (dibanding p50 hanya 40,00 ms) — disparitas yang jauh lebih ekstrem dibanding pola serupa pada on-premises (Tabel 4.1, p95 PDU Session 53,00 ms vs p50 41,00 ms). Ini adalah indikasi kuat bahwa **variabilitas** (bukan hanya rata-rata) latensi pada platform *managed cloud* berpotensi lebih besar — relevan langsung bagi kepatuhan SLA dan kelayakan *slice* URLLC yang mensyaratkan konsistensi latensi, bukan semata nilai rata-rata (Bab 1.3, poin 3).
 
-Secara keseluruhan, hasil penelitian ini mendukung kesimpulan bahwa overhead performa Zero Trust/mTLS pada 5G Core SBA **secara agregat konsisten lintas platform** (Sub-bab 4.3.2), namun **manifestasinya pada level detail** (distribusi antar prosedur, *tail latency*, kendala implementasi) **dipengaruhi karakteristik platform *deployment***. Kedua kesimpulan ini bersifat saling melengkapi, bukan kontradiktif, dan bersama-sama memberikan jawaban yang lebih presisi dan bernuansa terhadap pertanyaan penelitian utama (Bab 1.2) dibanding sekadar "AKS lebih lambat/cepat dari on-premises".
+
+---
+
+## 4.6 Analisis Load Sweep On-Premises
+
+Load sweep tambahan mengukur 20 run untuk setiap kombinasi kondisi dan beban 1, 2, 4, 8, 16, dan 32 UE konkuren. Satu run merupakan satu eksperimen attach serentak untuk seluruh UE. Karena UE dalam run yang sama berbagi kondisi jaringan dan sistem, statistik latency dihitung di dalam setiap run terlebih dahulu, kemudian dibandingkan antar-20 run. Interval kepercayaan (CI) 95% untuk median latency dan selisih kondisi dihitung dengan bootstrap percentile 20.000 resample pada tingkat run. Tabel serta data run-level lengkap tersedia pada `reports/load_sweep_analysis.md` dan `results/load_sweep_run_level_analysis.csv`.
+
+### 4.6.1 Latency dan Keberhasilan Attach
+
+**Tabel 4.9 — Median Total Attach per Run dan Selisih mTLS terhadap Baseline**
+
+| UE konkuren | Median baseline (ms) | Median SBI mTLS permissive (ms) | Selisih (ms, CI 95%) | Overhead relatif (CI 95%) | Keberhasilan attach |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 242,0 | 301,5 | 59,5 (57,5–61,5) | 24,6% (23,6–25,5%) | 100% |
+| 2 | 62,0 | 169,0 | 107,0 (103,5–111,2) | 172,6% (159,7–182,6%) | 100% |
+| 4 | 64,3 | 167,5 | 103,3 (95,0–110,8) | 160,7% (143,3–179,3%) | 100% |
+| 8 | 96,3 | 182,0 | 85,8 (80,0–94,8) | 89,1% (80,3–107,7%) | 100% |
+| 16 | 146,3 | 229,3 | 83,0 (62,5–106,5) | 56,8% (40,6–85,1%) | 100% |
+| 32 | 200,8 | 229,0 | 28,3 (3,0–58,0) | 14,1% (1,4–30,4%) | 100% |
+
+Setiap angka keberhasilan menunjukkan seluruh UE berhasil pada seluruh 20 run: misalnya 640/640 attach sukses untuk masing-masing kondisi pada 32 UE. Pada unit run, hasilnya 20/20 run tanpa kegagalan batch untuk setiap beban; CI Wilson 95% untuk peluang satu run penuh sukses adalah 83,9–100%. Pengamatan ini berarti tidak ditemukan batas kegagalan attach sampai 32 UE pada konfigurasi uji, bukan berarti probabilitas gagal pada populasi bernilai nol.
+
+Median latency mTLS lebih tinggi daripada baseline di keenam titik beban. Estimasi selisih median run-level berkisar 28,3–107,0 ms, dan CI bootstrap selisih tidak melintasi nol di setiap titik. Besar overhead relatif berubah dari 24,6% pada 1 UE, mencapai 172,6% pada 2 UE, lalu turun menjadi 14,1% pada 32 UE. Latency tidak naik secara monoton ketika UE ditambah: median baseline turun tajam dari 1 ke 2 UE dan kemudian meningkat kembali; pola serupa namun lebih kecil terlihat pada mTLS. Karena itu data ini tidak mendukung satu hubungan linear atau *knee point* yang konsisten. P95 dan p99 per-run tersedia pada tabel analisis; pada 32 UE median p95 adalah 241,7 ms untuk baseline dan 279,0 ms untuk mTLS.
+
+Median latency registration dan PDU mTLS juga lebih tinggi daripada baseline pada setiap beban. Angka per beban, CI, serta p95/p99 untuk registration, PDU, dan total attach tersedia di `results/load_sweep_run_level_summary_ci.csv`.
+
+### 4.6.2 CPU dan RAM per Komponen
+
+**Tabel 4.10 — Snapshot Resource Rata-Rata per Run pada Kondisi mTLS**
+
+| UE konkuren | CPU 10 sidecar (mCPU, CI 95%) | RAM 10 sidecar (MiB, CI 95%) | CPU 10 aplikasi NF (mCPU, CI 95%) | RAM 10 aplikasi NF (MiB, CI 95%) |
+|---:|---:|---:|---:|---:|
+| 1 | 49,5 (47,1–51,3) | 325,1 (321,8–328,2) | 16,2 (15,1–17,3) | 92,7 (92,2–93,2) |
+| 2 | 63,1 (59,3–66,5) | 294,5 (291,1–298,0) | 24,8 (22,8–26,6) | 99,2 (98,5–100,0) |
+| 4 | 75,2 (66,0–83,3) | 284,6 (284,4–284,8) | 33,6 (28,2–38,4) | 112,2 (110,0–114,4) |
+| 8 | 111,1 (97,2–122,8) | 285,1 (284,8–285,4) | 55,8 (47,9–62,4) | 137,1 (133,2–141,0) |
+| 16 | 162,8 (139,3–183,2) | 290,2 (289,8–290,6) | 91,5 (77,7–103,6) | 182,6 (176,8–188,3) |
+| 32 | 262,4 (223,1–292,4) | 335,6 (332,4–338,7) | 170,0 (143,1–189,2) | 156,8 (141,2–171,4) |
+
+Antara 1 dan 16 UE dalam akuisisi yang sama, CPU agregat sidecar naik dari 49,5 menjadi 162,8 mCPU, atau 3,29 kali. RAM agregat sidecar berubah dari 325,1 menjadi 290,2 MiB (turun sekitar 10,7%), sehingga pada rentang tersebut RAM sidecar relatif datar dibanding CPU. Snapshot resource 32 UE berasal dari kampanye satu titik di sesi berbeda; angka 32 UE disajikan sebagai bukti tambahan, tetapi perubahan dari 16 ke 32 UE tidak ditafsirkan sebagai tren yang sepenuhnya terkontrol. Pada setiap run, resource diambil sekali setelah attach dan bukan puncak sepanjang run. MongoDB, UPF, dan WebUI dianalisis terpisah di CSV run-level agar tidak tercampur dengan aplikasi NF atau sidecar.
+
+### 4.6.3 Cakupan mTLS dan Batas Validasi
+
+**Tabel 4.11 — Hitungan Coverage yang Tersimpan**
+
+| UE | Request diklasifikasikan mTLS | Passthrough/plaintext-classified | Coverage parser |
+|---:|---:|---:|---:|
+| 1 | 969 | 760 | 56,04% |
+| 8 | 6.293 | 6.080 | 50,86% |
+| 16 | 12.599 | 11.100 | 53,16% |
+| 32 | 26.189 | 12.179 | 68,26% |
+
+Raw log Envoy tidak disimpan pada eksperimen ini, sehingga hitungan coverage tidak dapat diaudit ulang per baris ataupun diproses kembali dengan parser independen. Jendela `--since-time` mencakup request SBI selama pengukuran, yang bisa berulang dan mencakup trafik latar belakang; denominator bukan jumlah attach UE. Perbedaan coverage antar titik beban karenanya **tidak** dinyatakan sebagai perubahan cakupan keamanan akibat beban. Pada eksperimen berikutnya, log mentah perlu disimpan bersama identitas pod/NF, waktu, beban, dan kondisi.
+
+Ringkasan coverage terdahulu sebesar 71,6% (898 request diklasifikasikan mTLS dari 1.254 request teridentifikasi) dihitung dari kumpulan log yang lebih luas dan tidak memiliki beban UE yang dapat diatribusikan. Karena jendela log dan unit agregasi berbeda, angka 71,6% tidak dibandingkan langsung dengan empat angka load sweep pada Tabel 4.11; perbedaan tersebut tidak cukup untuk menyimpulkan coverage turun atau naik.
+
+Konfigurasi disebut **SBI service-mesh dengan konfigurasi mTLS permissive dan cakupan terukur oleh parser**. PERMISSIVE mengizinkan koneksi plaintext, dan sebagian trafik tercatat sebagai Passthrough; hasil ini tidak membuktikan semua SBI terlindungi mTLS. Kegagalan STRICT tetap merupakan temuan keterbatasan arsitektur service discovery Open5GS, bukan pengukuran throughput.
+
+![Median total attach menurut beban](../results/load_sweep_figures/latency_median.png)
+
+![P95 total attach per run](../results/load_sweep_figures/latency_p95.png)
+
+![CPU aplikasi NF dan sidecar](../results/load_sweep_figures/resource_cpu.png)
+
+![RAM aplikasi NF dan sidecar](../results/load_sweep_figures/resource_ram.png)
+
+![Keberhasilan attach](../results/load_sweep_figures/success_rate.png)
+
+### 4.6.4 Jawaban atas Pertanyaan Beban
+
+Pada beban yang diuji, kenaikan UE berkaitan dengan peningkatan CPU aplikasi NF dan sidecar, sedangkan RAM sidecar cenderung stabil pada 1–16 UE. Attach success tetap 100% sampai 32 UE. mTLS menambah latency median pada semua beban dengan selisih yang terukur, tetapi besar overhead berubah menurut load dan tidak mengikuti kenaikan linear. Hasil mengidentifikasi overhead latency/resource dalam rentang eksperimen, tetapi belum menentukan titik beban gagal karena belum ada kegagalan sampai 32 UE. Kesimpulan cakupan keamanan dibatasi oleh ketiadaan log mentah.

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="32" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold">Median attach latency per run (ms)</text>
+<line x1="95" y1="425.0" x2="840" y2="425.0" stroke="#e5e7eb"/>
+<text x="83" y="430.0" text-anchor="end" font-family="sans-serif" font-size="12">0</text>
+<line x1="95" y1="355.0" x2="840" y2="355.0" stroke="#e5e7eb"/>
+<text x="83" y="360.0" text-anchor="end" font-family="sans-serif" font-size="12">71</text>
+<line x1="95" y1="285.0" x2="840" y2="285.0" stroke="#e5e7eb"/>
+<text x="83" y="290.0" text-anchor="end" font-family="sans-serif" font-size="12">142</text>
+<line x1="95" y1="215.0" x2="840" y2="215.0" stroke="#e5e7eb"/>
+<text x="83" y="220.0" text-anchor="end" font-family="sans-serif" font-size="12">213</text>
+<line x1="95" y1="145.0" x2="840" y2="145.0" stroke="#e5e7eb"/>
+<text x="83" y="150.0" text-anchor="end" font-family="sans-serif" font-size="12">285</text>
+<line x1="95" y1="75.0" x2="840" y2="75.0" stroke="#e5e7eb"/>
+<text x="83" y="80.0" text-anchor="end" font-family="sans-serif" font-size="12">356</text>
+<line x1="95.0" y1="425" x2="95.0" y2="430" stroke="#374151"/>
+<text x="95.0" y="450" text-anchor="middle" font-family="sans-serif" font-size="12">1</text>
+<line x1="244.0" y1="425" x2="244.0" y2="430" stroke="#374151"/>
+<text x="244.0" y="450" text-anchor="middle" font-family="sans-serif" font-size="12">2</text>
+<line x1="393.0" y1="425" x2="393.0" y2="430" stroke="#374151"/>
+<text x="393.0" y="450" text-anchor="middle" font-family="sans-serif" font-size="12">4</text>
+<line x1="542.0" y1="425" x2="542.0" y2="430" stroke="#374151"/>
+<text x="542.0" y="450" text-anchor="middle" font-family="sans-serif" font-size="12">8</text>
+<line x1="691.0" y1="425" x2="691.0" y2="430" stroke="#374151"/>
+<text x="691.0" y="450" text-anchor="middle" font-family="sans-serif" font-size="12">16</text>
+<line x1="840.0" y1="425" x2="840.0" y2="430" stroke="#374151"/>
+<text x="840.0" y="450" text-anchor="middle" font-family="sans-serif" font-size="12">32</text>
+<line x1="95" y1="75" x2="95" y2="425" stroke="#374151"/>
+<line x1="95" y1="425" x2="840" y2="425" stroke="#374151"/>
+<text x="450.0" y="495" text-anchor="middle" font-family="sans-serif" font-size="14">Concurrent UE</text>
+<text transform="translate(25 250.0) rotate(-90)" text-anchor="middle" font-family="sans-serif" font-size="14">Latency (ms)</text>
+<polyline points="95.0,186.9 244.0,364.0 393.0,361.8 542.0,330.3 691.0,281.1 840.0,227.5" fill="none" stroke="#0891b2" stroke-width="3"/>
+<line x1="95.0" y1="187.9" x2="95.0" y2="185.4" stroke="#0891b2" stroke-width="2"/>
+<line x1="90.0" y1="187.9" x2="100.0" y2="187.9" stroke="#0891b2"/>
+<line x1="90.0" y1="185.4" x2="100.0" y2="185.4" stroke="#0891b2"/>
+<circle cx="95.0" cy="186.9" r="4.5" fill="#0891b2"/>
+<line x1="244.0" y1="366.0" x2="244.0" y2="361.3" stroke="#0891b2" stroke-width="2"/>
+<line x1="239.0" y1="366.0" x2="249.0" y2="366.0" stroke="#0891b2"/>
+<line x1="239.0" y1="361.3" x2="249.0" y2="361.3" stroke="#0891b2"/>
+<circle cx="244.0" cy="364.0" r="4.5" fill="#0891b2"/>
+<line x1="393.0" y1="365.2" x2="393.0" y2="357.9" stroke="#0891b2" stroke-width="2"/>
+<line x1="388.0" y1="365.2" x2="398.0" y2="365.2" stroke="#0891b2"/>
+<line x1="388.0" y1="357.9" x2="398.0" y2="357.9" stroke="#0891b2"/>
+<circle cx="393.0" cy="361.8" r="4.5" fill="#0891b2"/>
+<line x1="542.0" y1="338.4" x2="542.0" y2="326.4" stroke="#0891b2" stroke-width="2"/>
+<line x1="537.0" y1="338.4" x2="547.0" y2="338.4" stroke="#0891b2"/>
+<line x1="537.0" y1="326.4" x2="547.0" y2="326.4" stroke="#0891b2"/>
+<circle cx="542.0" cy="330.3" r="4.5" fill="#0891b2"/>
+<line x1="691.0" y1="302.3" x2="691.0" y2="269.1" stroke="#0891b2" stroke-width="2"/>
+<line x1="686.0" y1="302.3" x2="696.0" y2="302.3" stroke="#0891b2"/>
+<line x1="686.0" y1="269.1" x2="696.0" y2="269.1" stroke="#0891b2"/>
+<circle cx="691.0" cy="281.1" r="4.5" fill="#0891b2"/>
+<line x1="840.0" y1="239.3" x2="840.0" y2="208.1" stroke="#0891b2" stroke-width="2"/>
+<line x1="835.0" y1="239.3" x2="845.0" y2="239.3" stroke="#0891b2"/>
+<line x1="835.0" y1="208.1" x2="845.0" y2="208.1" stroke="#0891b2"/>
+<circle cx="840.0" cy="227.5" r="4.5" fill="#0891b2"/>
+<line x1="95" y1="462" x2="120" y2="462" stroke="#0891b2" stroke-width="3"/>
+<text x="127" y="467" font-family="sans-serif" font-size="12">Baseline</text>
+<polyline points="95.0,128.4 244.0,258.7 393.0,260.2 542.0,246.0 691.0,199.5 840.0,199.7" fill="none" stroke="#0891b2" stroke-width="3"/>
+<line x1="95.0" y1="129.9" x2="95.0" y2="126.9" stroke="#0891b2" stroke-width="2"/>
+<line x1="90.0" y1="129.9" x2="100.0" y2="129.9" stroke="#0891b2"/>
+<line x1="90.0" y1="126.9" x2="100.0" y2="126.9" stroke="#0891b2"/>
+<circle cx="95.0" cy="128.4" r="4.5" fill="#0891b2"/>
+<line x1="244.0" y1="260.5" x2="244.0" y2="255.1" stroke="#0891b2" stroke-width="2"/>
+<line x1="239.0" y1="260.5" x2="249.0" y2="260.5" stroke="#0891b2"/>
+<line x1="239.0" y1="255.1" x2="249.0" y2="255.1" stroke="#0891b2"/>
+<circle cx="244.0" cy="258.7" r="4.5" fill="#0891b2"/>
+<line x1="393.0" y1="267.6" x2="393.0" y2="254.6" stroke="#0891b2" stroke-width="2"/>
+<line x1="388.0" y1="267.6" x2="398.0" y2="267.6" stroke="#0891b2"/>
+<line x1="388.0" y1="254.6" x2="398.0" y2="254.6" stroke="#0891b2"/>
+<circle cx="393.0" cy="260.2" r="4.5" fill="#0891b2"/>
+<line x1="542.0" y1="249.6" x2="542.0" y2="242.3" stroke="#0891b2" stroke-width="2"/>
+<line x1="537.0" y1="249.6" x2="547.0" y2="249.6" stroke="#0891b2"/>
+<line x1="537.0" y1="242.3" x2="547.0" y2="242.3" stroke="#0891b2"/>
+<circle cx="542.0" cy="246.0" r="4.5" fill="#0891b2"/>
+<line x1="691.0" y1="217.4" x2="691.0" y2="192.8" stroke="#0891b2" stroke-width="2"/>
+<line x1="686.0" y1="217.4" x2="696.0" y2="217.4" stroke="#0891b2"/>
+<line x1="686.0" y1="192.8" x2="696.0" y2="192.8" stroke="#0891b2"/>
+<circle cx="691.0" cy="199.5" r="4.5" fill="#0891b2"/>
+<line x1="840.0" y1="211.5" x2="840.0" y2="176.8" stroke="#0891b2" stroke-width="2"/>
+<line x1="835.0" y1="211.5" x2="845.0" y2="211.5" stroke="#0891b2"/>
+<line x1="835.0" y1="176.8" x2="845.0" y2="176.8" stroke="#0891b2"/>
+<circle cx="840.0" cy="199.7" r="4.5" fill="#0891b2"/>
+<line x1="315" y1="462" x2="340" y2="462" stroke="#0891b2" stroke-width="3"/>
+<text x="347" y="467" font-family="sans-serif" font-size="12">SBI mTLS permissive</text>
+</svg>

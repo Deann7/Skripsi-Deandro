@@ -76,9 +76,9 @@ def validate_cluster():
         raise RuntimeError("PeerAuthentication PERMISSIVE tidak ditemukan; eksperimen dihentikan")
 
 
-def provision_subscribers():
+def provision_subscribers(max_ue):
     commands = []
-    for i in range(3, 17):
+    for i in range(3, max_ue + 1):
         commands.append(
             f"open5gs-dbctl add_ue_with_slice {imsi(i)} "
             "465B5CE8B199B49FAA5F0A2EE238A6BC E8ED289DEBA952E4283B54E88E6183CA "
@@ -249,13 +249,15 @@ def collect_resources(condition, load, run):
     return rows
 
 
-def coverage(condition, load, point_start):
-    if condition != "sbi_mtls_permissive" or load not in (1, 8, 16):
+def coverage(condition, load, point_start, raw_log_writer):
+    if condition != "sbi_mtls_permissive":
         return []
     mtls = plaintext = 0
     for nf in SIDECAR_NFS:
         output = kubectl("-n", NAMESPACE, "logs", f"deployment/open5gs-{nf}", "-c", "istio-proxy",
                          f"--since-time={point_start}", check=False)
+        raw_log_writer.writerow({"condition": condition, "concurrent_ues": load, "nf": nf,
+                                 "window_started_utc": point_start, "raw_envoy_log": output})
         mtls += len(NAMED_CLUSTER_RE.findall(output))
         plaintext += len(PASSTHROUGH_RE.findall(output))
     total = mtls + plaintext
@@ -276,10 +278,10 @@ def percentile(values, p):
     return round(values[lower] + (values[upper] - values[lower]) * (position - lower), 3)
 
 
-def summarise(raw_rows, repetitions):
+def summarise(raw_rows, repetitions, loads):
     output = []
     for condition in ("baseline_no_mtls", "sbi_mtls_permissive"):
-        for load in LOAD_POINTS:
+        for load in loads:
             rows = [r for r in raw_rows if r["condition"] == condition and int(r["concurrent_ues"]) == load]
             successes = [float(r["total_attach_latency_ms"]) for r in rows if int(r["success"]) == 1]
             expected = repetitions * load
@@ -305,28 +307,38 @@ def successful_warmup(load):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--repetitions", type=int, default=20)
+    parser.add_argument("--loads", default=",".join(map(str, LOAD_POINTS)),
+                        help="Jumlah UE konkuren, dipisahkan koma; contoh: 32 atau 1,2,4,8,16")
     parser.add_argument("--output-dir", default="/home/dean/skripsi/results")
     args = parser.parse_args()
     if args.repetitions < 1:
         raise SystemExit("--repetitions harus minimal 1")
+    try:
+        loads = [int(value) for value in args.loads.split(",")]
+    except ValueError as exc:
+        raise SystemExit("--loads harus berupa bilangan bulat dipisahkan koma") from exc
+    if not loads or any(load < 1 for load in loads):
+        raise SystemExit("--loads harus berisi bilangan bulat positif")
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     paths = {key: output_dir / f"load_sweep_{key}_{stamp}.csv" for key in ("raw", "resources", "coverage", "summary")}
+    paths["coverage_logs"] = output_dir / f"load_sweep_envoy_logs_{stamp}.csv"
     raw_fields = ["condition", "concurrent_ues", "run", "started_at_utc", "finished_at_utc", "imsi", "success", "failure_reason", "registration_latency_ms", "pdu_latency_ms", "total_attach_latency_ms"]
     resource_fields = ["condition", "concurrent_ues", "run", "collected_at_utc", "pod", "container", "cpu_millicores", "memory_mib"]
     coverage_fields = ["condition", "concurrent_ues", "window_started_utc", "mtls_requests", "plaintext_requests", "identified_sbi_requests", "mtls_coverage_pct", "status"]
+    coverage_log_fields = ["condition", "concurrent_ues", "nf", "window_started_utc", "raw_envoy_log"]
     try:
         validate_cluster()
-        provision_subscribers()
-        with paths["raw"].open("w", newline="") as raw_file, paths["resources"].open("w", newline="") as resource_file, paths["coverage"].open("w", newline="") as coverage_file:
-            raw_writer, resource_writer, coverage_writer = (csv.DictWriter(raw_file, fieldnames=raw_fields), csv.DictWriter(resource_file, fieldnames=resource_fields), csv.DictWriter(coverage_file, fieldnames=coverage_fields))
-            raw_writer.writeheader(); resource_writer.writeheader(); coverage_writer.writeheader()
+        provision_subscribers(max(loads))
+        with paths["raw"].open("w", newline="") as raw_file, paths["resources"].open("w", newline="") as resource_file, paths["coverage"].open("w", newline="") as coverage_file, paths["coverage_logs"].open("w", newline="") as coverage_logs_file:
+            raw_writer, resource_writer, coverage_writer, coverage_log_writer = (csv.DictWriter(raw_file, fieldnames=raw_fields), csv.DictWriter(resource_file, fieldnames=resource_fields), csv.DictWriter(coverage_file, fieldnames=coverage_fields), csv.DictWriter(coverage_logs_file, fieldnames=coverage_log_fields))
+            raw_writer.writeheader(); resource_writer.writeheader(); coverage_writer.writeheader(); coverage_log_writer.writeheader()
             raw_rows = []
             for condition in ("baseline_no_mtls", "sbi_mtls_permissive"):
                 print(f"\n=== Kondisi: {condition} ===", flush=True)
                 set_condition(condition)
-                for load in LOAD_POINTS:
+                for load in loads:
                     print(f"-- {load} UE konkuren: warm-up", flush=True)
                     set_ue_count(load)
                     successful_warmup(load)  # warm-up excluded from analysis
@@ -345,10 +357,10 @@ def main():
                         raw_file.flush(); resource_file.flush()
                         ok = sum(row["success"] for row in rows)
                         print(f"   run {run:02d}/{args.repetitions}: {ok}/{load} UE sukses", flush=True)
-                    for row in coverage(condition, load, point_start):
+                    for row in coverage(condition, load, point_start, coverage_log_writer):
                         coverage_writer.writerow(row)
-                    coverage_file.flush()
-            summary_rows = summarise(raw_rows, args.repetitions)
+                    coverage_file.flush(); coverage_logs_file.flush()
+            summary_rows = summarise(raw_rows, args.repetitions, loads)
             with paths["summary"].open("w", newline="") as summary_file:
                 writer = csv.DictWriter(summary_file, fieldnames=list(summary_rows[0]))
                 writer.writeheader(); writer.writerows(summary_rows)
