@@ -1,2 +1,0 @@
-condition,concurrent_ues,run,started_at_utc,finished_at_utc,imsi,success,failure_reason,registration_latency_ms,pdu_latency_ms,total_attach_latency_ms
-baseline_no_mtls,1,1,2026-09-21T14:00:03.969913Z,2026-09-21T14:02:11.674341Z,999700000000001,0,missing_rrc_registration_pdu_request_pdu_success,,,

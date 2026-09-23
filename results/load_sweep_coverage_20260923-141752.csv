@@ -1,1 +1,2 @@
 condition,concurrent_ues,window_started_utc,mtls_requests,plaintext_requests,identified_sbi_requests,mtls_coverage_pct,status
+sbi_mtls_permissive,32,2026-09-23T07:48:24.410177Z,26189,12179,38368,68.2574,ok

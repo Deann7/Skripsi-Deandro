@@ -76,9 +76,9 @@ def validate_cluster():
         raise RuntimeError("PeerAuthentication PERMISSIVE tidak ditemukan; eksperimen dihentikan")
 
 
-def provision_subscribers():
+def provision_subscribers(max_ue):
     commands = []
-    for i in range(3, 17):
+    for i in range(3, max_ue + 1):
         commands.append(
             f"open5gs-dbctl add_ue_with_slice {imsi(i)} "
             "465B5CE8B199B49FAA5F0A2EE238A6BC E8ED289DEBA952E4283B54E88E6183CA "
@@ -250,7 +250,7 @@ def collect_resources(condition, load, run):
 
 
 def coverage(condition, load, point_start):
-    if condition != "sbi_mtls_permissive" or load not in (1, 8, 16):
+    if condition != "sbi_mtls_permissive":
         return []
     mtls = plaintext = 0
     for nf in SIDECAR_NFS:
@@ -276,10 +276,10 @@ def percentile(values, p):
     return round(values[lower] + (values[upper] - values[lower]) * (position - lower), 3)
 
 
-def summarise(raw_rows, repetitions):
+def summarise(raw_rows, repetitions, loads):
     output = []
     for condition in ("baseline_no_mtls", "sbi_mtls_permissive"):
-        for load in LOAD_POINTS:
+        for load in loads:
             rows = [r for r in raw_rows if r["condition"] == condition and int(r["concurrent_ues"]) == load]
             successes = [float(r["total_attach_latency_ms"]) for r in rows if int(r["success"]) == 1]
             expected = repetitions * load
@@ -305,10 +305,18 @@ def successful_warmup(load):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--repetitions", type=int, default=20)
+    parser.add_argument("--loads", default=",".join(map(str, LOAD_POINTS)),
+                        help="Jumlah UE konkuren, dipisahkan koma; contoh: 32 atau 1,2,4,8,16")
     parser.add_argument("--output-dir", default="/home/dean/skripsi/results")
     args = parser.parse_args()
     if args.repetitions < 1:
         raise SystemExit("--repetitions harus minimal 1")
+    try:
+        loads = [int(value) for value in args.loads.split(",")]
+    except ValueError as exc:
+        raise SystemExit("--loads harus berupa bilangan bulat dipisahkan koma") from exc
+    if not loads or any(load < 1 for load in loads):
+        raise SystemExit("--loads harus berisi bilangan bulat positif")
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
@@ -318,7 +326,7 @@ def main():
     coverage_fields = ["condition", "concurrent_ues", "window_started_utc", "mtls_requests", "plaintext_requests", "identified_sbi_requests", "mtls_coverage_pct", "status"]
     try:
         validate_cluster()
-        provision_subscribers()
+        provision_subscribers(max(loads))
         with paths["raw"].open("w", newline="") as raw_file, paths["resources"].open("w", newline="") as resource_file, paths["coverage"].open("w", newline="") as coverage_file:
             raw_writer, resource_writer, coverage_writer = (csv.DictWriter(raw_file, fieldnames=raw_fields), csv.DictWriter(resource_file, fieldnames=resource_fields), csv.DictWriter(coverage_file, fieldnames=coverage_fields))
             raw_writer.writeheader(); resource_writer.writeheader(); coverage_writer.writeheader()
@@ -326,7 +334,7 @@ def main():
             for condition in ("baseline_no_mtls", "sbi_mtls_permissive"):
                 print(f"\n=== Kondisi: {condition} ===", flush=True)
                 set_condition(condition)
-                for load in LOAD_POINTS:
+                for load in loads:
                     print(f"-- {load} UE konkuren: warm-up", flush=True)
                     set_ue_count(load)
                     successful_warmup(load)  # warm-up excluded from analysis
@@ -348,7 +356,7 @@ def main():
                     for row in coverage(condition, load, point_start):
                         coverage_writer.writerow(row)
                     coverage_file.flush()
-            summary_rows = summarise(raw_rows, args.repetitions)
+            summary_rows = summarise(raw_rows, args.repetitions, loads)
             with paths["summary"].open("w", newline="") as summary_file:
                 writer = csv.DictWriter(summary_file, fieldnames=list(summary_rows[0]))
                 writer.writeheader(); writer.writerows(summary_rows)
