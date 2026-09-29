@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-09-29T14:20:39.165055+00:00",
+  "finished_utc": "2026-09-29T14:20:51.255896+00:00",
+  "ue_pod": "ueransim-gnb-ues-6c98b97647-xtl5t",
+  "metrics": [
+    {
+      "imsi": "999700000000001",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 117.0,
+      "pdu_latency_ms": 35.0,
+      "total_attach_latency_ms": 152.0
+    },
+    {
+      "imsi": "999700000000002",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 83.0,
+      "pdu_latency_ms": 36.0,
+      "total_attach_latency_ms": 119.0
+    },
+    {
+      "imsi": "999700000000003",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 91.0,
+      "pdu_latency_ms": 31.0,
+      "total_attach_latency_ms": 122.0
+    },
+    {
+      "imsi": "999700000000004",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 95.0,
+      "pdu_latency_ms": 56.0,
+      "total_attach_latency_ms": 151.0
+    },
+    {
+      "imsi": "999700000000005",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 60.0,
+      "pdu_latency_ms": 42.0,
+      "total_attach_latency_ms": 102.0
+    },
+    {
+      "imsi": "999700000000006",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 94.0,
+      "pdu_latency_ms": 59.0,
+      "total_attach_latency_ms": 153.0
+    },
+    {
+      "imsi": "999700000000007",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 83.0,
+      "pdu_latency_ms": 43.0,
+      "total_attach_latency_ms": 126.0
+    },
+    {
+      "imsi": "999700000000008",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 84.0,
+      "pdu_latency_ms": 36.0,
+      "total_attach_latency_ms": 120.0
+    }
+  ],
+  "note": "focused packet trace; excluded from load sweep statistics"
+}

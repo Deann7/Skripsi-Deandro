@@ -1,0 +1,9 @@
+condition,concurrent_ues,run,imsi,success,failure_reason,registration_latency_ms,pdu_latency_ms,total_attach_latency_ms,role
+sbi_mtls_permissive,8,2,999700000000001,1,,57.0,38.0,95.0,trace_only_not_load_sweep
+sbi_mtls_permissive,8,2,999700000000002,1,,76.0,38.0,114.0,trace_only_not_load_sweep
+sbi_mtls_permissive,8,2,999700000000003,1,,55.0,22.0,77.0,trace_only_not_load_sweep
+sbi_mtls_permissive,8,2,999700000000004,1,,86.0,50.0,136.0,trace_only_not_load_sweep
+sbi_mtls_permissive,8,2,999700000000005,1,,86.0,49.0,135.0,trace_only_not_load_sweep
+sbi_mtls_permissive,8,2,999700000000006,1,,104.0,36.0,140.0,trace_only_not_load_sweep
+sbi_mtls_permissive,8,2,999700000000007,1,,68.0,44.0,112.0,trace_only_not_load_sweep
+sbi_mtls_permissive,8,2,999700000000008,1,,106.0,35.0,141.0,trace_only_not_load_sweep

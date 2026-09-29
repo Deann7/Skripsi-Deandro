@@ -1,0 +1,84 @@
+2026-09-29T20:53:54.887185703+07:00 GNB_IP: 10.42.0.248
+2026-09-29T20:53:54.888774584+07:00 Launching ue: nr-ue -c ue.yaml
+2026-09-29T20:53:54.892156362+07:00 UERANSIM v3.2.6
+2026-09-29T20:53:54.892745915+07:00 [2026-09-29 13:53:54.892] [nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+2026-09-29T20:53:54.893219457+07:00 [2026-09-29 13:53:54.893] [rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+2026-09-29T20:53:54.893379959+07:00 [2026-09-29 13:53:54.893] [nas] [info] Selected plmn[999/70]
+2026-09-29T20:53:54.893393648+07:00 [2026-09-29 13:53:54.893] [rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+2026-09-29T20:53:54.893406150+07:00 [2026-09-29 13:53:54.893] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-09-29T20:53:54.893416068+07:00 [2026-09-29 13:53:54.893] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+2026-09-29T20:53:54.893420818+07:00 [2026-09-29 13:53:54.893] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+2026-09-29T20:53:54.893463353+07:00 [2026-09-29 13:53:54.893] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-09-29T20:53:54.893470966+07:00 [2026-09-29 13:53:54.893] [nas] [debug] Sending Initial Registration
+2026-09-29T20:53:54.893512802+07:00 [2026-09-29 13:53:54.893] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+2026-09-29T20:53:54.893519088+07:00 [2026-09-29 13:53:54.893] [rrc] [debug] Sending RRC Setup Request
+2026-09-29T20:53:54.893795251+07:00 [2026-09-29 13:53:54.893] [rrc] [info] RRC connection established
+2026-09-29T20:53:54.893807195+07:00 [2026-09-29 13:53:54.893] [rrc] [info] UE switches to state [RRC-CONNECTED]
+2026-09-29T20:53:54.893811106+07:00 [2026-09-29 13:53:54.893] [nas] [info] UE switches to state [CM-CONNECTED]
+2026-09-29T20:54:09.907182279+07:00 [2026-09-29 13:54:09.907] [nas] [debug] NAS timer[3510] expired [1]
+2026-09-29T20:54:09.907211893+07:00 [2026-09-29 13:54:09.907] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-09-29T20:54:09.907222230+07:00 [2026-09-29 13:54:09.907] [nas] [info] UE switches to state [5U2-NOT-UPDATED]
+2026-09-29T20:54:09.907231799+07:00 [2026-09-29 13:54:09.907] [nas] [info] Performing local release of NAS connection
+2026-09-29T20:54:09.907239062+07:00 [2026-09-29 13:54:09.907] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+2026-09-29T20:54:09.907245279+07:00 [2026-09-29 13:54:09.907] [rrc] [info] UE switches to state [RRC-IDLE]
+2026-09-29T20:54:09.907251844+07:00 [2026-09-29 13:54:09.907] [nas] [info] UE switches to state [CM-IDLE]
+2026-09-29T20:54:19.917132130+07:00 [2026-09-29 13:54:19.917] [nas] [debug] NAS timer[3511] expired [1]
+2026-09-29T20:54:19.917166982+07:00 [2026-09-29 13:54:19.917] [nas] [debug] Initial registration required due to [T3511-EXPIRY-IN-ATT-REG]
+2026-09-29T20:54:19.917193732+07:00 [2026-09-29 13:54:19.917] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-09-29T20:54:19.917213777+07:00 [2026-09-29 13:54:19.917] [nas] [debug] Sending Initial Registration
+2026-09-29T20:54:19.917238223+07:00 [2026-09-29 13:54:19.917] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+2026-09-29T20:54:19.917247652+07:00 [2026-09-29 13:54:19.917] [rrc] [debug] Sending RRC Setup Request
+2026-09-29T20:54:19.917693257+07:00 [2026-09-29 13:54:19.917] [rrc] [info] RRC connection established
+2026-09-29T20:54:19.917704711+07:00 [2026-09-29 13:54:19.917] [rrc] [info] UE switches to state [RRC-CONNECTED]
+2026-09-29T20:54:19.917711346+07:00 [2026-09-29 13:54:19.917] [nas] [info] UE switches to state [CM-CONNECTED]
+2026-09-29T20:54:34.932184559+07:00 [2026-09-29 13:54:34.932] [nas] [debug] NAS timer[3510] expired [1]
+2026-09-29T20:54:34.932219341+07:00 [2026-09-29 13:54:34.932] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-09-29T20:54:34.932277522+07:00 [2026-09-29 13:54:34.932] [nas] [info] Performing local release of NAS connection
+2026-09-29T20:54:34.932291770+07:00 [2026-09-29 13:54:34.932] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+2026-09-29T20:54:34.932314120+07:00 [2026-09-29 13:54:34.932] [rrc] [info] UE switches to state [RRC-IDLE]
+2026-09-29T20:54:34.932329555+07:00 [2026-09-29 13:54:34.932] [nas] [info] UE switches to state [CM-IDLE]
+2026-09-29T20:54:44.942232605+07:00 [2026-09-29 13:54:44.942] [nas] [debug] NAS timer[3511] expired [1]
+2026-09-29T20:54:44.942273674+07:00 [2026-09-29 13:54:44.942] [nas] [debug] Initial registration required due to [T3511-EXPIRY-IN-ATT-REG]
+2026-09-29T20:54:44.942282544+07:00 [2026-09-29 13:54:44.942] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-09-29T20:54:44.942290715+07:00 [2026-09-29 13:54:44.942] [nas] [debug] Sending Initial Registration
+2026-09-29T20:54:44.942324450+07:00 [2026-09-29 13:54:44.942] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+2026-09-29T20:54:44.942350013+07:00 [2026-09-29 13:54:44.942] [rrc] [debug] Sending RRC Setup Request
+2026-09-29T20:54:44.942975048+07:00 [2026-09-29 13:54:44.942] [rrc] [info] RRC connection established
+2026-09-29T20:54:44.943020237+07:00 [2026-09-29 13:54:44.942] [rrc] [info] UE switches to state [RRC-CONNECTED]
+2026-09-29T20:54:44.943034625+07:00 [2026-09-29 13:54:44.942] [nas] [info] UE switches to state [CM-CONNECTED]
+2026-09-29T20:54:59.957179309+07:00 [2026-09-29 13:54:59.957] [nas] [debug] NAS timer[3510] expired [1]
+2026-09-29T20:54:59.957221774+07:00 [2026-09-29 13:54:59.957] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-09-29T20:54:59.957230714+07:00 [2026-09-29 13:54:59.957] [nas] [info] Performing local release of NAS connection
+2026-09-29T20:54:59.957240353+07:00 [2026-09-29 13:54:59.957] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+2026-09-29T20:54:59.957250829+07:00 [2026-09-29 13:54:59.957] [rrc] [info] UE switches to state [RRC-IDLE]
+2026-09-29T20:54:59.957257534+07:00 [2026-09-29 13:54:59.957] [nas] [info] UE switches to state [CM-IDLE]
+2026-09-29T20:55:09.967108698+07:00 [2026-09-29 13:55:09.967] [nas] [debug] NAS timer[3511] expired [1]
+2026-09-29T20:55:09.967145855+07:00 [2026-09-29 13:55:09.967] [nas] [debug] Initial registration required due to [T3511-EXPIRY-IN-ATT-REG]
+2026-09-29T20:55:09.967152630+07:00 [2026-09-29 13:55:09.967] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-09-29T20:55:09.967158357+07:00 [2026-09-29 13:55:09.967] [nas] [debug] Sending Initial Registration
+2026-09-29T20:55:09.967174002+07:00 [2026-09-29 13:55:09.967] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+2026-09-29T20:55:09.967180288+07:00 [2026-09-29 13:55:09.967] [rrc] [debug] Sending RRC Setup Request
+2026-09-29T20:55:09.967520359+07:00 [2026-09-29 13:55:09.967] [rrc] [info] RRC connection established
+2026-09-29T20:55:09.967529439+07:00 [2026-09-29 13:55:09.967] [rrc] [info] UE switches to state [RRC-CONNECTED]
+2026-09-29T20:55:09.967545643+07:00 [2026-09-29 13:55:09.967] [nas] [info] UE switches to state [CM-CONNECTED]
+2026-09-29T20:55:24.982147327+07:00 [2026-09-29 13:55:24.982] [nas] [debug] NAS timer[3510] expired [1]
+2026-09-29T20:55:24.982180642+07:00 [2026-09-29 13:55:24.982] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-09-29T20:55:24.982189163+07:00 [2026-09-29 13:55:24.982] [nas] [info] Performing local release of NAS connection
+2026-09-29T20:55:24.982197335+07:00 [2026-09-29 13:55:24.982] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+2026-09-29T20:55:24.982232466+07:00 [2026-09-29 13:55:24.982] [rrc] [info] UE switches to state [RRC-IDLE]
+2026-09-29T20:55:24.982247134+07:00 [2026-09-29 13:55:24.982] [nas] [info] UE switches to state [CM-IDLE]
+2026-09-29T20:55:34.992171734+07:00 [2026-09-29 13:55:34.992] [nas] [debug] NAS timer[3511] expired [1]
+2026-09-29T20:55:34.992201767+07:00 [2026-09-29 13:55:34.992] [nas] [debug] Initial registration required due to [T3511-EXPIRY-IN-ATT-REG]
+2026-09-29T20:55:34.992209450+07:00 [2026-09-29 13:55:34.992] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-09-29T20:55:34.992217063+07:00 [2026-09-29 13:55:34.992] [nas] [debug] Sending Initial Registration
+2026-09-29T20:55:34.992233267+07:00 [2026-09-29 13:55:34.992] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+2026-09-29T20:55:34.992239483+07:00 [2026-09-29 13:55:34.992] [rrc] [debug] Sending RRC Setup Request
+2026-09-29T20:55:34.992562442+07:00 [2026-09-29 13:55:34.992] [rrc] [info] RRC connection established
+2026-09-29T20:55:34.992574316+07:00 [2026-09-29 13:55:34.992] [rrc] [info] UE switches to state [RRC-CONNECTED]
+2026-09-29T20:55:34.992586329+07:00 [2026-09-29 13:55:34.992] [nas] [info] UE switches to state [CM-CONNECTED]
+2026-09-29T20:55:50.007150592+07:00 [2026-09-29 13:55:50.007] [nas] [debug] NAS timer[3510] expired [1]
+2026-09-29T20:55:50.007177202+07:00 [2026-09-29 13:55:50.007] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-09-29T20:55:50.007183977+07:00 [2026-09-29 13:55:50.007] [nas] [info] Performing local release of NAS connection
+2026-09-29T20:55:50.007189285+07:00 [2026-09-29 13:55:50.007] [nas] [info] UE switches to state [MM-DEREGISTERED/ATTEMPTING-REGISTRATION]
+2026-09-29T20:55:50.007194454+07:00 [2026-09-29 13:55:50.007] [rrc] [info] UE switches to state [RRC-IDLE]
+2026-09-29T20:55:50.007207235+07:00 [2026-09-29 13:55:50.007] [nas] [info] UE switches to state [CM-IDLE]

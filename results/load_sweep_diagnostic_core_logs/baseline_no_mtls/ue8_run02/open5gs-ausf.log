@@ -1,0 +1,8 @@
+2026-09-29T19:23:54.717616880+07:00 [32m09/29 12:23:54.717[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:1] (../lib/sbi/path.c:216)
+2026-09-29T19:23:54.722556562+07:00 [32m09/29 12:23:54.722[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:2] (../lib/sbi/path.c:216)
+2026-09-29T19:23:54.723382427+07:00 [32m09/29 12:23:54.723[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:3] (../lib/sbi/path.c:216)
+2026-09-29T19:23:54.723559558+07:00 [32m09/29 12:23:54.723[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:4] (../lib/sbi/path.c:216)
+2026-09-29T19:23:54.724100169+07:00 [32m09/29 12:23:54.723[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:5] (../lib/sbi/path.c:216)
+2026-09-29T19:23:54.724329196+07:00 [32m09/29 12:23:54.724[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:6] (../lib/sbi/path.c:216)
+2026-09-29T19:23:57.218655995+07:00 [32m09/29 12:23:57.218[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:7] (../lib/sbi/path.c:216)
+2026-09-29T19:23:57.222073412+07:00 [32m09/29 12:23:57.222[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [af9ed9c4-bbff-41f1-ba47-67fc1760ea4d:8] (../lib/sbi/path.c:216)

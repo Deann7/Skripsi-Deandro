@@ -1,0 +1,11 @@
+{
+  "pod": "ueransim-gnb-ues-5b5c8cf9fb-672l5",
+  "imsi": "999700000000001",
+  "started_utc": "2026-09-29T14:01:26.056471+00:00",
+  "finished_utc": "2026-09-29T14:03:27.146779+00:00",
+  "success": 0,
+  "rrc_utc": "",
+  "registration_utc": "",
+  "pdu_request_utc": "",
+  "pdu_success_utc": ""
+}

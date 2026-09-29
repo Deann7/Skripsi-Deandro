@@ -1,0 +1,3 @@
+condition,concurrent_ues,run,imsi,success,registration_latency_ms,pdu_latency_ms,total_attach_latency_ms,role
+sbi_mtls_permissive,2,1,999700000000001,1,70,50,120,recovery_only_not_load_sweep
+sbi_mtls_permissive,2,1,999700000000002,1,96,41,137,recovery_only_not_load_sweep

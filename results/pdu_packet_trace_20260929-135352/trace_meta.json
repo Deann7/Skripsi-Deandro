@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-09-29T13:53:55.742824+00:00",
+  "finished_utc": "2026-09-29T13:55:56.796726+00:00",
+  "ue_pod": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+  "metrics": {
+    "pod": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+    "started_utc": "2026-09-29T13:53:55.742824+00:00",
+    "finished_utc": "2026-09-29T13:55:56.796726+00:00",
+    "success": 0,
+    "rrc_utc": "",
+    "registration_utc": "",
+    "pdu_request_utc": "",
+    "pdu_success_utc": ""
+  },
+  "output": "/home/dean/skripsi/results/pdu_packet_trace_20260929-135352"
+}

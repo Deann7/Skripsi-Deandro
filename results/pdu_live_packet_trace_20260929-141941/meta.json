@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-09-29T14:19:41.338363+00:00",
+  "finished_utc": "2026-09-29T14:19:47.829852+00:00",
+  "ue_pod": "ueransim-gnb-ues-6f9769c4fc-tz77x",
+  "metrics": [
+    {
+      "imsi": "999700000000001",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 65.0,
+      "pdu_latency_ms": 45.0,
+      "total_attach_latency_ms": 110.0
+    },
+    {
+      "imsi": "999700000000002",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 88.0,
+      "pdu_latency_ms": 45.0,
+      "total_attach_latency_ms": 133.0
+    }
+  ],
+  "note": "focused packet trace; excluded from load sweep statistics"
+}
