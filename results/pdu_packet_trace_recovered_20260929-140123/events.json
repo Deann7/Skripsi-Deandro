@@ -1,0 +1,2732 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-09-29T13:58:27.751432Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243749",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned open5gs/open5gs-amf-5c5956dc9-r7dkg to dean-modern-14-c5m",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:27Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf58f0426914",
+                "namespace": "open5gs",
+                "resourceVersion": "243753",
+                "uid": "109dd7fc-597a-4d4b-a361-48f96eec7729"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-dean-Modern-14-C5M",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{istio-init}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container image \"docker.io/istio/proxyv2:1.24.2\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf590a1b4ee6",
+                "namespace": "open5gs",
+                "resourceVersion": "243757",
+                "uid": "5084d1e0-2717-4063-b35b-01ce82614aea"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{istio-init}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf590b39622b",
+                "namespace": "open5gs",
+                "resourceVersion": "243759",
+                "uid": "35077469-db6f-44d0-bed0-debf72bd28ed"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{istio-init}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf590e8b3d2d",
+                "namespace": "open5gs",
+                "resourceVersion": "243760",
+                "uid": "408cfcd7-f5fb-45cf-adf6-1e2e0d739508"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{open5gs-amf}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container image \"docker.io/gradiant/open5gs:2.7.0\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf59245d5de1",
+                "namespace": "open5gs",
+                "resourceVersion": "243766",
+                "uid": "fc86520f-47b9-41ab-9bee-2d019cb5cfdb"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{open5gs-amf}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf5925e98e22",
+                "namespace": "open5gs",
+                "resourceVersion": "243768",
+                "uid": "6ce4675f-a134-495e-9f5b-6a933115c8f5"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{open5gs-amf}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf59289a388b",
+                "namespace": "open5gs",
+                "resourceVersion": "243769",
+                "uid": "aa0d237a-0d1a-4dc4-a395-3552facb639f"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{istio-proxy}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container image \"docker.io/istio/proxyv2:1.24.2\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf5928a11061",
+                "namespace": "open5gs",
+                "resourceVersion": "243770",
+                "uid": "8ce96319-d50e-4ddc-81b9-337c640829ee"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{istio-proxy}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf5929aba06b",
+                "namespace": "open5gs",
+                "resourceVersion": "243771",
+                "uid": "b0c0f1c1-81d1-49ac-8731-3174675492f8"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:28Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{istio-proxy}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:28Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:28Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf592c725c07",
+                "namespace": "open5gs",
+                "resourceVersion": "243772",
+                "uid": "4ac85e4e-a1f9-4daa-9d52-204742b8dc33"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:29Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{istio-proxy}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:29Z",
+            "message": "Startup probe failed: Get \"http://10.42.0.252:15021/healthz/ready\": dial tcp 10.42.0.252:15021: connect: connection refused",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:29Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf593e9d3678",
+                "namespace": "open5gs",
+                "resourceVersion": "243774",
+                "uid": "adb7fe00-826a-414c-b756-7004bfc138b4"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:00:31Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:00:31Z",
+            "message": "Container image \"docker.io/gradiant/open5gs:2.7.0\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:00:31Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf75a49dc637",
+                "namespace": "open5gs",
+                "resourceVersion": "243988",
+                "uid": "650e4808-d909-4bab-918a-ff0916f46f67"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:00:31Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:00:31Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:00:31Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf75a62a5012",
+                "namespace": "open5gs",
+                "resourceVersion": "243991",
+                "uid": "e94d08c7-b689-42ff-9427-3d77ae533f60"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:00:31Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "open5gs-amf-5c5956dc9-r7dkg",
+                "namespace": "open5gs",
+                "resourceVersion": "243751",
+                "uid": "31c11e23-d8c3-4981-ae6c-982b05216db5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:00:31Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:00:31Z",
+                "name": "open5gs-amf-5c5956dc9-r7dkg.18d9cf75aaa23612",
+                "namespace": "open5gs",
+                "resourceVersion": "243992",
+                "uid": "beee31b6-0f83-4a91-9992-ca12767ae07b"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:27Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "open5gs-amf-5c5956dc9",
+                "namespace": "open5gs",
+                "resourceVersion": "243745",
+                "uid": "f3e8f600-9bae-4d4f-910d-9c75ee6ab5fc"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:27Z",
+            "message": "Created pod: open5gs-amf-5c5956dc9-r7dkg",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:27Z",
+                "name": "open5gs-amf-5c5956dc9.18d9cf58f016ffed",
+                "namespace": "open5gs",
+                "resourceVersion": "243750",
+                "uid": "7de0f6ea-da3c-494d-8e43-9069c9c53894"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:52:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:52:07Z",
+            "message": "Container image \"docker.io/gradiant/open5gs:2.7.0\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:52:07Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf005af9f4c8",
+                "namespace": "open5gs",
+                "resourceVersion": "243288",
+                "uid": "4d5c9212-2147-48ed-99cb-01ce32c42759"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:52:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:52:07Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:52:07Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf005c73e930",
+                "namespace": "open5gs",
+                "resourceVersion": "243290",
+                "uid": "cc9613ad-035e-4e90-ad89-764118513f1d"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:52:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:52:07Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:52:07Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf006114bf33",
+                "namespace": "open5gs",
+                "resourceVersion": "243291",
+                "uid": "634a882e-998f-45ab-8848-0a4a7e16817c"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{open5gs-amf}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:02Z",
+            "message": "Stopping container open5gs-amf",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf6111c6988b",
+                "namespace": "open5gs",
+                "resourceVersion": "243824",
+                "uid": "7176eb57-932d-4ce0-83e9-ffddd8719647"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:02Z",
+            "message": "Stopping container packettrace",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf6111cae269",
+                "namespace": "open5gs",
+                "resourceVersion": "243826",
+                "uid": "1cdea1ad-a942-462e-8440-43c692690a1e"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{istio-proxy}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:02Z",
+            "message": "Stopping container istio-proxy",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf6111cb126d",
+                "namespace": "open5gs",
+                "resourceVersion": "243827",
+                "uid": "985efbec-a7d3-4541-a947-c1897b4e440f"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 6,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{open5gs-amf}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:27Z",
+            "message": "Readiness probe failed: Get \"http://10.42.0.247:15020/app-health/open5gs-amf/readyz\": dial tcp 10.42.0.247:15020: connect: connection refused",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf612256903c",
+                "namespace": "open5gs",
+                "resourceVersion": "243903",
+                "uid": "2608d468-8783-43e7-bfa4-5f6f73c0d8d3"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{istio-proxy}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Readiness probe failed: HTTP probe failed with statuscode: 503",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf61d4a668e8",
+                "namespace": "open5gs",
+                "resourceVersion": "243868",
+                "uid": "aa41220f-7696-4754-aacb-79847784057f"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:20Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{istio-proxy}",
+                "kind": "Pod",
+                "name": "open5gs-amf-f68466556-8q7sf",
+                "namespace": "open5gs",
+                "resourceVersion": "237270",
+                "uid": "57a17b7d-f533-491e-9ede-d8ae053b28d2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:20Z",
+            "message": "Readiness probe failed: Get \"http://10.42.0.247:15021/healthz/ready\": dial tcp 10.42.0.247:15021: connect: connection refused",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:20Z",
+                "name": "open5gs-amf-f68466556-8q7sf.18d9cf6552b1b20f",
+                "namespace": "open5gs",
+                "resourceVersion": "243889",
+                "uid": "8bbfdd16-58c7-48b6-88f5-6581cb0076d2"
+            },
+            "reason": "Unhealthy",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "open5gs-amf-f68466556",
+                "namespace": "open5gs",
+                "resourceVersion": "243816",
+                "uid": "610927c1-47c3-4462-9810-f758541944e7"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:02Z",
+            "message": "Deleted pod: open5gs-amf-f68466556-8q7sf",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "open5gs-amf-f68466556.18d9cf61118c99fe",
+                "namespace": "open5gs",
+                "resourceVersion": "243820",
+                "uid": "cd53312b-cd96-411f-bc32-2b2ec9e21dcf"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 294,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:41:54Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-amf",
+                "namespace": "open5gs",
+                "resourceVersion": "237471",
+                "uid": "5c9762a8-1aeb-4623-8187-ef875879df19"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:56:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-amf of Pod open5gs-amf-f68466556-8q7sf",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:46:25Z",
+                "name": "open5gs-amf.18d9cb2b93c053d5",
+                "namespace": "open5gs",
+                "resourceVersion": "243619",
+                "uid": "da710e4c-4374-4dc0-9e11-ef5eb01fef84"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:58:27Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "open5gs-amf",
+                "namespace": "open5gs",
+                "resourceVersion": "243744",
+                "uid": "800a4648-ff76-47dc-b224-3d1e38c37686"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:58:27Z",
+            "message": "Scaled up replica set open5gs-amf-5c5956dc9 from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:58:27Z",
+                "name": "open5gs-amf.18d9cf58cb7c3990",
+                "namespace": "open5gs",
+                "resourceVersion": "243746",
+                "uid": "c7c1aae6-9d25-4064-9cde-ace63cf251d3"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "open5gs-amf",
+                "namespace": "open5gs",
+                "resourceVersion": "243755",
+                "uid": "800a4648-ff76-47dc-b224-3d1e38c37686"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:02Z",
+            "message": "Scaled down replica set open5gs-amf-f68466556 from 1 to 0",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "open5gs-amf.18d9cf61115ac4c5",
+                "namespace": "open5gs",
+                "resourceVersion": "243817",
+                "uid": "7453c599-f35e-4e69-933c-dabd0c135ebc"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 7,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:57Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-amf",
+                "namespace": "open5gs",
+                "resourceVersion": "243933",
+                "uid": "5c9762a8-1aeb-4623-8187-ef875879df19"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-amf of Pod open5gs-amf-5c5956dc9-r7dkg",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:27Z",
+                "name": "open5gs-amf.18d9cf6dc7507677",
+                "namespace": "open5gs",
+                "resourceVersion": "244083",
+                "uid": "9f611c1e-0891-456f-ae0d-7212ccecaabb"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 329,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:38:54Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-ausf",
+                "namespace": "open5gs",
+                "resourceVersion": "236967",
+                "uid": "7bcd1649-5fbe-4321-ba65-35604cd6c078"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-ausf of Pod open5gs-ausf-7987f64874-vmp2v",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:41:24Z",
+                "name": "open5gs-ausf.18d9cb01a5c3dd96",
+                "namespace": "open5gs",
+                "resourceVersion": "244090",
+                "uid": "565a63ad-e212-43ee-a08c-55c386d56e6f"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 321,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:40:39Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-bsf",
+                "namespace": "open5gs",
+                "resourceVersion": "237330",
+                "uid": "d2f22610-d0ca-4bd9-be04-4984b7062b60"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-bsf of Pod open5gs-bsf-5c87d45ccd-49pnv",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:46:25Z",
+                "name": "open5gs-bsf.18d9cb1a1b594c33",
+                "namespace": "open5gs",
+                "resourceVersion": "244088",
+                "uid": "5d9d9ec0-d488-4655-b12e-0f0c262a9eb4"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 336,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:37:39Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-nrf",
+                "namespace": "open5gs",
+                "resourceVersion": "236531",
+                "uid": "b38c5784-9c94-4a4a-81c5-aaa77719eff5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-nrf of Pod open5gs-nrf-845b79f978-wvnh4",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:41:24Z",
+                "name": "open5gs-nrf.18d9caf02b3f3211",
+                "namespace": "open5gs",
+                "resourceVersion": "244084",
+                "uid": "1ab62a23-cee3-4616-b326-0fe33157b0bc"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 324,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:39:39Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-nssf",
+                "namespace": "open5gs",
+                "resourceVersion": "237090",
+                "uid": "e0b6c194-8527-4358-b57d-f47cda260d5b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-nssf of Pod open5gs-nssf-6569f8b766-gm5xb",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:41:24Z",
+                "name": "open5gs-nssf.18d9cb0c21401206",
+                "namespace": "open5gs",
+                "resourceVersion": "244087",
+                "uid": "f3650e79-1dc3-4fe6-a34d-8d27a97d5b9c"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 329,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:39:24Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-pcf",
+                "namespace": "open5gs",
+                "resourceVersion": "236793",
+                "uid": "eb0fb5a5-d18d-4ca3-bd66-b249a1a2298d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-pcf of Pod open5gs-pcf-5d586c5858-blshv",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:41:24Z",
+                "name": "open5gs-pcf.18d9cb08a22efb52",
+                "namespace": "open5gs",
+                "resourceVersion": "244086",
+                "uid": "da100501-0261-4059-904d-9d3fa022a3bd"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 317,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:42:24Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-scp",
+                "namespace": "open5gs",
+                "resourceVersion": "237389",
+                "uid": "aacb6a00-f778-4130-bd01-7d651a004198"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-scp of Pod open5gs-scp-cf447dc97-mx9jh",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:46:25Z",
+                "name": "open5gs-scp.18d9cb3290cb9030",
+                "namespace": "open5gs",
+                "resourceVersion": "244089",
+                "uid": "101d5f63-f954-47d0-8d73-611cd9d7715b"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 322,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:40:09Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-smf",
+                "namespace": "open5gs",
+                "resourceVersion": "237067",
+                "uid": "87291674-64be-4180-8f7c-07fcb1433892"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-smf of Pod open5gs-smf-78bfd4858c-5pbsk",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:41:24Z",
+                "name": "open5gs-smf.18d9cb131e2db9c1",
+                "namespace": "open5gs",
+                "resourceVersion": "244091",
+                "uid": "2fbb7abd-912b-4f47-a552-cfb1b5171913"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 328,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:39:39Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-udm",
+                "namespace": "open5gs",
+                "resourceVersion": "236862",
+                "uid": "0d636efe-a142-4882-bcce-08f6e779bb1d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-udm of Pod open5gs-udm-577f57f9c4-2b9fr",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:41:24Z",
+                "name": "open5gs-udm.18d9cb0c21405030",
+                "namespace": "open5gs",
+                "resourceVersion": "244085",
+                "uid": "7fd15add-be46-48b5-a40b-e8216d2c37c4"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 334,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:38:09Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-udr",
+                "namespace": "open5gs",
+                "resourceVersion": "236586",
+                "uid": "10e9dd9c-89c0-47df-8477-5f2a6de7d913"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-udr of Pod open5gs-udr-6d5d7bcdfb-h8gvt",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T12:41:24Z",
+                "name": "open5gs-udr.18d9caf72a07f22d",
+                "namespace": "open5gs",
+                "resourceVersion": "244092",
+                "uid": "587afa9a-8b98-4e06-b7df-ba4648e871fd"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 520,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T11:51:38Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "open5gs-upf",
+                "namespace": "open5gs",
+                "resourceVersion": "229451",
+                "uid": "71f7158e-b0e0-4a09-bf45-c14ced737c2e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:27Z",
+            "message": "failed to get cpu utilization: missing request for cpu in container open5gs-upf of Pod open5gs-upf-dd99cb4c7-6hrw9",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T11:51:38Z",
+                "name": "open5gs-upf.18d9c86d3c528ea8",
+                "namespace": "open5gs",
+                "resourceVersion": "244093",
+                "uid": "4d08437c-33c0-4534-bf99-b54bfbae44c6"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-09-29T13:59:02.962127Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243837",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned open5gs/ueransim-gnb-5595567ddd-kqknb to dean-modern-14-c5m",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf6122fb0185",
+                "namespace": "open5gs",
+                "resourceVersion": "243842",
+                "uid": "6266ecba-9c64-49b3-ae16-90c4146c64c6"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-dean-Modern-14-C5M",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:03Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{gnodeb}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243840",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:03Z",
+            "message": "Pulling image \"docker.io/gradiant/ueransim:3.2.6\"",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:03Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf613cb9da5a",
+                "namespace": "open5gs",
+                "resourceVersion": "243845",
+                "uid": "780e9482-b375-4d31-a727-1b678a43cc65"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{gnodeb}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243840",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Successfully pulled image \"docker.io/gradiant/ueransim:3.2.6\" in 1.718s (1.718s including waiting). Image size: 95403557 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf61a326d98f",
+                "namespace": "open5gs",
+                "resourceVersion": "243848",
+                "uid": "74c9b8be-6a87-4d8e-b595-e1337738255c"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{gnodeb}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243840",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf61a4b4d362",
+                "namespace": "open5gs",
+                "resourceVersion": "243849",
+                "uid": "1df907c3-538f-4fea-b343-bf8728f49ba4"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{gnodeb}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243840",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf61a7ad4274",
+                "namespace": "open5gs",
+                "resourceVersion": "243850",
+                "uid": "8efbfbcf-1ca5-4902-a820-97b12b9f7a66"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:00:30Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243840",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:00:30Z",
+            "message": "Container image \"docker.io/gradiant/open5gs:2.7.0\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:00:30Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf759e89a8c3",
+                "namespace": "open5gs",
+                "resourceVersion": "243983",
+                "uid": "c82cb378-e616-455b-9a44-291b68bed745"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:00:30Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243840",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:00:30Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:00:30Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf75a0183344",
+                "namespace": "open5gs",
+                "resourceVersion": "243985",
+                "uid": "d6f0f670-8f5c-4a4d-a134-57f3e4efc66c"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:00:31Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-5595567ddd-kqknb",
+                "namespace": "open5gs",
+                "resourceVersion": "243840",
+                "uid": "12c86b25-d6cb-4cb6-b916-4aef9127ab01"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:00:31Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:00:31Z",
+                "name": "ueransim-gnb-5595567ddd-kqknb.18d9cf75a4760266",
+                "namespace": "open5gs",
+                "resourceVersion": "243987",
+                "uid": "9c654716-4f64-4f8e-8aad-4d03be079e07"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-5595567ddd",
+                "namespace": "open5gs",
+                "resourceVersion": "243832",
+                "uid": "83f33554-841e-46f7-9ca4-3f50f6b901c8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:02Z",
+            "message": "Created pod: ueransim-gnb-5595567ddd-kqknb",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "ueransim-gnb-5595567ddd.18d9cf6122b5b1cb",
+                "namespace": "open5gs",
+                "resourceVersion": "243838",
+                "uid": "9ed1daa4-92f9-4324-88c3-d842b680f659"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:52:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-88856d4f6-x6llq",
+                "namespace": "open5gs",
+                "resourceVersion": "237379",
+                "uid": "4ee20ff1-317d-4cd0-84f2-8b9bfbd3c8aa"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:52:07Z",
+            "message": "Container image \"docker.io/gradiant/open5gs:2.7.0\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:52:07Z",
+                "name": "ueransim-gnb-88856d4f6-x6llq.18d9cf00543f367d",
+                "namespace": "open5gs",
+                "resourceVersion": "243282",
+                "uid": "6334aa62-11c6-4312-bc99-ac9d436f98db"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:52:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-88856d4f6-x6llq",
+                "namespace": "open5gs",
+                "resourceVersion": "237379",
+                "uid": "4ee20ff1-317d-4cd0-84f2-8b9bfbd3c8aa"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:52:07Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:52:07Z",
+                "name": "ueransim-gnb-88856d4f6-x6llq.18d9cf0055c27639",
+                "namespace": "open5gs",
+                "resourceVersion": "243284",
+                "uid": "7fda00e8-a8f8-4a3c-a842-b2285a38accb"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:52:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-88856d4f6-x6llq",
+                "namespace": "open5gs",
+                "resourceVersion": "237379",
+                "uid": "4ee20ff1-317d-4cd0-84f2-8b9bfbd3c8aa"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:52:07Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:52:07Z",
+                "name": "ueransim-gnb-88856d4f6-x6llq.18d9cf005a5fbb5a",
+                "namespace": "open5gs",
+                "resourceVersion": "243285",
+                "uid": "10b15e93-158a-4e23-9fd0-3d57b49f25a4"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{gnodeb}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-88856d4f6-x6llq",
+                "namespace": "open5gs",
+                "resourceVersion": "237379",
+                "uid": "4ee20ff1-317d-4cd0-84f2-8b9bfbd3c8aa"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Stopping container gnodeb",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "ueransim-gnb-88856d4f6-x6llq.18d9cf61a91c3e22",
+                "namespace": "open5gs",
+                "resourceVersion": "243862",
+                "uid": "9b6c6469-8635-49f5-ad2e-4de2e4fa59d5"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.ephemeralContainers{packettrace}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-88856d4f6-x6llq",
+                "namespace": "open5gs",
+                "resourceVersion": "237379",
+                "uid": "4ee20ff1-317d-4cd0-84f2-8b9bfbd3c8aa"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Stopping container packettrace",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "ueransim-gnb-88856d4f6-x6llq.18d9cf61a91d75fa",
+                "namespace": "open5gs",
+                "resourceVersion": "243863",
+                "uid": "04d9ae58-57e1-4e77-b3fd-25f37f2fa485"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-88856d4f6",
+                "namespace": "open5gs",
+                "resourceVersion": "243855",
+                "uid": "d4ea124d-d01f-4b4a-9576-41e764292a22"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Deleted pod: ueransim-gnb-88856d4f6-x6llq",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "ueransim-gnb-88856d4f6.18d9cf61a8ef8bf2",
+                "namespace": "open5gs",
+                "resourceVersion": "243859",
+                "uid": "6bc7a8b7-49fa-489a-84fc-cb33d983ef7d"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-09-29T13:53:52.747228Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+                "namespace": "open5gs",
+                "resourceVersion": "243400",
+                "uid": "5a0fee26-ef84-4b1d-9634-18763b1d3c78"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned open5gs/ueransim-gnb-ues-5b5c8cf9fb-4ssbn to dean-modern-14-c5m",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:52Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn.18d9cf18e8bb4499",
+                "namespace": "open5gs",
+                "resourceVersion": "243406",
+                "uid": "ee427875-b4f1-4bcd-a98b-b1164e4dd94d"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-dean-Modern-14-C5M",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+                "namespace": "open5gs",
+                "resourceVersion": "243402",
+                "uid": "5a0fee26-ef84-4b1d-9634-18763b1d3c78"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:53:53Z",
+            "message": "Pulling image \"docker.io/gradiant/ueransim:3.2.6\"",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:53Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn.18d9cf1902d658b8",
+                "namespace": "open5gs",
+                "resourceVersion": "243408",
+                "uid": "a06b0603-61c9-493f-8d23-f895456939fc"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:54Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+                "namespace": "open5gs",
+                "resourceVersion": "243402",
+                "uid": "5a0fee26-ef84-4b1d-9634-18763b1d3c78"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:53:54Z",
+            "message": "Successfully pulled image \"docker.io/gradiant/ueransim:3.2.6\" in 1.573s (1.573s including waiting). Image size: 95403557 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:54Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn.18d9cf19609dbd69",
+                "namespace": "open5gs",
+                "resourceVersion": "243414",
+                "uid": "aa16c8cf-e8ac-4069-b142-d5774503d51c"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:54Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+                "namespace": "open5gs",
+                "resourceVersion": "243402",
+                "uid": "5a0fee26-ef84-4b1d-9634-18763b1d3c78"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:53:54Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:54Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn.18d9cf19627e56ea",
+                "namespace": "open5gs",
+                "resourceVersion": "243415",
+                "uid": "8ae4c2e7-8c93-42a1-99c3-145d148e55b3"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:54Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+                "namespace": "open5gs",
+                "resourceVersion": "243402",
+                "uid": "5a0fee26-ef84-4b1d-9634-18763b1d3c78"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:53:54Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:54Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn.18d9cf19671cd3b3",
+                "namespace": "open5gs",
+                "resourceVersion": "243416",
+                "uid": "92432666-5af9-45a8-a9e0-76442f1e1193"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:56:00Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+                "namespace": "open5gs",
+                "resourceVersion": "243402",
+                "uid": "5a0fee26-ef84-4b1d-9634-18763b1d3c78"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:56:00Z",
+            "message": "Stopping container ues",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:56:00Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-4ssbn.18d9cf36ba211a32",
+                "namespace": "open5gs",
+                "resourceVersion": "243578",
+                "uid": "b4bb0751-ca21-4057-ae12-ecc0422fb782"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-09-29T14:01:23.743822Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5",
+                "namespace": "open5gs",
+                "resourceVersion": "244051",
+                "uid": "df331517-84ae-4980-80df-7d0e0faef137"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned open5gs/ueransim-gnb-ues-5b5c8cf9fb-672l5 to dean-modern-14-c5m",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:23Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5.18d9cf81ea3930d2",
+                "namespace": "open5gs",
+                "resourceVersion": "244055",
+                "uid": "1a46ccc7-d92b-4293-b5b5-0a323421ecab"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-dean-Modern-14-C5M",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:01:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5",
+                "namespace": "open5gs",
+                "resourceVersion": "244053",
+                "uid": "df331517-84ae-4980-80df-7d0e0faef137"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:24Z",
+            "message": "Pulling image \"docker.io/gradiant/ueransim:3.2.6\"",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:24Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5.18d9cf8203907f3e",
+                "namespace": "open5gs",
+                "resourceVersion": "244061",
+                "uid": "0aefcd45-fb1c-44cc-9f44-7d3c678d645d"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:01:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5",
+                "namespace": "open5gs",
+                "resourceVersion": "244053",
+                "uid": "df331517-84ae-4980-80df-7d0e0faef137"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:25Z",
+            "message": "Successfully pulled image \"docker.io/gradiant/ueransim:3.2.6\" in 1.613s (1.613s including waiting). Image size: 95403557 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:25Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5.18d9cf8263b6e5f8",
+                "namespace": "open5gs",
+                "resourceVersion": "244065",
+                "uid": "7016e29c-7fe6-4715-a664-1c29727b5aeb"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:01:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5",
+                "namespace": "open5gs",
+                "resourceVersion": "244053",
+                "uid": "df331517-84ae-4980-80df-7d0e0faef137"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:25Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:25Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5.18d9cf8265999e3c",
+                "namespace": "open5gs",
+                "resourceVersion": "244066",
+                "uid": "15b4d884-dfc2-4ede-acb7-d4fa35377e60"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:01:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5",
+                "namespace": "open5gs",
+                "resourceVersion": "244053",
+                "uid": "df331517-84ae-4980-80df-7d0e0faef137"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:25Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:25Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb-672l5.18d9cf826a253f86",
+                "namespace": "open5gs",
+                "resourceVersion": "244067",
+                "uid": "c7f8e343-0380-47d6-a123-dbc06064233f"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:52Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb",
+                "namespace": "open5gs",
+                "resourceVersion": "243397",
+                "uid": "30d6cf9c-5505-459a-a22d-09db4ff93aec"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:53:52Z",
+            "message": "Created pod: ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:52Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb.18d9cf18e8450539",
+                "namespace": "open5gs",
+                "resourceVersion": "243401",
+                "uid": "5a5a39a2-3756-4959-b74a-c6c7fb2d39c1"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:56:00Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb",
+                "namespace": "open5gs",
+                "resourceVersion": "243572",
+                "uid": "30d6cf9c-5505-459a-a22d-09db4ff93aec"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:56:00Z",
+            "message": "Deleted pod: ueransim-gnb-ues-5b5c8cf9fb-4ssbn",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:56:00Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb.18d9cf36b9f33f32",
+                "namespace": "open5gs",
+                "resourceVersion": "243576",
+                "uid": "d268d522-1dc1-4422-a571-92f12ceee5ab"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:01:23Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb",
+                "namespace": "open5gs",
+                "resourceVersion": "244048",
+                "uid": "30d6cf9c-5505-459a-a22d-09db4ff93aec"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:23Z",
+            "message": "Created pod: ueransim-gnb-ues-5b5c8cf9fb-672l5",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:23Z",
+                "name": "ueransim-gnb-ues-5b5c8cf9fb.18d9cf81ea07b4cc",
+                "namespace": "open5gs",
+                "resourceVersion": "244052",
+                "uid": "5b5b2ce8-ec5e-4182-b674-28b8e5433c7b"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-09-29T13:55:58.741286Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2",
+                "namespace": "open5gs",
+                "resourceVersion": "243557",
+                "uid": "a6e48e19-a006-469f-9225-97d060c9dbd9"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned open5gs/ueransim-gnb-ues-6f9769c4fc-kxcs2 to dean-modern-14-c5m",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:55:58Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2.18d9cf363e9009e9",
+                "namespace": "open5gs",
+                "resourceVersion": "243561",
+                "uid": "a677bdf7-01df-4f15-8a58-36afaf56c65f"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-dean-Modern-14-C5M",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:55:59Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2",
+                "namespace": "open5gs",
+                "resourceVersion": "243559",
+                "uid": "a6e48e19-a006-469f-9225-97d060c9dbd9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:55:59Z",
+            "message": "Pulling image \"docker.io/gradiant/ueransim:3.2.6\"",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:55:59Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2.18d9cf3657515762",
+                "namespace": "open5gs",
+                "resourceVersion": "243565",
+                "uid": "c8cba588-d486-43c9-a7b5-e88249f523ad"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:56:00Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2",
+                "namespace": "open5gs",
+                "resourceVersion": "243559",
+                "uid": "a6e48e19-a006-469f-9225-97d060c9dbd9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:56:00Z",
+            "message": "Successfully pulled image \"docker.io/gradiant/ueransim:3.2.6\" in 1.529s (1.53s including waiting). Image size: 95403557 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:56:00Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2.18d9cf36b283c78d",
+                "namespace": "open5gs",
+                "resourceVersion": "243567",
+                "uid": "0f10461e-23f2-4ce4-a276-721b31f59cbf"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:56:00Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2",
+                "namespace": "open5gs",
+                "resourceVersion": "243559",
+                "uid": "a6e48e19-a006-469f-9225-97d060c9dbd9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:56:00Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:56:00Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2.18d9cf36b439f815",
+                "namespace": "open5gs",
+                "resourceVersion": "243568",
+                "uid": "41660e1b-beeb-4adc-ae83-c76997151a31"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:56:00Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2",
+                "namespace": "open5gs",
+                "resourceVersion": "243559",
+                "uid": "a6e48e19-a006-469f-9225-97d060c9dbd9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:56:00Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:56:00Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2.18d9cf36b8ee6f76",
+                "namespace": "open5gs",
+                "resourceVersion": "243569",
+                "uid": "8955a415-d07b-4c3b-8469-9303bd6a1e93"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:01:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2",
+                "namespace": "open5gs",
+                "resourceVersion": "243559",
+                "uid": "a6e48e19-a006-469f-9225-97d060c9dbd9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:25Z",
+            "message": "Stopping container ues",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:25Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc-kxcs2.18d9cf826b57b13a",
+                "namespace": "open5gs",
+                "resourceVersion": "244076",
+                "uid": "895d4a93-c047-4efe-8ef4-24dd1e979ed0"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:54Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{ues}",
+                "kind": "Pod",
+                "name": "ueransim-gnb-ues-6f9769c4fc-vttbl",
+                "namespace": "open5gs",
+                "resourceVersion": "237523",
+                "uid": "638cf5e0-c89c-4f45-801f-dcc65fe81f2d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:53:54Z",
+            "message": "Stopping container ues",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:54Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc-vttbl.18d9cf19685d8db5",
+                "namespace": "open5gs",
+                "resourceVersion": "243425",
+                "uid": "3cd26fcd-0221-4b76-9ad8-0a855ab7a2ee"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "dean-modern-14-c5m",
+            "source": {
+                "component": "kubelet",
+                "host": "dean-modern-14-c5m"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:54Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-ues-6f9769c4fc",
+                "namespace": "open5gs",
+                "resourceVersion": "243419",
+                "uid": "751f0447-97eb-444c-ae56-7d2551c5d5e0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:53:54Z",
+            "message": "Deleted pod: ueransim-gnb-ues-6f9769c4fc-vttbl",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:54Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc.18d9cf19683a7462",
+                "namespace": "open5gs",
+                "resourceVersion": "243423",
+                "uid": "ab5dfe3f-e6cd-4c46-9e6d-9138d60c6c4a"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:55:58Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-ues-6f9769c4fc",
+                "namespace": "open5gs",
+                "resourceVersion": "243554",
+                "uid": "751f0447-97eb-444c-ae56-7d2551c5d5e0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:55:58Z",
+            "message": "Created pod: ueransim-gnb-ues-6f9769c4fc-kxcs2",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:55:58Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc.18d9cf363e671ea7",
+                "namespace": "open5gs",
+                "resourceVersion": "243558",
+                "uid": "9a828c12-7cbf-4a9f-8de6-08a05bc0917a"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T14:01:25Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "ueransim-gnb-ues-6f9769c4fc",
+                "namespace": "open5gs",
+                "resourceVersion": "244070",
+                "uid": "751f0447-97eb-444c-ae56-7d2551c5d5e0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:25Z",
+            "message": "Deleted pod: ueransim-gnb-ues-6f9769c4fc-kxcs2",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T14:01:25Z",
+                "name": "ueransim-gnb-ues-6f9769c4fc.18d9cf826b34ee12",
+                "namespace": "open5gs",
+                "resourceVersion": "244073",
+                "uid": "827db1ed-8d03-497c-b275-3d200597cc16"
+            },
+            "reason": "SuccessfulDelete",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 4,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:23:35Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "ueransim-gnb-ues",
+                "namespace": "open5gs",
+                "resourceVersion": "243405",
+                "uid": "2eacedbf-95d0-4340-8182-568c391bbfb2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:25Z",
+            "message": "Scaled down replica set ueransim-gnb-ues-6f9769c4fc from 1 to 0",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:54Z",
+                "name": "ueransim-gnb-ues.18d9ca2bb1510534",
+                "namespace": "open5gs",
+                "resourceVersion": "244074",
+                "uid": "7335d847-d890-4a50-bd34-1f24d65430b9"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T12:33:29Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "ueransim-gnb-ues",
+                "namespace": "open5gs",
+                "resourceVersion": "243551",
+                "uid": "2eacedbf-95d0-4340-8182-568c391bbfb2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:55:57Z",
+            "message": "Scaled up replica set ueransim-gnb-ues-6f9769c4fc from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:55:57Z",
+                "name": "ueransim-gnb-ues.18d9cab5cde7d903",
+                "namespace": "open5gs",
+                "resourceVersion": "243555",
+                "uid": "d11509bc-eea9-4ccf-bf69-329ca248b198"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:53:52Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "ueransim-gnb-ues",
+                "namespace": "open5gs",
+                "resourceVersion": "243394",
+                "uid": "2eacedbf-95d0-4340-8182-568c391bbfb2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:23Z",
+            "message": "Scaled up replica set ueransim-gnb-ues-5b5c8cf9fb from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:53:52Z",
+                "name": "ueransim-gnb-ues.18d9cf18cf9785e9",
+                "namespace": "open5gs",
+                "resourceVersion": "244049",
+                "uid": "444b628a-3aa1-40c7-9eb1-8187cc947bcb"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:56:00Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "ueransim-gnb-ues",
+                "namespace": "open5gs",
+                "resourceVersion": "243563",
+                "uid": "2eacedbf-95d0-4340-8182-568c391bbfb2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:56:00Z",
+            "message": "Scaled down replica set ueransim-gnb-ues-5b5c8cf9fb from 1 to 0",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:56:00Z",
+                "name": "ueransim-gnb-ues.18d9cf36b9c7198a",
+                "namespace": "open5gs",
+                "resourceVersion": "243573",
+                "uid": "a5507326-071c-466b-9421-c12c96e7070f"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 521,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T11:51:23Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ueransim-gnb",
+                "namespace": "open5gs",
+                "resourceVersion": "228705",
+                "uid": "4e6ff58d-6a88-46af-872c-ee11d4c87de8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T14:01:26Z",
+            "message": "statefulsets.apps \"ueransim-gnb\" not found",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T11:51:23Z",
+                "name": "ueransim-gnb.18d9c869bc5159d1",
+                "namespace": "open5gs",
+                "resourceVersion": "244080",
+                "uid": "f1052f8c-ac1f-457b-a045-5d1303b1f442"
+            },
+            "reason": "FailedGetScale",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "ueransim-gnb",
+                "namespace": "open5gs",
+                "resourceVersion": "243831",
+                "uid": "53fb2f61-67ae-4af4-a4ea-fd5f518c85b9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:02Z",
+            "message": "Scaled up replica set ueransim-gnb-5595567ddd from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:02Z",
+                "name": "ueransim-gnb.18d9cf61189b6cdc",
+                "namespace": "open5gs",
+                "resourceVersion": "243833",
+                "uid": "17121ff2-0fa6-41da-9530-a77ce1bf75fe"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-09-29T13:59:05Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "ueransim-gnb",
+                "namespace": "open5gs",
+                "resourceVersion": "243843",
+                "uid": "53fb2f61-67ae-4af4-a4ea-fd5f518c85b9"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-09-29T13:59:05Z",
+            "message": "Scaled down replica set ueransim-gnb-88856d4f6 from 1 to 0",
+            "metadata": {
+                "creationTimestamp": "2026-09-29T13:59:05Z",
+                "name": "ueransim-gnb.18d9cf61a8c2dbaa",
+                "namespace": "open5gs",
+                "resourceVersion": "243856",
+                "uid": "8b193888-0bcd-4c73-b607-fd4ee43c0ac9"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

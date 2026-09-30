@@ -1,0 +1,3 @@
+imsi,success,failure_reason,registration_latency_ms,pdu_latency_ms,total_attach_latency_ms,role
+999700000000001,0,missing_registration_pdu_request_pdu_success,,,,final_recovery_only_not_load_sweep
+999700000000002,0,missing_registration_pdu_request_pdu_success,,,,final_recovery_only_not_load_sweep

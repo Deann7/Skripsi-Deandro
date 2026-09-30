@@ -1,0 +1,23 @@
+2026-09-29T21:13:26.917450855+07:00 N2_BIND_IP: 10.42.0.9
+2026-09-29T21:13:26.917528020+07:00 N3_BIND_IP: 10.42.0.9
+2026-09-29T21:13:26.917534794+07:00 N3_ADVERTISE_IP: 10.42.0.9
+2026-09-29T21:13:26.917539613+07:00 RADIO_BIND_IP: 10.42.0.9
+2026-09-29T21:13:26.917544292+07:00 AMF_IP: 10.43.82.55
+2026-09-29T21:13:26.918922593+07:00 Launching gnb: nr-gnb -c gnb.yaml
+2026-09-29T21:13:26.925726182+07:00 UERANSIM v3.2.6
+2026-09-29T21:13:26.926438622+07:00 [2026-09-29 14:13:26.926] [sctp] [info] Trying to establish SCTP connection... (10.43.82.55:38412)
+2026-09-29T21:13:26.927838921+07:00 [2026-09-29 14:13:26.927] [sctp] [info] SCTP connection established (10.43.82.55:38412)
+2026-09-29T21:13:26.927951912+07:00 [2026-09-29 14:13:26.927] [sctp] [debug] SCTP association setup ascId[17]
+2026-09-29T21:13:26.927984384+07:00 [2026-09-29 14:13:26.927] [ngap] [debug] Sending NG Setup Request
+2026-09-29T21:13:26.934777497+07:00 [2026-09-29 14:13:26.934] [ngap] [debug] NG Setup Response received
+2026-09-29T21:13:26.934790905+07:00 [2026-09-29 14:13:26.934] [ngap] [info] NG Setup procedure is successful
+2026-09-29T21:13:30.401483147+07:00 [2026-09-29 14:13:30.401] [rrc] [debug] UE[1] new signal detected
+2026-09-29T21:13:30.401504796+07:00 [2026-09-29 14:13:30.401] [rrc] [debug] UE[2] new signal detected
+2026-09-29T21:13:30.401943629+07:00 [2026-09-29 14:13:30.401] [rrc] [info] RRC Setup for UE[2]
+2026-09-29T21:13:30.401953615+07:00 [2026-09-29 14:13:30.401] [rrc] [info] RRC Setup for UE[1]
+2026-09-29T21:13:30.402169540+07:00 [2026-09-29 14:13:30.402] [ngap] [debug] Initial NAS message received from UE[2]
+2026-09-29T21:13:30.402192795+07:00 [2026-09-29 14:13:30.402] [ngap] [debug] Initial NAS message received from UE[1]
+2026-09-29T21:13:30.471017860+07:00 [2026-09-29 14:13:30.470] [ngap] [debug] Initial Context Setup Request received
+2026-09-29T21:13:30.497070839+07:00 [2026-09-29 14:13:30.496] [ngap] [debug] Initial Context Setup Request received
+2026-09-29T21:13:30.521066523+07:00 [2026-09-29 14:13:30.521] [ngap] [info] PDU session resource(s) setup for UE[2] count[1]
+2026-09-29T21:13:30.538866304+07:00 [2026-09-29 14:13:30.538] [ngap] [info] PDU session resource(s) setup for UE[1] count[1]
