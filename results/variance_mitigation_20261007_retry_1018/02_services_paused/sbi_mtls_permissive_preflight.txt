@@ -1,0 +1,755 @@
+2026-10-07T03:53:33.135+00:00
+
+['uname', '-a']
+Linux dean-Modern-14-C5M 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+
+['lscpu']
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 5 5625U with Radeon Graphics
+CPU family:                              25
+Model:                                   80
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+Stepping:                                0
+CPU max MHz:                             4388.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                4591.65
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor smca fsrm debug_swap ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               192 KiB (6 instances)
+L1i cache:                               192 KiB (6 instances)
+L2 cache:                                3 MiB (6 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-11
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Vulnerable: Clear CPU buffers attempted, no microcode
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+
+['free', '-h']
+total        used        free      shared  buff/cache   available
+Mem:            15Gi       5.0Gi       2.4Gi        60Mi       7.6Gi       9.6Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+['systemctl', 'list-units', '--type=service', '--state=running', '--no-pager']
+UNIT                          LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service       loaded active running Accounts Service
+  acpid.service                 loaded active running ACPI event daemon
+  avahi-daemon.service          loaded active running Avahi mDNS/DNS-SD Stack
+  bluetooth.service             loaded active running Bluetooth service
+  colord.service                loaded active running Manage, Install and Generate Color Profiles
+  cron.service                  loaded active running Regular background program processing daemon
+  cups-browsed.service          loaded active running Make remote CUPS printers available locally
+  cups.service                  loaded active running CUPS Scheduler
+  dbus.service                  loaded active running D-Bus System Message Bus
+  fwupd.service                 loaded active running Firmware update daemon
+  gdm.service                   loaded active running GNOME Display Manager
+  irqbalance.service            loaded active running irqbalance daemon
+  k3s.service                   loaded active running Lightweight Kubernetes
+  kerneloops.service            loaded active running Tool to automatically collect and submit kernel crash signatures
+  ModemManager.service          loaded active running Modem Manager
+  networkd-dispatcher.service   loaded active running Dispatcher daemon for systemd-networkd
+  NetworkManager.service        loaded active running Network Manager
+  polkit.service                loaded active running Authorization Manager
+  power-profiles-daemon.service loaded active running Power Profiles daemon
+  rsyslog.service               loaded active running System Logging Service
+  rtkit-daemon.service          loaded active running RealtimeKit Scheduling Policy Service
+  snapd.service                 loaded active running Snap Daemon
+  switcheroo-control.service    loaded active running Switcheroo Control Proxy service
+  systemd-journald.service      loaded active running Journal Service
+  systemd-logind.service        loaded active running User Login Management
+  systemd-oomd.service          loaded active running Userspace Out-Of-Memory (OOM) Killer
+  systemd-resolved.service      loaded active running Network Name Resolution
+  systemd-timesyncd.service     loaded active running Network Time Synchronization
+  systemd-udevd.service         loaded active running Rule-based Manager for Device Events and Files
+  udisks2.service               loaded active running Disk Manager
+  upower.service                loaded active running Daemon for power management
+  user@1000.service             loaded active running User Manager for UID 1000
+  wpa_supplicant.service        loaded active running WPA supplicant
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+33 loaded units listed.
+
+['ps', '-eo', 'pid,ppid,comm,pcpu,pmem,psr', '--sort=-pcpu']
+PID    PPID COMMAND         %CPU %MEM PSR
+ 215965   14054 codex            0.9  1.6  10
+ 400163  399960 entrypoint.sh    0.7  0.0   0
+    620       1 avahi-daemon     0.6  0.0   3
+ 375195  375127 envoy            0.6  0.4   8
+   1703       1 k3s-server       0.5  7.4   5
+ 201844  201775 mongod           0.5  0.6   2
+ 349744       1 containerd-shim  0.5  0.1   8
+ 353953       1 containerd-shim  0.5  0.1   7
+ 357291       1 containerd-shim  0.5  0.1  11
+ 360870       1 containerd-shim  0.5  0.1   5
+ 363639       1 containerd-shim  0.5  0.1   3
+ 366337       1 containerd-shim  0.5  0.1   4
+ 369125       1 containerd-shim  0.5  0.1   9
+ 372000       1 containerd-shim  0.5  0.1   8
+ 374860       1 containerd-shim  0.5  0.1   0
+ 377916       1 containerd-shim  0.5  0.1   4
+ 399360    1841 Web Content      0.5  0.4   0
+ 399960       1 containerd-shim  0.5  0.1   2
+ 265207  265206 python3          0.4  0.0   1
+ 201775       1 containerd-shim  0.3  0.1   0
+ 255644  255643 python3          0.3  0.1   7
+ 378159  378110 envoy            0.3  0.4  10
+ 202149       1 containerd-shim  0.2  0.1   0
+ 202444       1 containerd-shim  0.2  0.1   2
+ 233924    4698 node_exporter    0.2  0.1   1
+ 293664  201844 mongo <defunct>  0.2  0.0   6
+ 293758  201844 mongo <defunct>  0.2  0.0  10
+ 350057  350010 envoy            0.2  0.3  10
+ 354272  354181 envoy            0.2  0.3   4
+ 357628  357524 envoy            0.2  0.3  10
+ 361111  361064 envoy            0.2  0.3   2
+ 363880  363832 envoy            0.2  0.3   5
+ 366606  366514 envoy            0.2  0.3  10
+ 369435  369385 envoy            0.2  0.4   4
+ 372362  372292 envoy            0.2  0.3   8
+ 380985       1 containerd-shim  0.2  0.1  10
+ 400189  400163 nr-ue            0.2  0.0   5
+   1236     927 gvfs-udisks2-vo  0.1  0.0   2
+   1806    1703 containerd       0.1  1.5   5
+ 233541  168610 kube-state-metr  0.1  0.4   2
+ 248749  201844 mongo <defunct>  0.1  0.0   7
+ 248789  201844 mongo <defunct>  0.1  0.0   6
+ 369385  369125 pilot-agent      0.1  0.2   3
+ 372292  372000 pilot-agent      0.1  0.2   8
+ 375846  375102 open5gs-scpd     0.1  0.1   6
+ 381237  381195 nr-gnb           0.1  0.0   4
+ 387956    1841 Web Content      0.1  0.4   6
+      1       0 systemd          0.0  0.1   7
+      2       0 kthreadd         0.0  0.0   8
+      3       2 pool_workqueue_  0.0  0.0   0
+      4       2 kworker/R-rcu_g  0.0  0.0   0
+      5       2 kworker/R-rcu_p  0.0  0.0   0
+      6       2 kworker/R-slub_  0.0  0.0   0
+      7       2 kworker/R-netns  0.0  0.0   0
+     10       2 kworker/0:0H-ev  0.0  0.0   0
+     12       2 kworker/R-mm_pe  0.0  0.0   0
+     13       2 rcu_tasks_kthre  0.0  0.0   0
+     14       2 rcu_tasks_rude_  0.0  0.0   0
+     15       2 rcu_tasks_trace  0.0  0.0   0
+     16       2 ksoftirqd/0      0.0  0.0   0
+     17       2 rcu_preempt      0.0  0.0   9
+     18       2 migration/0      0.0  0.0   0
+     19       2 idle_inject/0    0.0  0.0   0
+     20       2 cpuhp/0          0.0  0.0   0
+     21       2 cpuhp/2          0.0  0.0   2
+     22       2 idle_inject/2    0.0  0.0   2
+     23       2 migration/2      0.0  0.0   2
+     24       2 ksoftirqd/2      0.0  0.0   2
+     26       2 kworker/2:0H-ev  0.0  0.0   2
+     27       2 cpuhp/4          0.0  0.0   4
+     28       2 idle_inject/4    0.0  0.0   4
+     29       2 migration/4      0.0  0.0   4
+     30       2 ksoftirqd/4      0.0  0.0   4
+     32       2 kworker/4:0H-ev  0.0  0.0   4
+     33       2 cpuhp/6          0.0  0.0   6
+     34       2 idle_inject/6    0.0  0.0   6
+     35       2 migration/6      0.0  0.0   6
+     36       2 ksoftirqd/6      0.0  0.0   6
+     38       2 kworker/6:0H-ev  0.0  0.0   6
+     39       2 cpuhp/8          0.0  0.0   8
+     40       2 idle_inject/8    0.0  0.0   8
+     41       2 migration/8      0.0  0.0   8
+     42       2 ksoftirqd/8      0.0  0.0   8
+     44       2 kworker/8:0H-ev  0.0  0.0   8
+     45       2 cpuhp/10         0.0  0.0  10
+     46       2 idle_inject/10   0.0  0.0  10
+     47       2 migration/10     0.0  0.0  10
+     48       2 ksoftirqd/10     0.0  0.0  10
+     50       2 kworker/10:0H-e  0.0  0.0  10
+     51       2 cpuhp/1          0.0  0.0   1
+     52       2 idle_inject/1    0.0  0.0   1
+     53       2 migration/1      0.0  0.0   1
+     54       2 ksoftirqd/1      0.0  0.0   1
+     56       2 kworker/1:0H-ev  0.0  0.0   1
+     57       2 cpuhp/3          0.0  0.0   3
+     58       2 idle_inject/3    0.0  0.0   3
+     59       2 migration/3      0.0  0.0   3
+     60       2 ksoftirqd/3      0.0  0.0   3
+     62       2 kworker/3:0H-ev  0.0  0.0   3
+     63       2 cpuhp/5          0.0  0.0   5
+     64       2 idle_inject/5    0.0  0.0   5
+     65       2 migration/5      0.0  0.0   5
+     66       2 ksoftirqd/5      0.0  0.0   5
+     68       2 kworker/5:0H-ev  0.0  0.0   5
+     69       2 cpuhp/7          0.0  0.0   7
+     70       2 idle_inject/7    0.0  0.0   7
+     71       2 migration/7      0.0  0.0   7
+     72       2 ksoftirqd/7      0.0  0.0   7
+     74       2 kworker/7:0H-ev  0.0  0.0   7
+     75       2 cpuhp/9          0.0  0.0   9
+     76       2 idle_inject/9    0.0  0.0   9
+     77       2 migration/9      0.0  0.0   9
+     78       2 ksoftirqd/9      0.0  0.0   9
+     80       2 kworker/9:0H-ev  0.0  0.0   9
+     81       2 cpuhp/11         0.0  0.0  11
+     82       2 idle_inject/11   0.0  0.0  11
+     83       2 migration/11     0.0  0.0  11
+     84       2 ksoftirqd/11     0.0  0.0  11
+     86       2 kworker/11:0H-k  0.0  0.0  11
+     87       2 kdevtmpfs        0.0  0.0   6
+     88       2 kworker/R-inet_  0.0  0.0   7
+     89       2 kauditd          0.0  0.0   2
+     90       2 khungtaskd       0.0  0.0   4
+     92       2 oom_reaper       0.0  0.0   4
+     93       2 kworker/R-write  0.0  0.0   6
+     94       2 kcompactd0       0.0  0.0   5
+     95       2 ksmd             0.0  0.0  10
+     96       2 khugepaged       0.0  0.0   2
+     97       2 kworker/R-kinte  0.0  0.0  10
+     98       2 kworker/R-kbloc  0.0  0.0   8
+     99       2 kworker/R-blkcg  0.0  0.0  10
+    101       2 irq/9-acpi       0.0  0.0   1
+    103       2 kworker/R-tpm_d  0.0  0.0  10
+    104       2 kworker/R-ata_s  0.0  0.0   4
+    105       2 kworker/R-md     0.0  0.0   6
+    106       2 kworker/R-md_bi  0.0  0.0   8
+    107       2 kworker/R-edac-  0.0  0.0   2
+    108       2 kworker/R-devfr  0.0  0.0  10
+    109       2 watchdogd        0.0  0.0   5
+    110       2 kworker/R-quota  0.0  0.0   4
+    111       2 kworker/1:1H-kb  0.0  0.0   1
+    113       2 irq/25-AMD-Vi0-  0.0  0.0   3
+    114       2 irq/26-AMD-Vi0-  0.0  0.0   4
+    115       2 irq/27-AMD-Vi0-  0.0  0.0   5
+    116       2 kswapd0          0.0  0.0   8
+    117       2 ecryptfs-kthrea  0.0  0.0   9
+    118       2 kworker/R-kthro  0.0  0.0  11
+    128       2 kworker/R-acpi_  0.0  0.0   7
+    130       2 kworker/R-mld    0.0  0.0   5
+    131       2 kworker/R-ipv6_  0.0  0.0   9
+    133       2 kworker/0:1H-kb  0.0  0.0   0
+    139       2 kworker/R-kstrp  0.0  0.0   7
+    154       2 kworker/R-charg  0.0  0.0   4
+    155       2 irq/28-ACPI:Eve  0.0  0.0   9
+    156       2 irq/29-ACPI:Eve  0.0  0.0   9
+    157       2 irq/30-ACPI:Eve  0.0  0.0   9
+    158       2 irq/31-ACPI:Eve  0.0  0.0   9
+    159       2 irq/32-ACPI:Eve  0.0  0.0   9
+    160       2 irq/33-ACPI:Eve  0.0  0.0   9
+    161       2 irq/34-ACPI:Eve  0.0  0.0   9
+    162       2 irq/35-ACPI:Eve  0.0  0.0   9
+    163       2 irq/36-ACPI:Eve  0.0  0.0  11
+    164       2 irq/37-ACPI:Eve  0.0  0.0   9
+    165       2 irq/38-ACPI:Eve  0.0  0.0   9
+    166       2 irq/39-ACPI:Eve  0.0  0.0   9
+    167       2 irq/40-ACPI:Eve  0.0  0.0   9
+    168       2 irq/41-ACPI:Eve  0.0  0.0   9
+    192       2 kworker/8:1H-kb  0.0  0.0   8
+    196       2 kworker/7:1H-kb  0.0  0.0   7
+    203       2 kworker/10:1H-k  0.0  0.0  10
+    204       2 kworker/2:1H-kb  0.0  0.0   2
+    205       2 kworker/4:1H-kb  0.0  0.0   4
+    206       2 kworker/3:1H-kb  0.0  0.0   3
+    208       2 kworker/5:1H-kb  0.0  0.0   5
+    209       2 kworker/9:1H-kb  0.0  0.0   9
+    210       2 kworker/6:1H-kb  0.0  0.0   6
+    211       2 kworker/11:1H    0.0  0.0  11
+    221       2 irq/45-ELAN0307  0.0  0.0  11
+    262       2 kworker/R-nvme-  0.0  0.0   8
+    263       2 kworker/R-nvme-  0.0  0.0   2
+    264       2 kworker/R-nvme-  0.0  0.0   1
+    265       2 kworker/R-nvme-  0.0  0.0   8
+    291       2 jbd2/nvme0n1p6-  0.0  0.0   6
+    292       2 kworker/R-ext4-  0.0  0.0   9
+    331       1 systemd-journal  0.0  0.2   6
+    375       1 systemd-udevd    0.0  0.0   9
+    450       2 kworker/R-kmems  0.0  0.0   5
+    458       2 kworker/R-cfg80  0.0  0.0  10
+    462       2 kworker/R-crypt  0.0  0.0  10
+    552       1 systemd-oomd     0.0  0.0   9
+    556       1 systemd-resolve  0.0  0.0   7
+    557       2 napi/phy0-8193   0.0  0.0  11
+    559       2 napi/phy0-8194   0.0  0.0   5
+    560       2 napi/phy0-8195   0.0  0.0  10
+    561       1 systemd-timesyn  0.0  0.0   1
+    607       2 mt76-tx phy0     0.0  0.0   3
+    617       1 accounts-daemon  0.0  0.0   5
+    618       1 acpid            0.0  0.0  11
+    621       1 bluetoothd       0.0  0.0   4
+    623       1 cron             0.0  0.0  10
+    625       1 dbus-daemon      0.0  0.0   4
+    626       1 NetworkManager   0.0  0.1   5
+    632       1 irqbalance       0.0  0.0   6
+    633       1 networkd-dispat  0.0  0.1   2
+    636       1 polkitd          0.0  0.0   4
+    639       1 power-profiles-  0.0  0.0   2
+    641       1 rsyslogd         0.0  0.0   4
+    652       1 switcheroo-cont  0.0  0.0   2
+    657       1 systemd-logind   0.0  0.0  10
+    659       1 udisksd          0.0  0.0  11
+    660       1 wpa_supplicant   0.0  0.0  11
+    666     620 avahi-daemon     0.0  0.0  10
+    714       2 kworker/R-amdgp  0.0  0.0   5
+    736       1 ModemManager     0.0  0.0   8
+    742       2 kworker/R-ttm    0.0  0.0   5
+    771       1 gdm3             0.0  0.0   9
+    804       2 kworker/R-amdgp  0.0  0.0  11
+    805       2 kworker/R-amdgp  0.0  0.0   4
+    806       2 kworker/R-amdgp  0.0  0.0   8
+    807       2 kworker/R-amdgp  0.0  0.0   0
+    808       2 kworker/R-dm_vb  0.0  0.0   0
+    809       2 card1-crtc0      0.0  0.0  10
+    810       2 card1-crtc1      0.0  0.0  10
+    811       2 card1-crtc2      0.0  0.0  10
+    812       2 card1-crtc3      0.0  0.0  10
+    844     771 gdm-session-wor  0.0  0.0  11
+    927       1 systemd          0.0  0.0   0
+    931     927 (sd-pam)         0.0  0.0   4
+    941     927 pipewire         0.0  0.0  11
+    942     927 pipewire-media-  0.0  0.0   4
+    943     927 pulseaudio       0.0  0.1   2
+    952       1 gnome-keyring-d  0.0  0.0   0
+    956       1 rtkit-daemon     0.0  0.0   9
+    958     844 gdm-wayland-ses  0.0  0.0   4
+    960     927 dbus-daemon      0.0  0.0  11
+   1003     958 gnome-session-b  0.0  0.1  11
+   1087     927 gnome-session-c  0.0  0.0   9
+   1094     927 xdg-document-po  0.0  0.0  10
+   1099       2 krfcommd         0.0  0.0  10
+   1100     927 gvfsd            0.0  0.0   9
+   1105     927 xdg-permission-  0.0  0.0   3
+   1116    1094 fusermount3      0.0  0.0   9
+   1121     927 gvfsd-fuse       0.0  0.0   4
+   1123     927 gnome-session-b  0.0  0.1   8
+   1146    1123 at-spi-bus-laun  0.0  0.0   4
+   1153    1146 dbus-daemon      0.0  0.0   1
+   1156     927 gnome-shell      0.0  2.2   2
+   1213     927 gnome-shell-cal  0.0  0.1   2
+   1219     927 evolution-sourc  0.0  0.1   5
+   1221       1 upowerd          0.0  0.0   0
+   1230     927 goa-daemon       0.0  0.2   6
+   1232     927 dconf-service    0.0  0.0   2
+   1241     927 evolution-calen  0.0  0.2   0
+   1249     927 gvfs-afc-volume  0.0  0.0   0
+   1256     927 goa-identity-se  0.0  0.0   5
+   1261     927 gvfs-mtp-volume  0.0  0.0   7
+   1271     927 gvfs-goa-volume  0.0  0.0  10
+   1281     927 gvfs-gphoto2-vo  0.0  0.0   0
+   1282     927 evolution-addre  0.0  0.1   2
+   1304    1100 gvfsd-trash      0.0  0.0   4
+   1314     927 gjs              0.0  0.1   0
+   1316     927 at-spi2-registr  0.0  0.0   4
+   1334     927 sh               0.0  0.0   9
+   1335     927 gsd-a11y-settin  0.0  0.0   4
+   1337    1334 ibus-daemon      0.0  0.0   9
+   1338     927 gsd-color        0.0  0.1   8
+   1341     927 gsd-datetime     0.0  0.1   6
+   1342     927 gsd-housekeepin  0.0  0.0   7
+   1344     927 gsd-keyboard     0.0  0.1   3
+   1347     927 gsd-media-keys   0.0  0.1   1
+   1349     927 gsd-power        0.0  0.1   4
+   1351     927 gsd-print-notif  0.0  0.0   0
+   1353     927 gsd-rfkill       0.0  0.0   0
+   1354     927 gsd-screensaver  0.0  0.0   3
+   1359     927 gsd-sharing      0.0  0.0   5
+   1360     927 gsd-smartcard    0.0  0.0   9
+   1367     927 gsd-sound        0.0  0.0   5
+   1376     927 gsd-wacom        0.0  0.1   1
+   1381    1123 evolution-alarm  0.0  0.4   4
+   1414    1123 gsd-disk-utilit  0.0  0.0   0
+   1455    1337 ibus-dconf       0.0  0.0   5
+   1456    1337 ibus-extension-  0.0  0.1   1
+   1461     927 ibus-portal      0.0  0.0   2
+   1490    1337 ibus-engine-sim  0.0  0.0   9
+   1505     927 gsd-printer      0.0  0.0   8
+   1518       1 colord           0.0  0.0  10
+   1523     927 xdg-desktop-por  0.0  0.0   0
+   1531     927 xdg-desktop-por  0.0  0.1   1
+   1553     927 gjs              0.0  0.1   2
+   1593     927 xdg-desktop-por  0.0  0.1  10
+   1693       1 kerneloops       0.0  0.0   8
+   1695     927 gvfsd-metadata   0.0  0.0   6
+   1699       1 kerneloops       0.0  0.0   6
+   1841    1156 firefox          0.0  2.6  10
+   2154    1841 Socket Process   0.0  0.3   6
+   2181    1841 Privileged Cont  0.0  1.0   8
+   2254     927 snap             0.0  0.1   2
+   2348    1841 WebExtensions    0.0  0.6  11
+   2516    1841 Utility Process  0.0  0.3   1
+   2524    1841 Isolated Web Co  0.0  2.6  10
+   4698       1 containerd-shim  0.0  0.1   2
+   4977    4698 pause            0.0  0.0   2
+   5572       1 containerd-shim  0.0  0.1   2
+   5664    5572 pause            0.0  0.0   4
+   7266    5572 entry            0.0  0.0   2
+   8212    5572 entry            0.0  0.0   6
+  10902    1841 RDD Process      0.0  0.3   6
+  11422    1123 update-notifier  0.0  0.2   0
+  11777     927 gnome-terminal-  0.0  0.4   0
+  11824   11777 bash             0.0  0.0   6
+  13902   11824 codex            0.0  1.0   4
+  14054   13902 codex            0.0  0.4  10
+  14461    1156 Xwayland         0.0  0.6   0
+  14503     927 gsd-xsettings    0.0  0.5   9
+  14545     927 ibus-x11         0.0  0.1   0
+  22959       1 snapd            0.0  0.3   0
+ 152436       2 kworker/11:3-ev  0.0  0.0  11
+ 163865       2 kworker/u24:18-  0.0  0.0  11
+ 167095       1 containerd-shim  0.0  0.1  11
+ 167276  167095 pause            0.0  0.0   4
+ 167509       1 containerd-shim  0.0  0.1   5
+ 167655  167509 pause            0.0  0.0   3
+ 167857       1 containerd-shim  0.0  0.1   4
+ 167907  167095 pilot-discovery  0.0  0.7   3
+ 168047       1 containerd-shim  0.0  0.1   4
+ 168127  167857 pause            0.0  0.0   7
+ 168164  168047 pause            0.0  0.0   8
+ 168330  167509 metrics-server   0.0  0.4   4
+ 168398       1 containerd-shim  0.0  0.1   6
+ 168553       1 containerd-shim  0.0  0.1  10
+ 168556       1 containerd-shim  0.0  0.1   0
+ 168610       1 containerd-shim  0.0  0.1   6
+ 168630  168398 pause            0.0  0.0   7
+ 168682  168556 pause            0.0  0.0   2
+ 168773  167857 python           0.0  0.5   8
+ 168777  168610 pause            0.0  0.0   3
+ 168780  168047 coredns          0.0  0.4   7
+ 168800  168553 pause            0.0  0.0   6
+ 168894  168398 traefik          0.0  0.6   8
+ 168938  167857 python           0.0  0.5  11
+ 168954  168556 local-path-prov  0.0  0.2   1
+ 168978  168553 operator         0.0  0.4   4
+ 169092  167857 grafana          0.0  2.2   4
+ 169233       1 containerd-shim  0.0  0.1  11
+ 169267       1 containerd-shim  0.0  0.1   8
+ 169269  169233 pause            0.0  0.0   8
+ 169298  169267 pause            0.0  0.0   4
+ 169543  169267 prometheus       0.0  3.2  11
+ 169555  169233 alertmanager     0.0  0.2   8
+ 169632  169267 prometheus-conf  0.0  0.2   4
+ 169639  169233 prometheus-conf  0.0  0.2   7
+ 178980       1 cupsd            0.0  0.0   8
+ 179002       1 cups-browsed     0.0  0.1   9
+ 182473    1156 gjs              0.0  0.4   2
+ 184703       2 kworker/u25:3-t  0.0  0.0  11
+ 184704       2 kworker/u25:4-t  0.0  0.0   9
+ 200417       2 kworker/u24:0-f  0.0  0.0   5
+ 201801  201775 pause            0.0  0.0   0
+ 202174  202149 pause            0.0  0.0  11
+ 202467  202444 pause            0.0  0.0   4
+ 202637  202444 open5gs-upfd     0.0  0.1   3
+ 203041       2 kworker/u24:2-f  0.0  0.0   6
+ 203356  201844 mongo <defunct>  0.0  0.0   4
+ 203574       2 kworker/u24:3-m  0.0  0.0   0
+ 204086  202149 node             0.0  0.5   6
+ 216210  215965 codex-code-mode  0.0  0.1   0
+ 221819       2 kworker/u24:1-m  0.0  0.0   8
+ 222349       2 kworker/u24:7-m  0.0  0.0   8
+ 228565  215965 bash             0.0  0.0   4
+ 236677       2 kworker/5:0-eve  0.0  0.0   5
+ 238080       2 kworker/1:1-eve  0.0  0.0   1
+ 239199       2 kworker/8:2-eve  0.0  0.0   8
+ 242533       1 fwupd            0.0  0.2   7
+ 245385       2 kworker/3:0-eve  0.0  0.0   3
+ 252460       2 kworker/1:2-cgw  0.0  0.0   1
+ 255642  228565 sudo             0.0  0.0   1
+ 255643  255642 sudo             0.0  0.0   4
+ 259414       2 kworker/6:2-cgr  0.0  0.0   6
+ 259849       2 kworker/7:0-rcu  0.0  0.0   7
+ 265205  228565 sudo             0.0  0.0   8
+ 265206  265205 sudo             0.0  0.0  10
+ 269160       2 kworker/u24:4-g  0.0  0.0   2
+ 278476       2 kworker/11:0-ev  0.0  0.0  11
+ 283247       2 kworker/9:0-eve  0.0  0.0   9
+ 284582       2 kworker/10:1-ev  0.0  0.0  10
+ 286974       2 kworker/0:0-eve  0.0  0.0   0
+ 299586       2 kworker/u24:6-g  0.0  0.0   6
+ 299606       2 kworker/2:3-eve  0.0  0.0   2
+ 299753       2 kworker/5:2-cgr  0.0  0.0   5
+ 308097       2 kworker/8:0-cgr  0.0  0.0   8
+ 313541       2 kworker/10:0-cg  0.0  0.0  10
+ 314897       2 kworker/4:0-ine  0.0  0.0   4
+ 340919       2 kworker/2:0-cgr  0.0  0.0   2
+ 344657       2 kworker/6:1-eve  0.0  0.0   6
+ 344767       2 kworker/1:3-cgw  0.0  0.0   1
+ 345059       2 kworker/0:3-eve  0.0  0.0   0
+ 349768  349744 pause            0.0  0.0   6
+ 349984  349744 entrypoint.sh    0.0  0.0   7
+ 350010  349744 pilot-agent      0.0  0.2   8
+ 350604  349984 open5gs-nrfd     0.0  0.1   9
+ 351972       2 kworker/3:2-eve  0.0  0.0   3
+ 353977  353953 pause            0.0  0.0   6
+ 354181  353953 pilot-agent      0.0  0.1   9
+ 354936  353953 entrypoint.sh    0.0  0.0   0
+ 354948  354936 open5gs-udrd     0.0  0.1   0
+ 356098       2 kworker/9:1-ine  0.0  0.0   9
+ 357316  357291 pause            0.0  0.0   7
+ 357524  357291 pilot-agent      0.0  0.1  11
+ 358037       2 kworker/4:2-eve  0.0  0.0   4
+ 358455  357291 entrypoint.sh    0.0  0.0   3
+ 358472  358455 open5gs-pcfd     0.0  0.1  10
+ 359743       2 kworker/7:1-eve  0.0  0.0   7
+ 360892  360870 pause            0.0  0.0   9
+ 361031  360870 entrypoint.sh    0.0  0.0   9
+ 361046  361031 open5gs-udmd     0.0  0.1   7
+ 361064  360870 pilot-agent      0.0  0.2   8
+ 363662  363639 pause            0.0  0.0   0
+ 363805  363639 entrypoint.sh    0.0  0.0   2
+ 363817  363805 open5gs-ausfd    0.0  0.0   9
+ 363832  363639 pilot-agent      0.0  0.1   2
+ 365701       2 kworker/6:3-eve  0.0  0.0   6
+ 366362  366337 pause            0.0  0.0   2
+ 366486  366337 entrypoint.sh    0.0  0.0   3
+ 366498  366486 open5gs-nssfd    0.0  0.0   0
+ 366514  366337 pilot-agent      0.0  0.2   7
+ 368113       2 kworker/10:2-ev  0.0  0.0  10
+ 369149  369125 pause            0.0  0.0   5
+ 369327  369125 entrypoint.sh    0.0  0.0   7
+ 369361  369327 open5gs-smfd     0.0  0.2   7
+ 371312       2 kworker/2:1-cgr  0.0  0.0   2
+ 372029  372000 pause            0.0  0.0   8
+ 372242       2 kworker/0:1-eve  0.0  0.0   0
+ 372261  372000 entrypoint.sh    0.0  0.0   7
+ 372273  372261 open5gs-bsfd     0.0  0.0   6
+ 372549       2 kworker/u24:5    0.0  0.0  11
+ 372550       2 kworker/u24:8-e  0.0  0.0   6
+ 374883  374860 pause            0.0  0.0   7
+ 375102  374860 entrypoint.sh    0.0  0.0   4
+ 375127  374860 pilot-agent      0.0  0.2   4
+ 377220       2 kworker/5:1-eve  0.0  0.0   5
+ 377939  377916 pause            0.0  0.0   2
+ 378082  377916 entrypoint.sh    0.0  0.0   1
+ 378095  378082 open5gs-amfd     0.0  0.2   2
+ 378110  377916 pilot-agent      0.0  0.1  10
+ 378154       2 kworker/3:1-eve  0.0  0.0   3
+ 379425    1841 Isolated Servic  0.0  0.5   6
+ 381009  380985 pause            0.0  0.0   1
+ 381195  380985 entrypoint.sh    0.0  0.0   0
+ 381265       2 kworker/8:1-eve  0.0  0.0   8
+ 383703       2 kworker/9:2-eve  0.0  0.0   9
+ 384301    1841 Web Content      0.0  0.4  10
+ 388706       2 kworker/7:2-eve  0.0  0.0   7
+ 388734       2 kworker/4:1-eve  0.0  0.0   4
+ 392623       2 kworker/11:1-ev  0.0  0.0  11
+ 393379       2 kworker/10:3-ev  0.0  0.0  10
+ 398599       2 kworker/2:2      0.0  0.0   2
+ 399995  399960 pause            0.0  0.0   3
+ 400567     375 systemd-udevd    0.0  0.0   1
+ 400568     375 systemd-udevd    0.0  0.0   9
+ 400772  255644 ps               0.0  0.0   0
+
+['ip', '-brief', 'address']
+lo               UNKNOWN        127.0.0.1/8 192.168.1.30/32 ::1/128 
+wlp1s0           UP             10.11.227.7/19 fe80::6212:466:23f5:1e59/64 
+flannel.1        UNKNOWN        10.42.0.0/32 fe80::50b6:f1ff:fe89:59e5/64 
+cni0             UP             10.42.0.1/24 fe80::b423:78ff:fed8:e023/64 
+vethb91480c1@if2 UP             fe80::b001:24ff:fe7c:bb23/64 
+vethb0ddf5f4@if2 UP             fe80::78c8:b4ff:fe0b:bddc/64 
+veth78f724b1@if2 UP             fe80::6465:fcff:fe0a:c6fd/64 
+veth98b9c53f@if2 UP             fe80::7054:34ff:fe87:fdd0/64 
+vetha332bb4c@if2 UP             fe80::9e:f1ff:fe45:1a02/64 
+veth96ea7fdf@if2 UP             fe80::185a:eaff:fe11:f780/64 
+veth444d9c4c@if2 UP             fe80::d8df:bfff:fe3f:c841/64 
+vethdcbb6f71@if2 UP             fe80::b09f:92ff:feab:7c00/64 
+vethfbf6f802@if2 UP             fe80::20c1:87ff:fe2a:ae09/64 
+veth539854bb@if2 UP             fe80::2c08:5ff:fe12:6885/64 
+veth1bf5da4e@if2 UP             fe80::828:9fff:fed4:fdaf/64 
+vetha87936b5@if2 UP             fe80::d8ff:15ff:fe20:abd3/64 
+vethed04be43@if2 UP             fe80::7ca0:3aff:fe40:2172/64 
+vetha955a913@if2 UP             fe80::688e:23ff:fe4c:453e/64 
+vethbb217cbb@if2 UP             fe80::d8e3:70ff:fe08:feb5/64 
+veth9cac24c4@if2 UP             fe80::f065:7cff:fe1f:1ec0/64 
+veth0a44b74b@if2 UP             fe80::543a:22ff:fece:fb06/64 
+veth037b7616@if2 UP             fe80::d421:44ff:fe11:1f65/64 
+veth51d661ad@if2 UP             fe80::7ce5:acff:fe6d:1968/64 
+vethc0d335b8@if2 UP             fe80::ec71:aaff:feda:304/64 
+veth8d209d25@if2 UP             fe80::a885:5bff:febf:4d48/64 
+veth0a5387a5@if2 UP             fe80::b896:4ff:fed5:817/64 
+veth54b814ba@if2 UP             fe80::c4a6:f1ff:fe74:119c/64 
+veth381cba94@if2 UP             fe80::2001:62ff:fec2:bd13/64 
+veth465ae1e3@if2 UP             fe80::3c63:67ff:fe73:11ab/64 
+veth5f4a3ed2@if2 UP             fe80::d8b3:7eff:fe3a:7546/64
+
+['ip', 'route']
+default via 10.11.224.1 dev wlp1s0 proto dhcp metric 600 
+10.11.224.0/19 dev wlp1s0 proto kernel scope link src 10.11.227.7 metric 600 
+10.42.0.0/24 dev cni0 proto kernel scope link src 10.42.0.1 
+169.254.0.0/16 dev flannel.1 scope link metric 1000
+
+['kubectl', 'get', 'pods', '-A', '-o', 'wide']
+NAMESPACE      NAME                                                       READY   STATUS    RESTARTS        AGE     IP             NODE                 NOMINATED NODE   READINESS GATES
+istio-system   istiod-59d575f656-2kzc5                                    1/1     Running   0               3d12h   10.42.0.49     dean-modern-14-c5m   <none>           <none>
+kube-system    coredns-54996dc9b4-qnn8w                                   1/1     Running   0               3d12h   10.42.0.51     dean-modern-14-c5m   <none>           <none>
+kube-system    local-path-provisioner-58d557dc48-scbww                    1/1     Running   0               3d12h   10.42.0.56     dean-modern-14-c5m   <none>           <none>
+kube-system    metrics-server-5b9b894ddc-mjr4n                            1/1     Running   0               3d12h   10.42.0.50     dean-modern-14-c5m   <none>           <none>
+kube-system    svclb-traefik-08e59a80-hqbvq                               2/2     Running   36 (3d5h ago)   48d     10.42.0.23     dean-modern-14-c5m   <none>           <none>
+kube-system    traefik-59b7647586-8qxtk                                   1/1     Running   0               3d12h   10.42.0.53     dean-modern-14-c5m   <none>           <none>
+monitoring     alertmanager-kube-prometheus-stack-alertmanager-0          2/2     Running   0               2d15h   10.42.0.57     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-grafana-7b84f574d9-qqd5r             3/3     Running   0               3d12h   10.42.0.52     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   1/1     Running   13 (39m ago)    3d12h   10.42.0.54     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-operator-76d8dd58c6-z9t22            1/1     Running   0               3d12h   10.42.0.55     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-prometheus-node-exporter-mkds2       1/1     Running   79 (39m ago)    48d     192.168.1.30   dean-modern-14-c5m   <none>           <none>
+monitoring     prometheus-kube-prometheus-stack-prometheus-0              2/2     Running   0               2d15h   10.42.0.58     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-amf-6c8ccb685d-r5xwb                               2/2     Running   0               3m21s   10.42.0.150    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-ausf-67d475559-4vp2h                               2/2     Running   0               6m16s   10.42.0.145    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-bsf-55f974c474-4mxdx                               2/2     Running   0               4m31s   10.42.0.148    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-mongodb-766db86b48-n2cvw                           1/1     Running   0               51m     10.42.0.70     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nrf-6f469bddb7-ftpm4                               2/2     Running   0               8m53s   10.42.0.141    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nssf-8f9d75d65-hcpbl                               2/2     Running   0               5m40s   10.42.0.146    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-pcf-7d77dc47b4-4w5dd                               2/2     Running   2 (7m33s ago)   7m34s   10.42.0.143    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-scp-7bdf7d9fbf-tv2xw                               2/2     Running   0               3m56s   10.42.0.149    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-smf-74dc64b94b-qvh8c                               2/2     Running   0               5m6s    10.42.0.147    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udm-c65f85b7-sk2gr                                 2/2     Running   0               6m51s   10.42.0.144    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udr-74bd654955-5zzw8                               2/2     Running   2 (8m16s ago)   8m18s   10.42.0.142    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-upf-dd99cb4c7-znfb9                                1/1     Running   0               51m     10.42.0.73     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-webui-7bbbb9d978-n2kdm                             1/1     Running   0               51m     10.42.0.71     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-7596db45d6-shtq7                              1/1     Running   0               2m46s   10.42.0.151    dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-ues-6f9769c4fc-v6p25                          1/1     Running   0               6s      10.42.0.158    dean-modern-14-c5m   <none>           <none>
+
+['kubectl', 'top', 'nodes']
+NAME                 CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+dean-modern-14-c5m   1479m        12%      7144Mi          46%
+
+['kubectl', 'top', 'pods', '-n', 'open5gs', '--containers']
+POD                                NAME            CPU(cores)   MEMORY(bytes)   
+open5gs-amf-6c8ccb685d-r5xwb       istio-proxy     7m           33Mi            
+open5gs-amf-6c8ccb685d-r5xwb       open5gs-amf     1m           19Mi            
+open5gs-ausf-67d475559-4vp2h       istio-proxy     3m           30Mi            
+open5gs-ausf-67d475559-4vp2h       open5gs-ausf    1m           5Mi             
+open5gs-bsf-55f974c474-4mxdx       istio-proxy     6m           36Mi            
+open5gs-bsf-55f974c474-4mxdx       open5gs-bsf     1m           5Mi             
+open5gs-mongodb-766db86b48-n2cvw   mongodb         172m         65Mi            
+open5gs-nrf-6f469bddb7-ftpm4       istio-proxy     8m           36Mi            
+open5gs-nrf-6f469bddb7-ftpm4       open5gs-nrf     1m           7Mi             
+open5gs-nssf-8f9d75d65-hcpbl       istio-proxy     8m           36Mi            
+open5gs-nssf-8f9d75d65-hcpbl       open5gs-nssf    1m           5Mi             
+open5gs-pcf-7d77dc47b4-4w5dd       istio-proxy     6m           33Mi            
+open5gs-pcf-7d77dc47b4-4w5dd       open5gs-pcf     1m           6Mi             
+open5gs-scp-7bdf7d9fbf-tv2xw       istio-proxy     6m           38Mi            
+open5gs-scp-7bdf7d9fbf-tv2xw       open5gs-scp     1m           8Mi             
+open5gs-smf-74dc64b94b-qvh8c       istio-proxy     7m           36Mi            
+open5gs-smf-74dc64b94b-qvh8c       open5gs-smf     1m           26Mi            
+open5gs-udm-c65f85b7-sk2gr         istio-proxy     4m           35Mi            
+open5gs-udm-c65f85b7-sk2gr         open5gs-udm     1m           6Mi             
+open5gs-udr-74bd654955-5zzw8       istio-proxy     4m           30Mi            
+open5gs-udr-74bd654955-5zzw8       open5gs-udr     1m           6Mi             
+open5gs-upf-dd99cb4c7-znfb9        open5gs-upf     1m           18Mi            
+open5gs-webui-7bbbb9d978-n2kdm     open5gs-webui   1m           90Mi            
+ueransim-gnb-7596db45d6-shtq7      gnodeb          2m           3Mi
+/sys/devices/system/cpu/cpu11/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu9/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu10/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu8/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_governor = powersave
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor = powersave
+
+/proc/interrupts
+            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       CPU8       CPU9       CPU10      CPU11      
+   0:        136          0          0          0          0          0          0          0          0          0          0          0  IR-IO-APIC    2-edge      timer
+   1:          0          0          0          0          0          0          0          0          0          0       1726          0  IR-IO-APIC    1-edge      i8042
+   6:          0          0     430646          0          0          0          0          0          0          0          0          0  IR-IO-APIC    6-edge      AMDI0010:03
+   7:          0          0          0          0          0          0      52742          0          0          0          0          0  IR-IO-APIC    7-fasteoi   pinctrl_amd
+   8:          0          0          0          0          0          0          0          0          0          0          0          0  IR-IO-APIC    8-edge      rtc0
+   9:          0          5          0          0          0          0          0          0          0          0          0          0  IR-IO-APIC    9-fasteoi   acpi
+  25:          0          0          0          0          0          0          0          0          0          0          0          0  IOMMU-MSI  368-edge      AMD-Vi0-Evt
+  26:          0          0          0          0          0          0          0          0          0          0          0          0  IOMMU-MSI  376-edge      AMD-Vi0-PPR
+  27:          0          0          0          0          0          0          0          0          0          0          0          0  IOMMU-MSI  384-edge      AMD-Vi0-GA
+  28:          0          0          0          0          0          0          1          0          0          0          0          0  amd_gpio    0  ACPI:Event
+  29:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   44  ACPI:Event
+  30:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   61  ACPI:Event
+  31:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   62  ACPI:Event
+  32:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   58  ACPI:Event
+  33:          0          0          0          0          0          0          4          0          0          0          0          0  amd_gpio   59  ACPI:Event
+  34:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio    2  ACPI:Event
+  35:          0          0          0          0          0          0      25639          0          0          0          0          0  amd_gpio   49  ACPI:Event
+  36:          0          0          0          0          0          0          4          0          0          0          0          0  amd_gpio   17  ACPI:Event
+  37:          0          0          0          0          0          0          5          0          0          0          0          0  amd_gpio   11  ACPI:Event
+  38:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   18  ACPI:Event
+  39:          0          0          0          0          0          0          4          0          0          0          0          0  amd_gpio   24  ACPI:Event
+  40:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   68  ACPI:Event
+  41:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   54  ACPI:Event
+  42:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSI-0000:00:02.2    0-edge      PCIe PME
+  43:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSI-0000:00:02.4    0-edge      PCIe PME
+  44:          0          0          0          0          0          0          0          0          0          0          4          0  IR-PCI-MSI-0000:00:08.1    0-edge      PCIe PME
+  45:          0          0          0          0          0          0      27099          0          0          0          0          0  amd_gpio    9  ELAN0307:00
+  47:        201          0          0          0          0          0          0          0          0        332          0          0  IR-PCI-MSIX-0000:03:00.3    0-edge      xhci_hcd
+  56:          0        849          0          0      11575          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:03:00.4    0-edge      xhci_hcd
+  65:          0          0          0          0          0          0          0        234          0          0          0          0  IR-PCI-MSI-0000:03:00.6    0-edge      snd_hda_intel:card1
+  66:          0          0          0          0          0          0         80        192        173        129          0          0  IR-PCI-MSIX-0000:02:00.0    0-edge      nvme0q0
+  67:      13906          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    1-edge      nvme0q1
+  68:          0       8357          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    2-edge      nvme0q2
+  69:          0          0      17392          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    3-edge      nvme0q3
+  70:          0          0          0       6703          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    4-edge      nvme0q4
+  71:          0          0          0          0      11453          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    5-edge      nvme0q5
+  72:          0          0          0          0          0       6157          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    6-edge      nvme0q6
+  73:          0          0          0          0          0          0      12844          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    7-edge      nvme0q7
+  74:          0          0          0          0          0          0          0       9783          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    8-edge      nvme0q8
+  75:          0          0          0          0          0          0          0          0      10548          0          0          0  IR-PCI-MSIX-0000:02:00.0    9-edge      nvme0q9
+  76:          0          0          0          0          0          0          0          0          0      13527          0          0  IR-PCI-MSIX-0000:02:00.0   10-edge      nvme0q10
+  77:          0          0          0          0          0          0          0          0          0          0      12552          0  IR-PCI-MSIX-0000:02:00.0   11-edge      nvme0q11
+  79:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:03:00.2    0-edge      psp-1
+  82:          0          0          0          0        238          0          0          0          0          0          0          0  IR-PCI-MSI-0000:03:00.5    0-edge      ACP_PDM_IRQ
+  84:          0          0          0          0          0          0      15590        442          0      22057          0    5142029  IR-PCI-MSI-0000:01:00.0    0-edge      mt7921e
+  85:          0          0          0          0          0          0          0          0          0          0          0       7282  IR-PCI-MSIX-0000:02:00.0   12-edge      nvme0q12
+  86:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSI-0000:03:00.1    0-edge      snd_hda_intel:card0
+  87:          0          0          0          0          0          0          0          0       1435     852999          0      26178  IR-PCI-MSIX-0000:03:00.0    0-edge      amdgpu
+ NMI:        135         81        201        160         90         52        199        159        107         70         94         77   Non-maskable interrupts
+ LOC:    6525226    3848157    5925905    3896843    6260658    3765793    5811732    3933642    6012957    3701046    6102965    5284414   Local timer interrupts
+ SPU:          0          0          0          0          0          0          0          0          0          0          0          0   Spurious interrupts
+ PMI:        135         81        201        160         90         52        199        159        107         70         94         77   Performance monitoring interrupts
+ IWI:          0          0          0          0          0          0          1          0         89      97893          0       3360   IRQ work interrupts
+ RTR:          0          0          0          0          0          0          0          0          0          0          0          0   APIC ICR read retries
+ RES:     270962     136584     261915     194610     320616     177579     249391     111766     281598     150115     276276     175393   Rescheduling interrupts
+ CAL:    6514882    3993963    3948447    3080692    4440855    2644200    3654276    2544631    4117619    2793623    4138775    2537769   Function call interrupts
+ TLB:     498659     421446     439684     354735     533896     430086     452327     353253     511380     428995     506467     448654   TLB shootdowns
+ TRM:          0          0          0          0          0          0          0          0          0          0          0          0   Thermal event interrupts
+ THR:          0          0          0          0          0          0          0          0          0          0          0          0   Threshold APIC interrupts
+ DFR:          0          0          0          0          0          0          0          0          0          0          0          0   Deferred Error APIC interrupts
+ MCE:          0          0          0          0          0          0          0          0          0          0          0          0   Machine check exceptions
+ MCP:         21         21         21         21         21         21         21         21         21         21         21         21   Machine check polls
+ ERR:          0
+ MIS:          0
+ PIN:          0          0          0          0          0          0          0          0          0          0          0          0   Posted-interrupt notification event
+ NPI:          0          0          0          0          0          0          0          0          0          0          0          0   Nested posted-interrupt event
+ PIW:          0          0          0          0          0          0          0          0          0          0          0          0   Posted-interrupt wakeup event
+
+/proc/softirqs
+                    CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       CPU8       CPU9       CPU10      CPU11      
+          HI:         15        564          4          4      11388          4          4          5          4         17          3          6
+       TIMER:     246558     216625     198191     138726     232242     168264     189574     138166     212069     173092     217623     271929
+      NET_TX:         55         37         36         24         62         46         34         28         45         89         57         47
+      NET_RX:     275511     193757     259813     179468     243521     149078     253925     181093     269138     190172     256695     495115
+       BLOCK:       1094        701        665        343       1098        234        733        806        933       1447       1408        655
+    IRQ_POLL:          0          0          0          0          0          0          0          0          0          0          0          0
+     TASKLET:    1055838     193872     280598      75577     397114     129420     138362      53023     132364      79533      77436    8007258
+       SCHED:    2886429    1836000    1149442     835405    1066901     691716     990561     685082    1015892     680835    1001729    1083236
+     HRTIMER:        781         75        239         17        259          5        113         28         71         20         27       1290
+         RCU:    1727144    1145256    1666917    1252271    1468534     973852    1620957    1228451    1516340    1101042    1479698    1509580
+
+/proc/pressure/cpu
+some avg10=0.42 avg60=0.61 avg300=0.48 total=69254768
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0

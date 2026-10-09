@@ -1,0 +1,119 @@
+N2_BIND_IP: 10.42.0.109
+N3_BIND_IP: 10.42.0.109
+N3_ADVERTISE_IP: 10.42.0.109
+RADIO_BIND_IP: 10.42.0.109
+AMF_IP: 10.43.82.55
+Launching gnb: nr-gnb -c gnb.yaml
+UERANSIM v3.2.6
+[2026-10-07 03:34:33.001] [sctp] [info] Trying to establish SCTP connection... (10.43.82.55:38412)
+[2026-10-07 03:34:33.003] [sctp] [info] SCTP connection established (10.43.82.55:38412)
+[2026-10-07 03:34:33.003] [sctp] [debug] SCTP association setup ascId[7]
+[2026-10-07 03:34:33.003] [ngap] [debug] Sending NG Setup Request
+[2026-10-07 03:34:33.014] [ngap] [debug] NG Setup Response received
+[2026-10-07 03:34:33.014] [ngap] [info] NG Setup procedure is successful
+[2026-10-07 03:34:59.727] [sctp] [debug] SCTP association shutdown (clientId: 2)
+[2026-10-07 03:34:59.727] [sctp] [warning] Unhandled SCTP notification received
+[2026-10-07 03:34:59.727] [ngap] [error] Association terminated for AMF[2]
+[2026-10-07 03:34:59.727] [ngap] [debug] Removing AMF context[2]
+[2026-10-07 03:36:05.009] [rrc] [debug] UE[1] new signal detected
+[2026-10-07 03:36:05.009] [rrc] [debug] UE[2] new signal detected
+[2026-10-07 03:36:05.010] [rrc] [info] RRC Setup for UE[1]
+[2026-10-07 03:36:05.010] [rrc] [info] RRC Setup for UE[2]
+[2026-10-07 03:36:05.010] [ngap] [debug] Initial NAS message received from UE[1]
+[2026-10-07 03:36:05.010] [ngap] [error] AMF selection for UE[1] failed. Could not find a suitable AMF.
+[2026-10-07 03:36:05.010] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:36:05.010] [ngap] [debug] Initial NAS message received from UE[2]
+[2026-10-07 03:36:05.010] [ngap] [error] AMF selection for UE[2] failed. Could not find a suitable AMF.
+[2026-10-07 03:36:05.010] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:36:20.221] [rrc] [debug] UE[3] new signal detected
+[2026-10-07 03:36:20.221] [rrc] [debug] UE[4] new signal detected
+[2026-10-07 03:36:21.623] [rls] [debug] UE[1] signal lost
+[2026-10-07 03:36:21.623] [rls] [debug] UE[2] signal lost
+[2026-10-07 03:36:30.034] [rrc] [info] RRC Setup for UE[3]
+[2026-10-07 03:36:30.034] [rrc] [info] RRC Setup for UE[4]
+[2026-10-07 03:36:30.034] [ngap] [debug] Initial NAS message received from UE[3]
+[2026-10-07 03:36:30.034] [ngap] [error] AMF selection for UE[3] failed. Could not find a suitable AMF.
+[2026-10-07 03:36:30.034] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:36:30.034] [ngap] [debug] Initial NAS message received from UE[4]
+[2026-10-07 03:36:30.034] [ngap] [error] AMF selection for UE[4] failed. Could not find a suitable AMF.
+[2026-10-07 03:36:30.034] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:36:45.818] [rrc] [debug] UE[5] new signal detected
+[2026-10-07 03:36:45.818] [rrc] [debug] UE[6] new signal detected
+[2026-10-07 03:36:47.220] [rls] [debug] UE[3] signal lost
+[2026-10-07 03:36:47.220] [rls] [debug] UE[4] signal lost
+[2026-10-07 03:36:55.059] [rrc] [info] RRC Setup for UE[6]
+[2026-10-07 03:36:55.059] [rrc] [info] RRC Setup for UE[5]
+[2026-10-07 03:36:55.059] [ngap] [debug] Initial NAS message received from UE[6]
+[2026-10-07 03:36:55.059] [ngap] [error] AMF selection for UE[6] failed. Could not find a suitable AMF.
+[2026-10-07 03:36:55.059] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:36:55.059] [ngap] [debug] Initial NAS message received from UE[5]
+[2026-10-07 03:36:55.059] [ngap] [error] AMF selection for UE[5] failed. Could not find a suitable AMF.
+[2026-10-07 03:36:55.059] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:37:10.226] [rrc] [debug] UE[7] new signal detected
+[2026-10-07 03:37:10.227] [rrc] [debug] UE[8] new signal detected
+[2026-10-07 03:37:11.629] [rls] [debug] UE[5] signal lost
+[2026-10-07 03:37:11.629] [rls] [debug] UE[6] signal lost
+[2026-10-07 03:37:20.086] [rrc] [info] RRC Setup for UE[7]
+[2026-10-07 03:37:20.086] [rrc] [info] RRC Setup for UE[8]
+[2026-10-07 03:37:20.086] [ngap] [debug] Initial NAS message received from UE[7]
+[2026-10-07 03:37:20.086] [ngap] [error] AMF selection for UE[7] failed. Could not find a suitable AMF.
+[2026-10-07 03:37:20.086] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:37:20.086] [ngap] [debug] Initial NAS message received from UE[8]
+[2026-10-07 03:37:20.086] [ngap] [error] AMF selection for UE[8] failed. Could not find a suitable AMF.
+[2026-10-07 03:37:20.086] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:37:35.823] [rrc] [debug] UE[9] new signal detected
+[2026-10-07 03:37:35.823] [rrc] [debug] UE[10] new signal detected
+[2026-10-07 03:37:37.225] [rls] [debug] UE[7] signal lost
+[2026-10-07 03:37:37.225] [rls] [debug] UE[8] signal lost
+[2026-10-07 03:37:45.109] [rrc] [info] RRC Setup for UE[10]
+[2026-10-07 03:37:45.109] [rrc] [info] RRC Setup for UE[9]
+[2026-10-07 03:37:45.110] [ngap] [debug] Initial NAS message received from UE[10]
+[2026-10-07 03:37:45.110] [ngap] [error] AMF selection for UE[10] failed. Could not find a suitable AMF.
+[2026-10-07 03:37:45.110] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:37:45.110] [ngap] [debug] Initial NAS message received from UE[9]
+[2026-10-07 03:37:45.110] [ngap] [error] AMF selection for UE[9] failed. Could not find a suitable AMF.
+[2026-10-07 03:37:45.110] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:38:00.231] [rrc] [debug] UE[11] new signal detected
+[2026-10-07 03:38:00.231] [rrc] [debug] UE[12] new signal detected
+[2026-10-07 03:38:01.633] [rls] [debug] UE[9] signal lost
+[2026-10-07 03:38:01.633] [rls] [debug] UE[10] signal lost
+[2026-10-07 03:38:23.850] [rrc] [debug] UE[13] new signal detected
+[2026-10-07 03:38:23.850] [rrc] [debug] UE[14] new signal detected
+[2026-10-07 03:38:23.851] [rrc] [info] RRC Setup for UE[14]
+[2026-10-07 03:38:23.851] [rrc] [info] RRC Setup for UE[13]
+[2026-10-07 03:38:23.851] [ngap] [debug] Initial NAS message received from UE[14]
+[2026-10-07 03:38:23.851] [ngap] [error] AMF selection for UE[14] failed. Could not find a suitable AMF.
+[2026-10-07 03:38:23.852] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:38:23.852] [ngap] [debug] Initial NAS message received from UE[13]
+[2026-10-07 03:38:23.852] [ngap] [error] AMF selection for UE[13] failed. Could not find a suitable AMF.
+[2026-10-07 03:38:23.852] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:38:27.056] [rls] [debug] UE[11] signal lost
+[2026-10-07 03:38:27.056] [rls] [debug] UE[12] signal lost
+[2026-10-07 03:38:39.033] [rrc] [debug] UE[15] new signal detected
+[2026-10-07 03:38:39.033] [rrc] [debug] UE[16] new signal detected
+[2026-10-07 03:38:40.236] [rls] [debug] UE[13] signal lost
+[2026-10-07 03:38:40.236] [rls] [debug] UE[14] signal lost
+[2026-10-07 03:38:48.875] [rrc] [info] RRC Setup for UE[15]
+[2026-10-07 03:38:48.875] [rrc] [info] RRC Setup for UE[16]
+[2026-10-07 03:38:48.875] [ngap] [debug] Initial NAS message received from UE[15]
+[2026-10-07 03:38:48.875] [ngap] [error] AMF selection for UE[15] failed. Could not find a suitable AMF.
+[2026-10-07 03:38:48.875] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:38:48.875] [ngap] [debug] Initial NAS message received from UE[16]
+[2026-10-07 03:38:48.875] [ngap] [error] AMF selection for UE[16] failed. Could not find a suitable AMF.
+[2026-10-07 03:38:48.875] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:39:04.630] [rrc] [debug] UE[17] new signal detected
+[2026-10-07 03:39:04.630] [rrc] [debug] UE[18] new signal detected
+[2026-10-07 03:39:05.833] [rls] [debug] UE[15] signal lost
+[2026-10-07 03:39:05.833] [rls] [debug] UE[16] signal lost
+[2026-10-07 03:39:13.900] [rrc] [info] RRC Setup for UE[18]
+[2026-10-07 03:39:13.900] [rrc] [info] RRC Setup for UE[17]
+[2026-10-07 03:39:13.900] [ngap] [debug] Initial NAS message received from UE[17]
+[2026-10-07 03:39:13.900] [ngap] [error] AMF selection for UE[17] failed. Could not find a suitable AMF.
+[2026-10-07 03:39:13.900] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:39:13.900] [ngap] [debug] Initial NAS message received from UE[18]
+[2026-10-07 03:39:13.900] [ngap] [error] AMF selection for UE[18] failed. Could not find a suitable AMF.
+[2026-10-07 03:39:13.900] [ngap] [error] AMF context not found with id: 0
+[2026-10-07 03:39:29.039] [rrc] [debug] UE[19] new signal detected
+[2026-10-07 03:39:29.039] [rrc] [debug] UE[20] new signal detected
+[2026-10-07 03:39:30.040] [rls] [debug] UE[17] signal lost
+[2026-10-07 03:39:30.040] [rls] [debug] UE[18] signal lost

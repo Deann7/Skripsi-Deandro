@@ -1,0 +1,3 @@
+phase,condition,run,imsi,pdu_ms,pdu_start_utc,pdu_end_utc,host_samples_in_pdu,cpu_busy_peak_pct,cpu_psi_some_peak_avg10
+01_original,baseline_no_mtls,3,999700000000001,215.0,2026-10-07T03:41:09.572000+00:00,2026-10-07T03:41:09.787000+00:00,2,9.917,1.22
+01_original,baseline_no_mtls,3,999700000000002,219.0,2026-10-07T03:41:07.071000+00:00,2026-10-07T03:41:07.290000+00:00,3,30.833,1.27

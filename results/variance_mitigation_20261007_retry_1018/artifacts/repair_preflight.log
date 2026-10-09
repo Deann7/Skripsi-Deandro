@@ -1,0 +1,2 @@
+Refreshing SBI PERMISSIVE NF workloads
+Preflight attach: [{'imsi': '999700000000001', 'success': 1, 'failure_reason': '', 'registration_latency_ms': 194.0, 'pdu_latency_ms': 114.0, 'total_attach_latency_ms': 308.0}, {'imsi': '999700000000002', 'success': 1, 'failure_reason': '', 'registration_latency_ms': 233.0, 'pdu_latency_ms': 109.0, 'total_attach_latency_ms': 342.0}]

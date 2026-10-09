@@ -1,0 +1,78 @@
+2026-10-07T11:01:23+07:00
+NAME                 STATUS   ROLES           AGE   VERSION        INTERNAL-IP    EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION              CONTAINER-RUNTIME
+dean-modern-14-c5m   Ready    control-plane   48d   v1.36.3+k3s1   192.168.1.30   <none>        Ubuntu 22.04.5 LTS   6.8.0-138-generic (amd64)   containerd://2.3.2-k3s2
+NAMESPACE      NAME                                                       READY   STATUS    RESTARTS        AGE     IP             NODE                 NOMINATED NODE   READINESS GATES
+istio-system   istiod-59d575f656-2kzc5                                    1/1     Running   0               3d13h   10.42.0.49     dean-modern-14-c5m   <none>           <none>
+kube-system    coredns-54996dc9b4-qnn8w                                   1/1     Running   0               3d13h   10.42.0.51     dean-modern-14-c5m   <none>           <none>
+kube-system    local-path-provisioner-58d557dc48-scbww                    1/1     Running   0               3d13h   10.42.0.56     dean-modern-14-c5m   <none>           <none>
+kube-system    metrics-server-5b9b894ddc-mjr4n                            1/1     Running   0               3d13h   10.42.0.50     dean-modern-14-c5m   <none>           <none>
+kube-system    svclb-traefik-08e59a80-hqbvq                               2/2     Running   36 (3d6h ago)   48d     10.42.0.23     dean-modern-14-c5m   <none>           <none>
+kube-system    traefik-59b7647586-8qxtk                                   1/1     Running   0               3d13h   10.42.0.53     dean-modern-14-c5m   <none>           <none>
+monitoring     alertmanager-kube-prometheus-stack-alertmanager-0          2/2     Running   0               2d15h   10.42.0.57     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-grafana-7b84f574d9-qqd5r             3/3     Running   0               3d13h   10.42.0.52     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   1/1     Running   13 (47m ago)    3d13h   10.42.0.54     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-operator-76d8dd58c6-z9t22            1/1     Running   0               3d13h   10.42.0.55     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-prometheus-node-exporter-mkds2       1/1     Running   79 (46m ago)    48d     192.168.1.30   dean-modern-14-c5m   <none>           <none>
+monitoring     prometheus-kube-prometheus-stack-prometheus-0              2/2     Running   0               2d15h   10.42.0.58     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-amf-6c8ccb685d-r5xwb                               2/2     Running   0               11m     10.42.0.150    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-ausf-67d475559-4vp2h                               2/2     Running   0               14m     10.42.0.145    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-bsf-55f974c474-4mxdx                               2/2     Running   0               12m     10.42.0.148    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-mongodb-766db86b48-n2cvw                           1/1     Running   0               59m     10.42.0.70     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nrf-6f469bddb7-ftpm4                               2/2     Running   0               16m     10.42.0.141    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nssf-8f9d75d65-hcpbl                               2/2     Running   0               13m     10.42.0.146    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-pcf-7d77dc47b4-4w5dd                               2/2     Running   2 (15m ago)     15m     10.42.0.143    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-scp-7bdf7d9fbf-tv2xw                               2/2     Running   0               11m     10.42.0.149    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-smf-74dc64b94b-qvh8c                               2/2     Running   0               12m     10.42.0.147    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udm-c65f85b7-sk2gr                                 2/2     Running   0               14m     10.42.0.144    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udr-74bd654955-5zzw8                               2/2     Running   2 (16m ago)     16m     10.42.0.142    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-upf-dd99cb4c7-znfb9                                1/1     Running   0               59m     10.42.0.73     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-webui-7bbbb9d978-n2kdm                             1/1     Running   0               59m     10.42.0.71     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-7596db45d6-shtq7                              1/1     Running   0               10m     10.42.0.151    dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-ues-6f9769c4fc-rbdwc                          1/1     Running   0               5m46s   10.42.0.170    dean-modern-14-c5m   <none>           <none>
+NAME                 CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+dean-modern-14-c5m   1061m        8%       7108Mi          46%         
+POD                                 NAME            CPU(cores)   MEMORY(bytes)   
+open5gs-amf-6c8ccb685d-r5xwb        istio-proxy     3m           31Mi            
+open5gs-amf-6c8ccb685d-r5xwb        open5gs-amf     1m           20Mi            
+open5gs-ausf-67d475559-4vp2h        istio-proxy     3m           31Mi            
+open5gs-ausf-67d475559-4vp2h        open5gs-ausf    1m           5Mi             
+open5gs-bsf-55f974c474-4mxdx        istio-proxy     3m           31Mi            
+open5gs-bsf-55f974c474-4mxdx        open5gs-bsf     1m           5Mi             
+open5gs-mongodb-766db86b48-n2cvw    mongodb         61m          65Mi            
+open5gs-nrf-6f469bddb7-ftpm4        istio-proxy     3m           33Mi            
+open5gs-nrf-6f469bddb7-ftpm4        open5gs-nrf     1m           8Mi             
+open5gs-nssf-8f9d75d65-hcpbl        istio-proxy     3m           31Mi            
+open5gs-nssf-8f9d75d65-hcpbl        open5gs-nssf    1m           5Mi             
+open5gs-pcf-7d77dc47b4-4w5dd        istio-proxy     3m           31Mi            
+open5gs-pcf-7d77dc47b4-4w5dd        open5gs-pcf     1m           7Mi             
+open5gs-scp-7bdf7d9fbf-tv2xw        istio-proxy     4m           33Mi            
+open5gs-scp-7bdf7d9fbf-tv2xw        open5gs-scp     1m           10Mi            
+open5gs-smf-74dc64b94b-qvh8c        istio-proxy     3m           31Mi            
+open5gs-smf-74dc64b94b-qvh8c        open5gs-smf     1m           27Mi            
+open5gs-udm-c65f85b7-sk2gr          istio-proxy     3m           31Mi            
+open5gs-udm-c65f85b7-sk2gr          open5gs-udm     1m           6Mi             
+open5gs-udr-74bd654955-5zzw8        istio-proxy     3m           31Mi            
+open5gs-udr-74bd654955-5zzw8        open5gs-udr     1m           6Mi             
+open5gs-upf-dd99cb4c7-znfb9         open5gs-upf     1m           18Mi            
+open5gs-webui-7bbbb9d978-n2kdm      open5gs-webui   1m           91Mi            
+ueransim-gnb-7596db45d6-shtq7       gnodeb          2m           3Mi             
+ueransim-gnb-ues-6f9769c4fc-rbdwc   ues             3m           3Mi             
+active
+active
+active
+active
+active
+active
+powersave
+{
+  "node_ip": "192.168.1.30",
+  "local_ipv4": [
+    "10.11.227.7",
+    "10.42.0.0",
+    "10.42.0.1",
+    "127.0.0.1",
+    "192.168.1.30"
+  ],
+  "change": "none; configured IP already assigned"
+}
+Updated project preflight passed

@@ -1,0 +1,174 @@
+{
+  "before": {
+    "open5gs-amf-6f454fdf7d-l54w5": {
+      "ready": true,
+      "restarts": {
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-f8ff4f97b-rz877": {
+      "ready": true,
+      "restarts": {
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-7c4d5b54bb-f8996": {
+      "ready": true,
+      "restarts": {
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-n2cvw": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-5ff4464b89-c6c2q": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-dc9f67cc9-rczhp": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-75d88d5b4f-4n9bg": {
+      "ready": true,
+      "restarts": {
+        "open5gs-pcf": 0
+      }
+    },
+    "open5gs-scp-55596f98bb-wl72l": {
+      "ready": true,
+      "restarts": {
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-78fcfc4d6c-9sc6g": {
+      "ready": true,
+      "restarts": {
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-6bf4785b99-zmgd6": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-7f78df694f-x6cww": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udr": 0
+      }
+    },
+    "open5gs-upf-dd99cb4c7-znfb9": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-n2kdm": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-dgvvh": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  },
+  "after": {
+    "open5gs-amf-6f454fdf7d-l54w5": {
+      "ready": true,
+      "restarts": {
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-f8ff4f97b-rz877": {
+      "ready": true,
+      "restarts": {
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-7c4d5b54bb-f8996": {
+      "ready": true,
+      "restarts": {
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-n2cvw": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-5ff4464b89-c6c2q": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-dc9f67cc9-rczhp": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-75d88d5b4f-4n9bg": {
+      "ready": true,
+      "restarts": {
+        "open5gs-pcf": 0
+      }
+    },
+    "open5gs-scp-55596f98bb-wl72l": {
+      "ready": true,
+      "restarts": {
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-78fcfc4d6c-9sc6g": {
+      "ready": true,
+      "restarts": {
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-6bf4785b99-zmgd6": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-7f78df694f-x6cww": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udr": 0
+      }
+    },
+    "open5gs-upf-dd99cb4c7-znfb9": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-n2kdm": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-dgvvh": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  }
+}

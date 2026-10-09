@@ -1,0 +1,3 @@
+phase,condition,concurrent_ues,run,imsi,success,failure_reason,registration_latency_ms,pdu_latency_ms,total_attach_latency_ms,started_at_utc,finished_at_utc,latency_event_source_pod,run_log_file
+01_original,baseline_no_mtls,2,3,999700000000001,1,,25.0,215.0,240.0,2026-10-07T03:41:04.287Z,2026-10-07T03:41:10.744Z,ueransim-gnb-ues-6f9769c4fc-qcncg,load_sweep_diagnostic_logs/baseline_no_mtls/ue2_run03.log
+01_original,baseline_no_mtls,2,3,999700000000002,1,,24.0,219.0,243.0,2026-10-07T03:41:04.287Z,2026-10-07T03:41:10.744Z,ueransim-gnb-ues-6f9769c4fc-qcncg,load_sweep_diagnostic_logs/baseline_no_mtls/ue2_run03.log

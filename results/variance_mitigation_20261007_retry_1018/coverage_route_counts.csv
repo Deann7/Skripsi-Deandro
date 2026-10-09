@@ -1,0 +1,4 @@
+phase,condition,mtls_config_validated,plaintext_route,unknown,failed_request,responded_outbound_sbi_requests,mtls_config_validated_pct
+01_original,sbi_mtls_permissive,481,380,0,0,861,55.865
+02_services_paused,sbi_mtls_permissive,457,380,0,0,837,54.6
+03_services_paused_performance,sbi_mtls_permissive,457,380,0,0,837,54.6

@@ -1,0 +1,2765 @@
+=== captured ===
+2026-10-03T22:00:45+07:00
+=== host ===
+dean-Modern-14-C5M
+Linux dean-Modern-14-C5M 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+6.8.0-138-generic
+none
+ 22:00:45 up 7 min,  1 user,  load average: 0.34, 0.72, 0.45
+=== CPU/RAM ===
+12
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 5 5625U with Radeon Graphics
+CPU family:                              25
+Model:                                   80
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+Stepping:                                0
+CPU max MHz:                             4388.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                4591.65
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor smca fsrm debug_swap ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               192 KiB (6 instances)
+L1i cache:                               192 KiB (6 instances)
+L2 cache:                                3 MiB (6 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-11
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Vulnerable: Safe RET, no microcode
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Vulnerable: Clear CPU buffers attempted, no microcode
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.0Gi       6.5Gi        54Mi       4.4Gi        10Gi
+Swap:          2.0Gi          0B       2.0Gi
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 0  0      0 6861648 105188 4556288    0    0   682   369 1268 1743  5  4 91  1  0
+ 1  0      0 6861408 105316 4556316    0    0     0  1876 13520 18555  3  3 93  0  0
+ 2  1      0 6860692 105412 4556852    0    0     0  1856 10278 15323  2  2 96  0  0
+=== CPU frequency/governor ===
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu10/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu11/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu8/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu9/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq 2843933
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_cur_freq 2554573
+/sys/devices/system/cpu/cpu10/cpufreq/scaling_cur_freq 2275026
+/sys/devices/system/cpu/cpu11/cpufreq/scaling_cur_freq 2540126
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_cur_freq 2536728
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_cur_freq 2839014
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_cur_freq 2275861
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_cur_freq 2315922
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_cur_freq 2843728
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_cur_freq 2844404
+/sys/devices/system/cpu/cpu8/cpufreq/scaling_cur_freq 2844755
+/sys/devices/system/cpu/cpu9/cpufreq/scaling_cur_freq 2546850
+=== disk/snapshot capability ===
+/dev/nvme0n1p6 ext4   rw,relatime,errors=remount-ro
+NAME        TYPE FSTYPE     SIZE MOUNTPOINTS
+loop0       loop squashfs     4K /snap/bare/5
+loop1       loop squashfs    74M /snap/core22/2437
+loop2       loop squashfs    74M /snap/core22/2955
+loop3       loop squashfs  66.8M /snap/core24/2124
+loop4       loop squashfs 271.2M /snap/firefox/4848
+loop5       loop squashfs 505.1M /snap/gnome-42-2204/176
+loop6       loop squashfs  91.7M /snap/gtk-common-themes/1535
+loop7       loop squashfs  12.9M /snap/snap-store/1113
+loop8       loop squashfs  12.2M /snap/snap-store/1216
+loop9       loop squashfs  38.8M /snap/snapd/21759
+loop10      loop squashfs  50.1M /snap/snapd/27710
+loop11      loop squashfs   500K /snap/snapd-desktop-integration/178
+loop12      loop squashfs   828K /snap/snapd-desktop-integration/391
+nvme0n1     disk          476.9G 
+├─nvme0n1p1 part vfat       300M /boot/efi
+├─nvme0n1p2 part            128M 
+├─nvme0n1p3 part ntfs     355.6G 
+├─nvme0n1p4 part ntfs       900M 
+├─nvme0n1p5 part ntfs        15G 
+└─nvme0n1p6 part ext4       105G /var/lib/kubelet/pods/ad4a870e-0d11-4d0d-a8ae-3b3670bf8f4e/volume-subpaths/config/open5gs-smf/0
+                                 /var/lib/kubelet/pods/cc34604a-b59d-4653-963e-f776a4681bd1/volume-subpaths/config/open5gs-nssf/0
+                                 /var/lib/kubelet/pods/03436279-d03b-458e-8afb-25ce5c513c6f/volume-subpaths/config/open5gs-bsf/0
+                                 /var/lib/kubelet/pods/31d921c0-b109-4b7a-ad70-dba4f8ea7102/volume-subpaths/config/gnodeb/0
+                                 /var/lib/kubelet/pods/e1357bd9-cd6b-40e6-8616-f07603571abd/volume-subpaths/pvc-a7b01127-54e4-4304-8122-1fd9151f9bf1/prometheus/2
+                                 /var/lib/kubelet/pods/ae4ad794-d429-44aa-a80d-ac3a1ed2a439/volume-subpaths/config/open5gs-scp/0
+                                 /var/lib/kubelet/pods/c14e937c-e72a-463b-92d1-f3cb2744e4e8/volume-subpaths/config/open5gs-pcf/0
+                                 /var/lib/kubelet/pods/cc5d684f-0c36-4295-8392-ebf1ac993094/volume-subpaths/config/open5gs-ausf/0
+                                 /var/lib/kubelet/pods/ff8e1d97-56da-4d62-bb71-869d7653f96c/volume-subpaths/config/open5gs-amf/0
+                                 /var/lib/kubelet/pods/4d7523cf-7af0-4aa8-8aaa-25e06ce28917/volume-subpaths/config/open5gs-nrf/0
+                                 /var/lib/kubelet/pods/7e732d14-7449-4106-bd87-3be754c0a7f2/volume-subpaths/config/open5gs-udr/0
+                                 /var/lib/kubelet/pods/d5c776ba-3416-4272-8318-78a3d630ac7e/volume-subpaths/config/open5gs-udm/0
+                                 /var/lib/kubelet/pods/15ef25d2-c57d-4beb-8499-8ddf42bd0ce1/volume-subpaths/sc-dashboard-provider/grafana/4
+                                 /var/lib/kubelet/pods/15ef25d2-c57d-4beb-8499-8ddf42bd0ce1/volume-subpaths/config/grafana/0
+                                 /var/lib/kubelet/pods/70da4359-7bb4-4847-9ed6-d9c5fe32b885/volume-subpaths/config/ues/0
+                                 /var/lib/kubelet/pods/0ca13c8e-7b01-4a6b-9784-fbf1814ab70b/volume-subpaths/config/open5gs-upf/0
+                                 /var/lib/kubelet/pods/5219832c-8798-4403-b879-fd0a31dfc3ca/volume-subpaths/populate/init/0
+                                 /var/lib/kubelet/pods/0ca13c8e-7b01-4a6b-9784-fbf1814ab70b/volume-subpaths/entrypoint/tun-create/0
+                                 /var/lib/kubelet/pods/7d1810fc-5fa6-4b62-98b4-422a20eee529/volumes/kubernetes.io~local-volume/pvc-3ee411af-017b-45d4-b3fd-153bec0f4e76
+                                 /var/lib/kubelet/pods/e1357bd9-cd6b-40e6-8616-f07603571abd/volumes/kubernetes.io~local-volume/pvc-a7b01127-54e4-4304-8122-1fd9151f9bf1
+                                 /
+=== active services ===
+UNIT                          LOAD   ACTIVE SUB     DESCRIPTION
+accounts-daemon.service       loaded active running Accounts Service
+acpid.service                 loaded active running ACPI event daemon
+avahi-daemon.service          loaded active running Avahi mDNS/DNS-SD Stack
+bluetooth.service             loaded active running Bluetooth service
+colord.service                loaded active running Manage, Install and Generate Color Profiles
+cron.service                  loaded active running Regular background program processing daemon
+cups-browsed.service          loaded active running Make remote CUPS printers available locally
+cups.service                  loaded active running CUPS Scheduler
+dbus.service                  loaded active running D-Bus System Message Bus
+gdm.service                   loaded active running GNOME Display Manager
+irqbalance.service            loaded active running irqbalance daemon
+k3s.service                   loaded active running Lightweight Kubernetes
+kerneloops.service            loaded active running Tool to automatically collect and submit kernel crash signatures
+ModemManager.service          loaded active running Modem Manager
+networkd-dispatcher.service   loaded active running Dispatcher daemon for systemd-networkd
+NetworkManager.service        loaded active running Network Manager
+packagekit.service            loaded active running PackageKit Daemon
+polkit.service                loaded active running Authorization Manager
+power-profiles-daemon.service loaded active running Power Profiles daemon
+rsyslog.service               loaded active running System Logging Service
+rtkit-daemon.service          loaded active running RealtimeKit Scheduling Policy Service
+snapd.service                 loaded active running Snap Daemon
+switcheroo-control.service    loaded active running Switcheroo Control Proxy service
+systemd-journald.service      loaded active running Journal Service
+systemd-logind.service        loaded active running User Login Management
+systemd-oomd.service          loaded active running Userspace Out-Of-Memory (OOM) Killer
+systemd-resolved.service      loaded active running Network Name Resolution
+systemd-timesyncd.service     loaded active running Network Time Synchronization
+systemd-udevd.service         loaded active running Rule-based Manager for Device Events and Files
+udisks2.service               loaded active running Disk Manager
+unattended-upgrades.service   loaded active running Unattended Upgrades Shutdown
+upower.service                loaded active running Daemon for power management
+user@1000.service             loaded active running User Manager for UID 1000
+wpa_supplicant.service        loaded active running WPA supplicant
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+34 loaded units listed.
+=== candidate service unit states ===
+Id=apt-daily.service
+LoadState=loaded
+ActiveState=inactive
+SubState=dead
+Id=apt-daily-upgrade.service
+LoadState=loaded
+ActiveState=inactive
+SubState=dead
+Id=unattended-upgrades.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=packagekit.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=tracker-miner-fs-3.service
+LoadState=not-found
+ActiveState=inactive
+SubState=dead
+Id=tracker-miner-fs.service
+LoadState=not-found
+ActiveState=inactive
+SubState=dead
+Id=syncthing.service
+LoadState=not-found
+ActiveState=inactive
+SubState=dead
+Id=dropbox.service
+LoadState=not-found
+ActiveState=inactive
+SubState=dead
+Id=cron.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=gdm.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=cups.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=cups-browsed.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=snapd.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=irqbalance.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=power-profiles-daemon.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+=== top CPU processes ===
+    PID    PPID COMMAND         %CPU %MEM STAT ELAPSED
+   1703       1 k3s-server      25.9  7.2 Ssl      415
+   1841    1156 firefox          5.8  2.5 Sl       412
+   2524    1841 Isolated Web Co  4.5  2.4 Sl       407
+  13902   11824 codex            4.5  0.9 Sl+      267
+   1806    1703 containerd       4.3  1.4 Sl       412
+   1156     927 gnome-shell      4.1  1.8 Ssl      418
+   9393    7087 prometheus       3.9  1.0 Ssl      400
+  11777     927 gnome-terminal-  3.4  0.3 Ssl      345
+  14002   13902 codex            2.4  1.6 Ssl      265
+    649       1 snapd            2.2  0.3 Ssl      421
+   9028    6370 grafana          2.0  2.2 Ssl      400
+    557       2 napi/phy0-8193   1.6  0.0 S        423
+   7540    6370 python           1.5  0.5 Ssl      402
+   8528    6370 python           1.4  0.5 Ssl      401
+  20481   14002 bash             1.0  0.0 Ss         2
+   1236     927 gvfs-udisks2-vo  0.9  0.0 Ssl      417
+   7660    6506 operator         0.8  0.4 Ssl      402
+   6926    5471 pilot-discovery  0.6  0.8 Ssl      403
+   9946    9657 envoy            0.6  0.3 Sl       399
+      1       0 systemd          0.5  0.0 Ss       425
+    607       2 mt76-tx phy0     0.5  0.0 S        421
+    927       1 systemd          0.4  0.0 Ss       419
+   6370       1 containerd-shim  0.4  0.1 Sl       403
+    331       1 systemd-journal  0.3  0.2 S<s      423
+=== system CPU/memory snapshot ===
+top - 22:00:47 up 7 min,  1 user,  load average: 0.39, 0.73, 0.46
+Tasks: 436 total,   1 running, 435 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.4 us,  4.4 sy,  0.0 ni, 92.7 id,  0.0 wa,  0.0 hi,  0.5 si,  0.0 st
+MiB Mem :  15365.7 total,   6696.9 free,   4115.8 used,   4553.0 buff/cache
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.  10870.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1703 root      20   0 2434664   1.1g 167136 S  18.8   7.3   1:47.58 k3s-ser+
+   1806 root      20   0 1638988 227788 132200 S  12.5   1.4   0:18.00 contain+
+    331 root      19  -1  103612  41440  39956 S   6.2   0.3   0:01.67 systemd+
+   1156 dean      20   0 5241956 288596 145352 S   6.2   1.8   0:17.31 gnome-s+
+   6370 root      20   0 1274848  17840  12340 S   6.2   0.1   0:01.78 contain+
+   6488 root      20   0 1274336  17664  12280 S   6.2   0.1   0:00.61 contain+
+   6932 root      20   0 1274848  18508  12432 S   6.2   0.1   0:01.22 contain+
+   7054 root      20   0 1274592  18364  12304 S   6.2   0.1   0:01.22 contain+
+   7135 root      20   0 1274592  18484  12388 S   6.2   0.1   0:01.21 contain+
+   7160 root      20   0 1274848  18372  12324 S   6.2   0.1   0:01.21 contain+
+   7458 65532     20   0 1507784 102752  80220 S   6.2   0.7   0:00.83 traefik
+=== SCTP ===
+Module                  Size  Used by
+sctp_diag              16384  0
+inet_diag              28672  1 sctp_diag
+sctp                  495616  77 sctp_diag
+ip6_udp_tunnel         16384  2 vxlan,sctp
+udp_tunnel             32768  2 vxlan,sctp
+xt_sctp                16384  3
+libcrc32c              12288  4 nf_conntrack,nf_nat,nf_tables,sctp
+x_tables               65536  20 xt_conntrack,iptable_filter,nft_compat,xt_multiport,xt_NFLOG,xt_tcpudp,xt_addrtype,xt_physdev,xt_nat,xt_comment,xt_owner,xt_sctp,ipt_REJECT,xt_nfacct,ip_tables,iptable_nat,xt_limit,xt_MASQUERADE,xt_REDIRECT,xt_mark
+ ENDPT     SOCK   STY SST HBKT LPORT   UID INODE LADDRS
+=== k3s and kubectl versions/context ===
+k3s version v1.36.3+k3s1 (5aed4d7b)
+go version go1.26.5
+default
+clientVersion:
+  buildDate: "2026-08-04T19:26:51Z"
+  compiler: gc
+  gitCommit: 5aed4d7beddeb3e67120da477c876ac9efd70318
+  gitTreeState: clean
+  gitVersion: v1.36.3+k3s1
+  goVersion: go1.26.5
+  major: "1"
+  minor: "36"
+  platform: linux/amd64
+kustomizeVersion: v5.8.1
+serverVersion:
+  buildDate: "2026-08-04T19:26:51Z"
+  compiler: gc
+  emulationMajor: "1"
+  emulationMinor: "36"
+  gitCommit: 5aed4d7beddeb3e67120da477c876ac9efd70318
+  gitTreeState: clean
+  gitVersion: v1.36.3+k3s1
+  goVersion: go1.26.5
+  major: "1"
+  minCompatibilityMajor: "1"
+  minCompatibilityMinor: "35"
+  minor: "36"
+  platform: linux/amd64
+
+=== k3s service state ===
+Id=k3s.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+=== node ===
+NAME                 STATUS     ROLES           AGE   VERSION        INTERNAL-IP    EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION              CONTAINER-RUNTIME
+dean-modern-14-c5m   NotReady   control-plane   45d   v1.36.3+k3s1   192.168.1.30   <none>        Ubuntu 22.04.5 LTS   6.8.0-138-generic (amd64)   containerd://2.3.2-k3s2
+Name:               dean-modern-14-c5m
+Roles:              control-plane
+Labels:             beta.kubernetes.io/arch=amd64
+                    beta.kubernetes.io/instance-type=k3s
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=amd64
+                    kubernetes.io/hostname=dean-modern-14-c5m
+                    kubernetes.io/os=linux
+                    node-role.kubernetes.io/control-plane=true
+                    node.kubernetes.io/instance-type=k3s
+Annotations:        alpha.kubernetes.io/provided-node-ip: 192.168.1.30
+                    flannel.alpha.coreos.com/backend-data: {"VNI":1,"VtepMAC":"52:b6:f1:89:59:e5"}
+                    flannel.alpha.coreos.com/backend-type: vxlan
+                    flannel.alpha.coreos.com/kube-subnet-manager: true
+                    flannel.alpha.coreos.com/public-ip: 192.168.1.30
+                    k3s.io/hostname: dean-Modern-14-C5M
+                    k3s.io/internal-ip: 192.168.1.30
+                    k3s.io/node-args: ["server","--node-ip","192.168.1.30"]
+                    k3s.io/node-config-hash: SA5PDOFDUBL7LKL6V6XSU5CKK7TGA23WGNZTWLNCNINZ2323DZMQ====
+                    k3s.io/node-env: {}
+                    node.alpha.kubernetes.io/ttl: 0
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Wed, 19 Aug 2026 21:58:51 +0700
+Taints:             node.kubernetes.io/unreachable:NoExecute
+                    node.kubernetes.io/unreachable:NoSchedule
+Unschedulable:      false
+Lease:
+  HolderIdentity:  dean-modern-14-c5m
+  AcquireTime:     <unset>
+  RenewTime:       Sun, 04 Oct 2026 04:54:12 +0700
+Conditions:
+  Type             Status    LastHeartbeatTime                 LastTransitionTime                Reason              Message
+  ----             ------    -----------------                 ------------------                ------              -------
+  MemoryPressure   Unknown   Sun, 04 Oct 2026 04:54:02 +0700   Sat, 03 Oct 2026 21:55:02 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+  DiskPressure     Unknown   Sun, 04 Oct 2026 04:54:02 +0700   Sat, 03 Oct 2026 21:55:02 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+  PIDPressure      Unknown   Sun, 04 Oct 2026 04:54:02 +0700   Sat, 03 Oct 2026 21:55:02 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+  Ready            Unknown   Sun, 04 Oct 2026 04:54:02 +0700   Sat, 03 Oct 2026 21:55:02 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+Addresses:
+  InternalIP:  192.168.1.30
+  Hostname:    dean-Modern-14-C5M
+Capacity:
+  cpu:                12
+  ephemeral-storage:  107786812Ki
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             15734484Ki
+  pods:               110
+Allocatable:
+  cpu:                12
+  ephemeral-storage:  104855010632
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             15734484Ki
+  pods:               110
+System Info:
+  Machine ID:                 6dcb11235ea4420686939b1af9e82e39
+  System UUID:                03000200-0400-0500-0006-000700080009
+  Boot ID:                    dd3111cf-76b2-4d50-8aae-51d3f624d38a
+  Kernel Version:             6.8.0-138-generic
+  OS Image:                   Ubuntu 22.04.5 LTS
+  Operating System:           linux
+  Architecture:               amd64
+  Container Runtime Version:  containerd://2.3.2-k3s2
+  Kubelet Version:            v1.36.3+k3s1
+PodCIDR:                      10.42.0.0/24
+PodCIDRs:                     10.42.0.0/24
+ProviderID:                   k3s://dean-modern-14-c5m
+Non-terminated Pods:          (27 in total)
+  Namespace                   Name                                                        CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                                                        ------------  ----------  ---------------  -------------  ---
+  istio-system                istiod-59d575f656-s2t4m                                     500m (4%)     0 (0%)      2Gi (13%)        0 (0%)         10d
+  kube-system                 coredns-54996dc9b4-5mdw5                                    100m (0%)     0 (0%)      70Mi (0%)        170Mi (1%)     10d
+  kube-system                 local-path-provisioner-58d557dc48-5tld6                     0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  kube-system                 metrics-server-5b9b894ddc-7dcvz                             100m (0%)     0 (0%)      70Mi (0%)        0 (0%)         10d
+  kube-system                 svclb-traefik-08e59a80-hqbvq                                0 (0%)        0 (0%)      0 (0%)           0 (0%)         45d
+  kube-system                 traefik-59b7647586-pff2z                                    0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  alertmanager-kube-prometheus-stack-alertmanager-0           0 (0%)        0 (0%)      200Mi (1%)       0 (0%)         9d
+  monitoring                  kube-prometheus-stack-grafana-7b84f574d9-mrpbj              0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  kube-prometheus-stack-kube-state-metrics-f86c785bd-8z84z    0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  kube-prometheus-stack-operator-76d8dd58c6-dhpxg             0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  kube-prometheus-stack-prometheus-node-exporter-mkds2        0 (0%)        0 (0%)      0 (0%)           0 (0%)         44d
+  monitoring                  prometheus-kube-prometheus-stack-prometheus-0               0 (0%)        0 (0%)      0 (0%)           0 (0%)         9d
+  open5gs                     open5gs-amf-57ff9cc787-hjhth                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d
+  open5gs                     open5gs-ausf-7987f64874-vmp2v                               100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-bsf-5c87d45ccd-49pnv                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-mongodb-766db86b48-r6h48                            0 (0%)        0 (0%)      0 (0%)           0 (0%)         9d
+  open5gs                     open5gs-nrf-845b79f978-wvnh4                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-nssf-6569f8b766-gm5xb                               100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-pcf-5d586c5858-blshv                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-scp-cf447dc97-mx9jh                                 100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-smf-78bfd4858c-5pbsk                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-udm-577f57f9c4-2b9fr                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-udr-6d5d7bcdfb-h8gvt                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       4d2h
+  open5gs                     open5gs-upf-dd99cb4c7-6hrw9                                 0 (0%)        0 (0%)      0 (0%)           0 (0%)         9d
+  open5gs                     open5gs-webui-7bbbb9d978-tls2h                              0 (0%)        0 (0%)      0 (0%)           0 (0%)         9d
+  open5gs                     ueransim-gnb-7596db45d6-tx8f5                               0 (0%)        0 (0%)      0 (0%)           0 (0%)         4d
+  open5gs                     ueransim-gnb-ues-6f9769c4fc-pcjpw                           0 (0%)        0 (0%)      0 (0%)           0 (0%)         4d
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests      Limits
+  --------           --------      ------
+  cpu                1700m (14%)   20 (166%)
+  memory             3668Mi (23%)  10410Mi (67%)
+  ephemeral-storage  0 (0%)        0 (0%)
+  hugepages-1Gi      0 (0%)        0 (0%)
+  hugepages-2Mi      0 (0%)        0 (0%)
+Events:
+  Type    Reason                          Age        From              Message
+  ----    ------                          ----       ----              -------
+  Normal  NodeNotReady                    5m46s      node-controller   Node dean-modern-14-c5m status is now: NodeNotReady
+  Normal  CertificateExpirationOK         <invalid>  k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+  Normal  RegisteredNode                  <invalid>  node-controller   Node dean-modern-14-c5m event: Registered Node dean-modern-14-c5m in Controller
+  Normal  NodePasswordValidationComplete  <invalid>  k3s-supervisor    Deferred node password secret validation complete
+=== all pods ===
+NAMESPACE      NAME                                                       READY   STATUS        RESTARTS             AGE    IP             NODE                 NOMINATED NODE   READINESS GATES
+istio-system   istiod-59d575f656-2kzc5                                    0/1     Pending       0                    45s    <none>         <none>               <none>           <none>
+istio-system   istiod-59d575f656-s2t4m                                    1/1     Terminating   2 (<invalid> ago)    10d    10.42.0.24     dean-modern-14-c5m   <none>           <none>
+kube-system    coredns-54996dc9b4-5mdw5                                   1/1     Terminating   2 (<invalid> ago)    10d    10.42.0.32     dean-modern-14-c5m   <none>           <none>
+kube-system    coredns-54996dc9b4-qnn8w                                   0/1     Pending       0                    43s    <none>         <none>               <none>           <none>
+kube-system    local-path-provisioner-58d557dc48-5tld6                    1/1     Terminating   2 (<invalid> ago)    10d    10.42.0.25     dean-modern-14-c5m   <none>           <none>
+kube-system    local-path-provisioner-58d557dc48-scbww                    0/1     Pending       0                    43s    <none>         <none>               <none>           <none>
+kube-system    metrics-server-5b9b894ddc-7dcvz                            0/1     Terminating   2 (<invalid> ago)    10d    10.42.0.30     dean-modern-14-c5m   <none>           <none>
+kube-system    metrics-server-5b9b894ddc-mjr4n                            0/1     Pending       0                    44s    <none>         <none>               <none>           <none>
+kube-system    svclb-traefik-08e59a80-hqbvq                               2/2     Running       36 (<invalid> ago)   45d    10.42.0.23     dean-modern-14-c5m   <none>           <none>
+kube-system    traefik-59b7647586-8qxtk                                   0/1     Pending       0                    44s    <none>         <none>               <none>           <none>
+kube-system    traefik-59b7647586-pff2z                                   1/1     Terminating   2 (<invalid> ago)    10d    10.42.0.29     dean-modern-14-c5m   <none>           <none>
+monitoring     alertmanager-kube-prometheus-stack-alertmanager-0          2/2     Terminating   4 (<invalid> ago)    9d     10.42.0.39     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-grafana-7b84f574d9-mrpbj             2/3     Terminating   6 (<invalid> ago)    10d    10.42.0.28     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-grafana-7b84f574d9-qqd5r             0/3     Pending       0                    44s    <none>         <none>               <none>           <none>
+monitoring     kube-prometheus-stack-kube-state-metrics-f86c785bd-8z84z   1/1     Terminating   2 (<invalid> ago)    10d    10.42.0.31     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   0/1     Pending       0                    44s    <none>         <none>               <none>           <none>
+monitoring     kube-prometheus-stack-operator-76d8dd58c6-dhpxg            1/1     Terminating   2 (<invalid> ago)    10d    10.42.0.33     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-operator-76d8dd58c6-z9t22            0/1     Pending       0                    43s    <none>         <none>               <none>           <none>
+monitoring     kube-prometheus-stack-prometheus-node-exporter-mkds2       1/1     Running       66 (<invalid> ago)   44d    192.168.1.30   dean-modern-14-c5m   <none>           <none>
+monitoring     prometheus-kube-prometheus-stack-prometheus-0              2/2     Terminating   4 (<invalid> ago)    9d     10.42.0.48     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-amf-57ff9cc787-hjhth                               1/2     Terminating   2 (<invalid> ago)    4d     10.42.0.47     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-ausf-7987f64874-vmp2v                              1/2     Terminating   2 (<invalid> ago)    4d2h   10.42.0.42     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-bsf-5c87d45ccd-49pnv                               0/2     Terminating   2 (<invalid> ago)    4d2h   10.42.0.46     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-mongodb-766db86b48-r6h48                           0/1     Terminating   2 (<invalid> ago)    9d     10.42.0.34     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nrf-845b79f978-wvnh4                               1/2     Terminating   2 (<invalid> ago)    4d2h   10.42.0.35     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nssf-6569f8b766-gm5xb                              1/2     Terminating   2 (<invalid> ago)    4d2h   10.42.0.43     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-pcf-5d586c5858-blshv                               1/2     Terminating   4 (<invalid> ago)    4d2h   10.42.0.41     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-scp-cf447dc97-mx9jh                                1/2     Terminating   2 (<invalid> ago)    4d2h   10.42.0.45     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-smf-78bfd4858c-5pbsk                               1/2     Terminating   2 (<invalid> ago)    4d2h   10.42.0.44     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udm-577f57f9c4-2b9fr                               1/2     Terminating   2 (<invalid> ago)    4d2h   10.42.0.40     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udr-6d5d7bcdfb-h8gvt                               1/2     Terminating   4 (<invalid> ago)    4d2h   10.42.0.37     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-upf-dd99cb4c7-6hrw9                                1/1     Terminating   2 (<invalid> ago)    9d     10.42.0.27     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-webui-7bbbb9d978-tls2h                             0/1     Terminating   1 (4d3h ago)         9d     10.42.0.36     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-7596db45d6-tx8f5                              0/1     Terminating   1 (<invalid> ago)    4d     10.42.0.38     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-ues-6f9769c4fc-pcjpw                          0/1     Terminating   1 (<invalid> ago)    4d     10.42.0.26     dean-modern-14-c5m   <none>           <none>
+=== deployments/statefulsets ===
+NAMESPACE      NAME                                                       READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS                                            IMAGES                                                                                                     SELECTOR
+istio-system   deployment.apps/istiod                                     0/1     1            0           44d   discovery                                             docker.io/istio/pilot:1.24.2                                                                               istio=pilot
+kube-system    deployment.apps/coredns                                    0/1     1            0           45d   coredns                                               rancher/mirrored-coredns-coredns:1.14.6                                                                    k8s-app=kube-dns
+kube-system    deployment.apps/local-path-provisioner                     0/1     1            0           45d   local-path-provisioner                                rancher/local-path-provisioner:v0.0.36                                                                     app=local-path-provisioner
+kube-system    deployment.apps/metrics-server                             0/1     1            0           45d   metrics-server                                        rancher/mirrored-metrics-server:v0.9.0                                                                     k8s-app=metrics-server
+kube-system    deployment.apps/traefik                                    0/1     1            0           45d   traefik                                               rancher/mirrored-library-traefik:3.7.8                                                                     app.kubernetes.io/instance=traefik-kube-system,app.kubernetes.io/name=traefik
+monitoring     deployment.apps/kube-prometheus-stack-grafana              0/1     1            0           44d   grafana-sc-dashboard,grafana-sc-datasources,grafana   quay.io/kiwigrid/k8s-sidecar:2.10.0,quay.io/kiwigrid/k8s-sidecar:2.10.0,docker.io/grafana/grafana:13.1.1   app.kubernetes.io/instance=kube-prometheus-stack,app.kubernetes.io/name=grafana
+monitoring     deployment.apps/kube-prometheus-stack-kube-state-metrics   0/1     1            0           44d   kube-state-metrics                                    registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.19.1                                              app.kubernetes.io/instance=kube-prometheus-stack,app.kubernetes.io/name=kube-state-metrics
+monitoring     deployment.apps/kube-prometheus-stack-operator             0/1     1            0           44d   kube-prometheus-stack                                 quay.io/prometheus-operator/prometheus-operator:v0.93.0                                                    app=kube-prometheus-stack-operator,release=kube-prometheus-stack
+open5gs        deployment.apps/open5gs-amf                                0/1     0            0           45d   open5gs-amf                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=amf
+open5gs        deployment.apps/open5gs-ausf                               0/1     0            0           45d   open5gs-ausf                                          docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=ausf
+open5gs        deployment.apps/open5gs-bsf                                0/1     0            0           45d   open5gs-bsf                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=bsf
+open5gs        deployment.apps/open5gs-mongodb                            0/1     0            0           45d   mongodb                                               docker.io/bitnamilegacy/mongodb:4.4.15                                                                     app.kubernetes.io/component=mongodb,app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=mongodb
+open5gs        deployment.apps/open5gs-nrf                                0/1     0            0           45d   open5gs-nrf                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=nrf
+open5gs        deployment.apps/open5gs-nssf                               0/1     0            0           45d   open5gs-nssf                                          docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=nssf
+open5gs        deployment.apps/open5gs-pcf                                0/1     0            0           45d   open5gs-pcf                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=pcf
+open5gs        deployment.apps/open5gs-scp                                0/1     0            0           45d   open5gs-scp                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=scp
+open5gs        deployment.apps/open5gs-smf                                0/1     0            0           45d   open5gs-smf                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+open5gs        deployment.apps/open5gs-udm                                0/1     0            0           45d   open5gs-udm                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=udm
+open5gs        deployment.apps/open5gs-udr                                0/1     0            0           45d   open5gs-udr                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=udr
+open5gs        deployment.apps/open5gs-upf                                0/1     0            0           45d   open5gs-upf                                           docker.io/gradiant/open5gs:2.7.0                                                                           app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=upf
+open5gs        deployment.apps/open5gs-webui                              0/1     0            0           45d   open5gs-webui                                         docker.io/gradiant/open5gs-webui:2.7.0                                                                     app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=webui
+open5gs        deployment.apps/ueransim-gnb                               0/1     0            0           44d   gnodeb                                                docker.io/gradiant/ueransim:3.2.6                                                                          app.kubernetes.io/component=gnb,app.kubernetes.io/instance=ueransim-gnb,app.kubernetes.io/name=ueransim-gnb
+open5gs        deployment.apps/ueransim-gnb-ues                           0/1     0            0           44d   ues                                                   docker.io/gradiant/ueransim:3.2.6                                                                          app.kubernetes.io/component=ues,app.kubernetes.io/instance=ueransim-gnb,app.kubernetes.io/name=ueransim-gnb
+
+NAMESPACE    NAME                                                               READY   AGE   CONTAINERS                     IMAGES
+monitoring   statefulset.apps/alertmanager-kube-prometheus-stack-alertmanager   0/1     44d   alertmanager,config-reloader   quay.io/prometheus/alertmanager:v0.33.1,quay.io/prometheus-operator/prometheus-config-reloader:v0.93.0
+monitoring   statefulset.apps/prometheus-kube-prometheus-stack-prometheus       0/1     39d   prometheus,config-reloader     quay.io/prometheus/prometheus:v3.13.2-distroless,quay.io/prometheus-operator/prometheus-config-reloader:v0.93.0
+=== open5gs services/endpoints ===
+Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
+NAME                       TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)             AGE   SELECTOR
+service/iperf3-server      ClusterIP   10.43.194.88    <none>        5201/TCP            39d   app=iperf3-server,security.istio.io/tlsMode=istio,service.istio.io/canonical-name=iperf3-server,service.istio.io/canonical-revision=latest
+service/open5gs-amf-ngap   ClusterIP   10.43.82.55     <none>        38412/SCTP          45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=amf
+service/open5gs-amf-sbi    ClusterIP   10.43.27.204    <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=amf
+service/open5gs-ausf-sbi   ClusterIP   10.43.123.186   <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=ausf
+service/open5gs-bsf-sbi    ClusterIP   10.43.89.48     <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=bsf
+service/open5gs-mongodb    ClusterIP   10.43.10.134    <none>        27017/TCP           45d   app.kubernetes.io/component=mongodb,app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=mongodb
+service/open5gs-nrf-sbi    ClusterIP   10.43.129.102   <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=nrf
+service/open5gs-nssf-sbi   ClusterIP   10.43.79.119    <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=nssf
+service/open5gs-pcf-sbi    ClusterIP   10.43.137.240   <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=pcf
+service/open5gs-scp-sbi    ClusterIP   10.43.41.37     <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=scp
+service/open5gs-smf-gtpc   ClusterIP   10.43.113.202   <none>        2123/UDP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-smf-gtpu   ClusterIP   10.43.221.251   <none>        2152/UDP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-smf-pfcp   ClusterIP   10.43.177.199   <none>        8805/UDP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-smf-sbi    ClusterIP   10.43.40.92     <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-udm-sbi    ClusterIP   10.43.98.9      <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=udm
+service/open5gs-udr-sbi    ClusterIP   10.43.84.197    <none>        7777/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=udr
+service/open5gs-upf-gtpu   ClusterIP   10.43.6.30      <none>        2152/UDP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=upf
+service/open5gs-upf-pfcp   ClusterIP   10.43.100.117   <none>        8805/UDP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=upf
+service/open5gs-webui      ClusterIP   10.43.214.160   <none>        9999/TCP            45d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=webui
+service/ueransim-gnb       ClusterIP   None            <none>        4997/UDP,2152/UDP   44d   app.kubernetes.io/component=gnb,app.kubernetes.io/instance=ueransim-gnb,app.kubernetes.io/name=ueransim-gnb
+
+NAME                         ENDPOINTS                         AGE
+endpoints/iperf3-server      <none>                            39d
+endpoints/open5gs-amf-ngap   10.42.0.47:38412                  45d
+endpoints/open5gs-amf-sbi    10.42.0.47:7777                   45d
+endpoints/open5gs-ausf-sbi   10.42.0.42:7777                   45d
+endpoints/open5gs-bsf-sbi    10.42.0.46:7777                   45d
+endpoints/open5gs-mongodb    <none>                            45d
+endpoints/open5gs-nrf-sbi    10.42.0.35:7777                   45d
+endpoints/open5gs-nssf-sbi   10.42.0.43:7777                   45d
+endpoints/open5gs-pcf-sbi    10.42.0.41:7777                   45d
+endpoints/open5gs-scp-sbi    10.42.0.45:7777                   45d
+endpoints/open5gs-smf-gtpc   10.42.0.44:2123                   45d
+endpoints/open5gs-smf-gtpu   10.42.0.44:2152                   45d
+endpoints/open5gs-smf-pfcp   10.42.0.44:8805                   45d
+endpoints/open5gs-smf-sbi    10.42.0.44:7777                   45d
+endpoints/open5gs-udm-sbi    10.42.0.40:7777                   45d
+endpoints/open5gs-udr-sbi    10.42.0.37:7777                   45d
+endpoints/open5gs-upf-gtpu   10.42.0.27:2152                   45d
+endpoints/open5gs-upf-pfcp   10.42.0.27:8805                   45d
+endpoints/open5gs-webui      10.42.0.36:9999                   45d
+endpoints/ueransim-gnb       10.42.0.38:2152,10.42.0.38:4997   44d
+=== peer auth ===
+apiVersion: v1
+items:
+- apiVersion: security.istio.io/v1
+  kind: PeerAuthentication
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"security.istio.io/v1","kind":"PeerAuthentication","metadata":{"annotations":{},"name":"open5gs-strict-mtls","namespace":"open5gs"},"spec":{"mtls":{"mode":"STRICT"}}}
+    creationTimestamp: "2026-08-19T15:59:02Z"
+    generation: 2
+    name: open5gs-strict-mtls
+    namespace: open5gs
+    resourceVersion: "10891"
+    uid: f3d68d69-4c25-45ae-9a62-9fb47894365b
+  spec:
+    mtls:
+      mode: PERMISSIVE
+kind: List
+metadata:
+  resourceVersion: ""
+=== recent events ===
+open5gs        <invalid>   Normal    Created                          pod/open5gs-scp-cf447dc97-mx9jh                                 Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-scp-cf447dc97-mx9jh                                 Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-smf-78bfd4858c-5pbsk                                Container created
+open5gs        <invalid>   Normal    Created                          pod/ueransim-gnb-ues-6f9769c4fc-pcjpw                           Container created
+open5gs        <invalid>   Normal    Started                          pod/ueransim-gnb-ues-6f9769c4fc-pcjpw                           Container started
+monitoring     <invalid>   Normal    Created                          pod/kube-prometheus-stack-grafana-7b84f574d9-mrpbj              Container created
+monitoring     <invalid>   Normal    Started                          pod/kube-prometheus-stack-grafana-7b84f574d9-mrpbj              Container started
+monitoring     <invalid>   Normal    Pulled                           pod/kube-prometheus-stack-grafana-7b84f574d9-mrpbj              Container image "docker.io/grafana/grafana:13.1.1" already present on machine and can be accessed by the pod
+monitoring     <invalid>   Normal    Created                          pod/kube-prometheus-stack-grafana-7b84f574d9-mrpbj              Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-ausf-7987f64874-vmp2v                               Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Created                          pod/open5gs-amf-57ff9cc787-hjhth                                Container created
+open5gs        <invalid>   Normal    Created                          pod/open5gs-scp-cf447dc97-mx9jh                                 Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-scp-cf447dc97-mx9jh                                 Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-scp-cf447dc97-mx9jh                                 Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-scp-cf447dc97-mx9jh                                 Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-scp-cf447dc97-mx9jh                                 Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-pcf-5d586c5858-blshv                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-pcf-5d586c5858-blshv                                Container created
+monitoring     <invalid>   Normal    Started                          pod/alertmanager-kube-prometheus-stack-alertmanager-0           Container started
+monitoring     <invalid>   Normal    Created                          pod/alertmanager-kube-prometheus-stack-alertmanager-0           Container created
+monitoring     <invalid>   Normal    Pulled                           pod/alertmanager-kube-prometheus-stack-alertmanager-0           Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.93.0" already present on machine and can be accessed by the pod
+monitoring     <invalid>   Normal    Started                          pod/alertmanager-kube-prometheus-stack-alertmanager-0           Container started
+monitoring     <invalid>   Normal    Created                          pod/alertmanager-kube-prometheus-stack-alertmanager-0           Container created
+monitoring     <invalid>   Normal    Pulled                           pod/prometheus-kube-prometheus-stack-prometheus-0               Container image "quay.io/prometheus/prometheus:v3.13.2-distroless" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-udr-6d5d7bcdfb-h8gvt                                Container started
+monitoring     <invalid>   Normal    Started                          pod/prometheus-kube-prometheus-stack-prometheus-0               Container started
+monitoring     <invalid>   Normal    Pulled                           pod/prometheus-kube-prometheus-stack-prometheus-0               Container image "quay.io/prometheus-operator/prometheus-config-reloader:v0.93.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-pcf-5d586c5858-blshv                                Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-pcf-5d586c5858-blshv                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-pcf-5d586c5858-blshv                                Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-pcf-5d586c5858-blshv                                Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/ueransim-gnb-7596db45d6-tx8f5                               Container started
+open5gs        <invalid>   Normal    Created                          pod/ueransim-gnb-7596db45d6-tx8f5                               Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-udr-6d5d7bcdfb-h8gvt                                Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-udm-577f57f9c4-2b9fr                                Container started
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-udm-577f57f9c4-2b9fr                                Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Created                          pod/open5gs-udm-577f57f9c4-2b9fr                                Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-udm-577f57f9c4-2b9fr                                Container started
+open5gs        <invalid>   Normal    Pulled                           pod/ueransim-gnb-7596db45d6-tx8f5                               Successfully pulled image "docker.io/gradiant/ueransim:3.2.6" in 2.599s (2.606s including waiting). Image size: 95403557 bytes.
+monitoring     <invalid>   Normal    Created                          pod/prometheus-kube-prometheus-stack-prometheus-0               Container created
+monitoring     <invalid>   Normal    Pulled                           pod/alertmanager-kube-prometheus-stack-alertmanager-0           Container image "quay.io/prometheus/alertmanager:v0.33.1" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-amf-57ff9cc787-hjhth                                Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Created                          pod/open5gs-amf-57ff9cc787-hjhth                                Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-amf-57ff9cc787-hjhth                                Container started
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-amf-57ff9cc787-hjhth                                Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-nrf-845b79f978-wvnh4                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-nrf-845b79f978-wvnh4                                Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-nrf-845b79f978-wvnh4                                Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-nrf-845b79f978-wvnh4                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-udr-6d5d7bcdfb-h8gvt                                Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-udr-6d5d7bcdfb-h8gvt                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-udm-577f57f9c4-2b9fr                                Container created
+open5gs        <invalid>   Normal    Created                          pod/open5gs-ausf-7987f64874-vmp2v                               Container created
+monitoring     <invalid>   Normal    Created                          pod/prometheus-kube-prometheus-stack-prometheus-0               Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-scp-cf447dc97-mx9jh                                 Container started
+monitoring     <invalid>   Normal    Started                          pod/kube-prometheus-stack-grafana-7b84f574d9-mrpbj              Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-nrf-845b79f978-wvnh4                                Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-amf-57ff9cc787-hjhth                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-udr-6d5d7bcdfb-h8gvt                                Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-ausf-7987f64874-vmp2v                               Container started
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-ausf-7987f64874-vmp2v                               Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Created                          pod/open5gs-ausf-7987f64874-vmp2v                               Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-ausf-7987f64874-vmp2v                               Container started
+kube-system    <invalid>   Normal    UpdatedLoadBalancer              service/traefik                                                 Updated LoadBalancer with new IPs: [192.168.1.30] -> [192.168.1.30]
+open5gs        <invalid>   Normal    Started                          pod/open5gs-nssf-6569f8b766-gm5xb                               Container started
+open5gs        <invalid>   Normal    Started                          pod/open5gs-smf-78bfd4858c-5pbsk                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-bsf-5c87d45ccd-49pnv                                Container created
+monitoring     <invalid>   Normal    Started                          pod/prometheus-kube-prometheus-stack-prometheus-0               Container started
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-bsf-5c87d45ccd-49pnv                                Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Created                          pod/open5gs-bsf-5c87d45ccd-49pnv                                Container created
+open5gs        <invalid>   Normal    Started                          pod/open5gs-bsf-5c87d45ccd-49pnv                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-smf-78bfd4858c-5pbsk                                Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-smf-78bfd4858c-5pbsk                                Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-nssf-6569f8b766-gm5xb                               Container started
+open5gs        <invalid>   Normal    Started                          pod/open5gs-bsf-5c87d45ccd-49pnv                                Container started
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-smf-78bfd4858c-5pbsk                                Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-nssf-6569f8b766-gm5xb                               Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Created                          pod/open5gs-nssf-6569f8b766-gm5xb                               Container created
+open5gs        <invalid>   Normal    Created                          pod/open5gs-smf-78bfd4858c-5pbsk                                Container created
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-bsf-5c87d45ccd-49pnv                                Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Pulled                           pod/open5gs-nssf-6569f8b766-gm5xb                               Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+open5gs        <invalid>   Normal    Started                          pod/open5gs-smf-78bfd4858c-5pbsk                                Container started
+open5gs        <invalid>   Normal    Created                          pod/open5gs-nssf-6569f8b766-gm5xb                               Container created
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-amf-57ff9cc787-hjhth                                Startup probe failed: Get "http://10.42.0.47:15021/healthz/ready": dial tcp 10.42.0.47:15021: connect: connection refused
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-udr-6d5d7bcdfb-h8gvt                                Startup probe failed: Get "http://10.42.0.37:15021/healthz/ready": dial tcp 10.42.0.37:15021: connect: connection refused
+monitoring     <invalid>   Warning   Unhealthy                        pod/kube-prometheus-stack-grafana-7b84f574d9-mrpbj              Readiness probe failed: Get "http://10.42.0.28:3000/api/health": dial tcp 10.42.0.28:3000: connect: connection refused
+open5gs        <invalid>   Warning   BackOff                          pod/ueransim-gnb-7596db45d6-tx8f5                               Back-off restarting failed container gnodeb in pod ueransim-gnb-7596db45d6-tx8f5_open5gs(31d921c0-b109-4b7a-ad70-dba4f8ea7102)
+open5gs        <invalid>   Warning   BackOff                          pod/ueransim-gnb-ues-6f9769c4fc-pcjpw                           Back-off restarting failed container ues in pod ueransim-gnb-ues-6f9769c4fc-pcjpw_open5gs(70da4359-7bb4-4847-9ed6-d9c5fe32b885)
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-udm-577f57f9c4-2b9fr                                Startup probe failed: Get "http://10.42.0.40:15021/healthz/ready": dial tcp 10.42.0.40:15021: connect: connection refused
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-scp-cf447dc97-mx9jh                                 Startup probe failed: Get "http://10.42.0.45:15021/healthz/ready": dial tcp 10.42.0.45:15021: connect: connection refused
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-bsf-5c87d45ccd-49pnv                                Startup probe failed: Get "http://10.42.0.46:15021/healthz/ready": dial tcp 10.42.0.46:15021: connect: connection refused
+open5gs        <invalid>   Warning   BackOff                          pod/open5gs-webui-7bbbb9d978-tls2h                              Back-off restarting failed container init in pod open5gs-webui-7bbbb9d978-tls2h_open5gs(5219832c-8798-4403-b879-fd0a31dfc3ca)
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-smf-78bfd4858c-5pbsk                                Startup probe failed: Get "http://10.42.0.44:15021/healthz/ready": dial tcp 10.42.0.44:15021: connect: connection refused
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-pcf-5d586c5858-blshv                                Startup probe failed: Get "http://10.42.0.41:15021/healthz/ready": dial tcp 10.42.0.41:15021: connect: connection refused
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-nssf-6569f8b766-gm5xb                               Startup probe failed: Get "http://10.42.0.43:15021/healthz/ready": dial tcp 10.42.0.43:15021: connect: connection refused
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-ausf-7987f64874-vmp2v                               Startup probe failed: Get "http://10.42.0.42:15021/healthz/ready": dial tcp 10.42.0.42:15021: connect: connection refused
+open5gs        <invalid>   Warning   Unhealthy                        pod/open5gs-nrf-845b79f978-wvnh4                                Startup probe failed: Get "http://10.42.0.35:15021/healthz/ready": dial tcp 10.42.0.35:15021: connect: connection refused
+open5gs        <invalid>   Warning   BackOff                          pod/open5gs-udr-6d5d7bcdfb-h8gvt                                Back-off restarting failed container open5gs-udr in pod open5gs-udr-6d5d7bcdfb-h8gvt_open5gs(7e732d14-7449-4106-bd87-3be754c0a7f2)
+kube-system    <invalid>   Warning   Unhealthy                        pod/metrics-server-5b9b894ddc-7dcvz                             Readiness probe failed: HTTP probe failed with statuscode: 500
+open5gs        <invalid>   Warning   BackOff                          pod/open5gs-pcf-5d586c5858-blshv                                Back-off restarting failed container open5gs-pcf in pod open5gs-pcf-5d586c5858-blshv_open5gs(c14e937c-e72a-463b-92d1-f3cb2744e4e8)
+=== pod descriptions for simulator and unhealthy Open5GS ===
+Name:                      open5gs-amf-57ff9cc787-hjhth
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 21:28:18 +0700
+Labels:                    app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=amf
+                           helm.sh/chart=amf-2.2.0
+                           pod-template-hash=57ff9cc787
+                           security.istio.io/tlsMode=istio
+                           service.istio.io/canonical-name=amf
+                           service.istio.io/canonical-revision=latest
+Annotations:               istio.io/rev: default
+                           kubectl.kubernetes.io/default-container: open5gs-amf
+                           kubectl.kubernetes.io/default-logs-container: open5gs-amf
+                           kubectl.kubernetes.io/restartedAt: 2026-09-29T21:28:18+07:00
+                           prometheus.io/path: /stats/prometheus
+                           prometheus.io/port: 15020
+                           prometheus.io/scrape: true
+                           sidecar.istio.io/status:
+                             {"initContainers":["istio-init"],"containers":["istio-proxy"],"volumes":["workload-socket","credential-socket","workload-certs","istio-env...
+                           traffic.sidecar.istio.io/excludeInboundPorts: 38412
+                           traffic.sidecar.istio.io/excludeOutboundPorts: 38412
+Status:                    Terminating (lasts 15s)
+Termination Grace Period:  30s
+IP:                        10.42.0.47
+IPs:
+  IP:           10.42.0.47
+Controlled By:  ReplicaSet/open5gs-amf-57ff9cc787
+Init Containers:
+  istio-init:
+    Container ID:  containerd://adc0ada72c17f52a8d6c1c9a1758edada4dcb5cf93152a617550362ea3635099
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      istio-iptables
+      -p
+      15001
+      -z
+      15006
+      -u
+      1337
+      -m
+      REDIRECT
+      -i
+      *
+      -x
+      
+      -b
+      *
+      -d
+      15090,15021,38412,15020
+      -o
+      38412
+      --log_output_level=default:info
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 04 Oct 2026 04:54:07 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:07 +0700
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 29 Sep 2026 21:28:19 +0700
+      Finished:     Tue, 29 Sep 2026 21:28:19 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-sdh8j (ro)
+Containers:
+  open5gs-amf:
+    Container ID:  containerd://2f4c63475f963b5fee2af3989511fee9d8872828540d05b70168ed7a95876911
+    Image:         docker.io/gradiant/open5gs:2.7.0
+    Image ID:      docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986
+    Ports:         7777/TCP (sbi), 9090/TCP (metrics), 38412/SCTP (ngap)
+    Host Ports:    0/TCP (sbi), 0/TCP (metrics), 0/SCTP (ngap)
+    Args:
+      open5gs-amfd
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 21:28:20 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          False
+    Restart Count:  1
+    Liveness:       http-get http://:15020/app-health/open5gs-amf/livez delay=600s timeout=5s period=10s #success=1 #failure=5
+    Readiness:      http-get http://:15020/app-health/open5gs-amf/readyz delay=30s timeout=1s period=5s #success=1 #failure=5
+    Environment:    <none>
+    Mounts:
+      /opt/open5gs/etc/open5gs/amf.yaml from config (rw,path="amf.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-sdh8j (ro)
+  istio-proxy:
+    Container ID:  containerd://dee5431b806b8acd05bd5bf4e7cc07008dc661bbd54da02ae3105604c5da44f7
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          15090/TCP (http-envoy-prom)
+    Host Port:     0/TCP (http-envoy-prom)
+    Args:
+      proxy
+      sidecar
+      --domain
+      $(POD_NAMESPACE).svc.cluster.local
+      --proxyLogLevel=warning
+      --proxyComponentLogLevel=misc:error
+      --log_output_level=default:info
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 21:28:20 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Readiness:  http-get http://:15021/healthz/ready delay=0s timeout=3s period=15s #success=1 #failure=4
+    Startup:    http-get http://:15021/healthz/ready delay=0s timeout=3s period=1s #success=1 #failure=600
+    Environment:
+      PILOT_CERT_PROVIDER:           istiod
+      CA_ADDR:                       istiod.istio-system.svc:15012
+      POD_NAME:                      open5gs-amf-57ff9cc787-hjhth (v1:metadata.name)
+      POD_NAMESPACE:                 open5gs (v1:metadata.namespace)
+      INSTANCE_IP:                    (v1:status.podIP)
+      SERVICE_ACCOUNT:                (v1:spec.serviceAccountName)
+      HOST_IP:                        (v1:status.hostIP)
+      ISTIO_CPU_LIMIT:               2 (limits.cpu)
+      PROXY_CONFIG:                  {}
+                                     
+      ISTIO_META_POD_PORTS:          [
+                                         {"name":"sbi","containerPort":7777,"protocol":"TCP"}
+                                         ,{"name":"metrics","containerPort":9090,"protocol":"TCP"}
+                                         ,{"name":"ngap","containerPort":38412,"protocol":"SCTP"}
+                                     ]
+      ISTIO_META_APP_CONTAINERS:     open5gs-amf
+      GOMEMLIMIT:                    1073741824 (limits.memory)
+      GOMAXPROCS:                    2 (limits.cpu)
+      ISTIO_META_CLUSTER_ID:         Kubernetes
+      ISTIO_META_NODE_NAME:           (v1:spec.nodeName)
+      ISTIO_META_INTERCEPTION_MODE:  REDIRECT
+      ISTIO_META_WORKLOAD_NAME:      open5gs-amf
+      ISTIO_META_OWNER:              kubernetes://apis/apps/v1/namespaces/open5gs/deployments/open5gs-amf
+      ISTIO_META_MESH_ID:            cluster.local
+      TRUST_DOMAIN:                  cluster.local
+      ISTIO_KUBE_APP_PROBERS:        {"/app-health/open5gs-amf/livez":{"tcpSocket":{"port":7777},"timeoutSeconds":5},"/app-health/open5gs-amf/readyz":{"tcpSocket":{"port":7777},"timeoutSeconds":1}}
+    Mounts:
+      /etc/istio/pod from istio-podinfo (rw)
+      /etc/istio/proxy from istio-envoy (rw)
+      /var/lib/istio/data from istio-data (rw)
+      /var/run/secrets/credential-uds from credential-socket (rw)
+      /var/run/secrets/istio from istiod-ca-cert (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-sdh8j (ro)
+      /var/run/secrets/tokens from istio-token (rw)
+      /var/run/secrets/workload-spiffe-credentials from workload-certs (rw)
+      /var/run/secrets/workload-spiffe-uds from workload-socket (rw)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  workload-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  credential-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  workload-certs:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-envoy:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  <unset>
+  istio-data:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-podinfo:
+    Type:  DownwardAPI (a volume populated by information about the pod)
+    Items:
+      metadata.labels -> labels
+      metadata.annotations -> annotations
+  istio-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  43200
+  istiod-ca-cert:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      istio-ca-root-cert
+    Optional:  false
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-amf
+    Optional:  false
+  kube-api-access-sdh8j:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled          <invalid>                      kubelet  spec.initContainers{istio-init}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.initContainers{istio-init}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.initContainers{istio-init}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{open5gs-amf}: Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{open5gs-amf}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{open5gs-amf}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{istio-proxy}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{istio-proxy}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{istio-proxy}: Container started
+  Warning  Unhealthy       <invalid> (x2 over <invalid>)  kubelet  spec.containers{istio-proxy}: Startup probe failed: Get "http://10.42.0.47:15021/healthz/ready": dial tcp 10.42.0.47:15021: connect: connection refused
+Name:                      open5gs-ausf-7987f64874-vmp2v
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 19:38:54 +0700
+Labels:                    app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=ausf
+                           helm.sh/chart=ausf-2.2.0
+                           pod-template-hash=7987f64874
+                           security.istio.io/tlsMode=istio
+                           service.istio.io/canonical-name=ausf
+                           service.istio.io/canonical-revision=latest
+Annotations:               istio.io/rev: default
+                           kubectl.kubernetes.io/default-container: open5gs-ausf
+                           kubectl.kubernetes.io/default-logs-container: open5gs-ausf
+                           kubectl.kubernetes.io/restartedAt: 2026-09-29T19:38:54+07:00
+                           prometheus.io/path: /stats/prometheus
+                           prometheus.io/port: 15020
+                           prometheus.io/scrape: true
+                           sidecar.istio.io/status:
+                             {"initContainers":["istio-init"],"containers":["istio-proxy"],"volumes":["workload-socket","credential-socket","workload-certs","istio-env...
+Status:                    Terminating (lasts 15s)
+Termination Grace Period:  30s
+IP:                        10.42.0.42
+IPs:
+  IP:           10.42.0.42
+Controlled By:  ReplicaSet/open5gs-ausf-7987f64874
+Init Containers:
+  istio-init:
+    Container ID:  containerd://8479282ad6619d982b61c99ece981225821d325c61bdf149bc042da349777aea
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      istio-iptables
+      -p
+      15001
+      -z
+      15006
+      -u
+      1337
+      -m
+      REDIRECT
+      -i
+      *
+      -x
+      
+      -b
+      *
+      -d
+      15090,15021,15020
+      --log_output_level=default:info
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 04 Oct 2026 04:54:07 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:07 +0700
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 29 Sep 2026 19:38:54 +0700
+      Finished:     Tue, 29 Sep 2026 19:38:54 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-nbnws (ro)
+Containers:
+  open5gs-ausf:
+    Container ID:  containerd://e493ad5b16120ee59dd648a0d5630cbf08dcc5c6feaaca59cf0e48decb0f2c44
+    Image:         docker.io/gradiant/open5gs:2.7.0
+    Image ID:      docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986
+    Port:          7777/TCP (sbi)
+    Host Port:     0/TCP (sbi)
+    Args:
+      open5gs-ausfd
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:38:55 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          False
+    Restart Count:  1
+    Liveness:       http-get http://:15020/app-health/open5gs-ausf/livez delay=600s timeout=5s period=10s #success=1 #failure=5
+    Readiness:      http-get http://:15020/app-health/open5gs-ausf/readyz delay=30s timeout=1s period=5s #success=1 #failure=5
+    Environment:    <none>
+    Mounts:
+      /opt/open5gs/etc/open5gs/ausf.yaml from config (rw,path="ausf.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-nbnws (ro)
+  istio-proxy:
+    Container ID:  containerd://ddce8ed2b8a6f7a1a37d2a5a14f4f901e79262940a6b15ee643a09249bde9513
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          15090/TCP (http-envoy-prom)
+    Host Port:     0/TCP (http-envoy-prom)
+    Args:
+      proxy
+      sidecar
+      --domain
+      $(POD_NAMESPACE).svc.cluster.local
+      --proxyLogLevel=warning
+      --proxyComponentLogLevel=misc:error
+      --log_output_level=default:info
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:38:55 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Readiness:  http-get http://:15021/healthz/ready delay=0s timeout=3s period=15s #success=1 #failure=4
+    Startup:    http-get http://:15021/healthz/ready delay=0s timeout=3s period=1s #success=1 #failure=600
+    Environment:
+      PILOT_CERT_PROVIDER:           istiod
+      CA_ADDR:                       istiod.istio-system.svc:15012
+      POD_NAME:                      open5gs-ausf-7987f64874-vmp2v (v1:metadata.name)
+      POD_NAMESPACE:                 open5gs (v1:metadata.namespace)
+      INSTANCE_IP:                    (v1:status.podIP)
+      SERVICE_ACCOUNT:                (v1:spec.serviceAccountName)
+      HOST_IP:                        (v1:status.hostIP)
+      ISTIO_CPU_LIMIT:               2 (limits.cpu)
+      PROXY_CONFIG:                  {}
+                                     
+      ISTIO_META_POD_PORTS:          [
+                                         {"name":"sbi","containerPort":7777,"protocol":"TCP"}
+                                     ]
+      ISTIO_META_APP_CONTAINERS:     open5gs-ausf
+      GOMEMLIMIT:                    1073741824 (limits.memory)
+      GOMAXPROCS:                    2 (limits.cpu)
+      ISTIO_META_CLUSTER_ID:         Kubernetes
+      ISTIO_META_NODE_NAME:           (v1:spec.nodeName)
+      ISTIO_META_INTERCEPTION_MODE:  REDIRECT
+      ISTIO_META_WORKLOAD_NAME:      open5gs-ausf
+      ISTIO_META_OWNER:              kubernetes://apis/apps/v1/namespaces/open5gs/deployments/open5gs-ausf
+      ISTIO_META_MESH_ID:            cluster.local
+      TRUST_DOMAIN:                  cluster.local
+      ISTIO_KUBE_APP_PROBERS:        {"/app-health/open5gs-ausf/livez":{"tcpSocket":{"port":7777},"timeoutSeconds":5},"/app-health/open5gs-ausf/readyz":{"tcpSocket":{"port":7777},"timeoutSeconds":1}}
+    Mounts:
+      /etc/istio/pod from istio-podinfo (rw)
+      /etc/istio/proxy from istio-envoy (rw)
+      /var/lib/istio/data from istio-data (rw)
+      /var/run/secrets/credential-uds from credential-socket (rw)
+      /var/run/secrets/istio from istiod-ca-cert (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-nbnws (ro)
+      /var/run/secrets/tokens from istio-token (rw)
+      /var/run/secrets/workload-spiffe-credentials from workload-certs (rw)
+      /var/run/secrets/workload-spiffe-uds from workload-socket (rw)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  workload-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  credential-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  workload-certs:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-envoy:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  <unset>
+  istio-data:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-podinfo:
+    Type:  DownwardAPI (a volume populated by information about the pod)
+    Items:
+      metadata.labels -> labels
+      metadata.annotations -> annotations
+  istio-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  43200
+  istiod-ca-cert:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      istio-ca-root-cert
+    Optional:  false
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-ausf
+    Optional:  false
+  kube-api-access-nbnws:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled          <invalid>                      kubelet  spec.initContainers{istio-init}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.initContainers{istio-init}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.initContainers{istio-init}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{open5gs-ausf}: Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{open5gs-ausf}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{open5gs-ausf}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{istio-proxy}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{istio-proxy}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{istio-proxy}: Container started
+  Warning  Unhealthy       <invalid> (x3 over <invalid>)  kubelet  spec.containers{istio-proxy}: Startup probe failed: Get "http://10.42.0.42:15021/healthz/ready": dial tcp 10.42.0.42:15021: connect: connection refused
+Name:                      open5gs-bsf-5c87d45ccd-49pnv
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 19:40:37 +0700
+Labels:                    app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=bsf
+                           helm.sh/chart=bsf-2.2.0
+                           pod-template-hash=5c87d45ccd
+                           security.istio.io/tlsMode=istio
+                           service.istio.io/canonical-name=bsf
+                           service.istio.io/canonical-revision=latest
+Annotations:               istio.io/rev: default
+                           kubectl.kubernetes.io/default-container: open5gs-bsf
+                           kubectl.kubernetes.io/default-logs-container: open5gs-bsf
+                           kubectl.kubernetes.io/restartedAt: 2026-09-29T19:40:37+07:00
+                           prometheus.io/path: /stats/prometheus
+                           prometheus.io/port: 15020
+                           prometheus.io/scrape: true
+                           sidecar.istio.io/status:
+                             {"initContainers":["istio-init"],"containers":["istio-proxy"],"volumes":["workload-socket","credential-socket","workload-certs","istio-env...
+Status:                    Terminating (lasts 14s)
+Termination Grace Period:  30s
+IP:                        10.42.0.46
+IPs:
+  IP:           10.42.0.46
+Controlled By:  ReplicaSet/open5gs-bsf-5c87d45ccd
+Init Containers:
+  istio-init:
+    Container ID:  containerd://a28225cdaa5fd77ad27e5b0f548b3cf028a3999cea1f62ff5f73abb68943fc39
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      istio-iptables
+      -p
+      15001
+      -z
+      15006
+      -u
+      1337
+      -m
+      REDIRECT
+      -i
+      *
+      -x
+      
+      -b
+      *
+      -d
+      15090,15021,15020
+      --log_output_level=default:info
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 04 Oct 2026 04:54:07 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:07 +0700
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 29 Sep 2026 19:40:38 +0700
+      Finished:     Tue, 29 Sep 2026 19:40:38 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-gcrpj (ro)
+Containers:
+  open5gs-bsf:
+    Container ID:  containerd://e62522ddb7b0ad95c9fdb8e45564b23eaca2f4e9324fe5cfefd47d01281c74a8
+    Image:         docker.io/gradiant/open5gs:2.7.0
+    Image ID:      docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986
+    Port:          7777/TCP (sbi)
+    Host Port:     0/TCP (sbi)
+    Args:
+      open5gs-bsfd
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:09 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:40:38 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          False
+    Restart Count:  1
+    Liveness:       http-get http://:15020/app-health/open5gs-bsf/livez delay=600s timeout=5s period=10s #success=1 #failure=5
+    Readiness:      http-get http://:15020/app-health/open5gs-bsf/readyz delay=30s timeout=1s period=5s #success=1 #failure=5
+    Environment:    <none>
+    Mounts:
+      /opt/open5gs/etc/open5gs/bsf.yaml from config (rw,path="bsf.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-gcrpj (ro)
+  istio-proxy:
+    Container ID:  containerd://788b1f303049bfc7c8f1c602f9a400f1fce2673ec33c0f0eba06a015cb01ce3b
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          15090/TCP (http-envoy-prom)
+    Host Port:     0/TCP (http-envoy-prom)
+    Args:
+      proxy
+      sidecar
+      --domain
+      $(POD_NAMESPACE).svc.cluster.local
+      --proxyLogLevel=warning
+      --proxyComponentLogLevel=misc:error
+      --log_output_level=default:info
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:09 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:40:38 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          False
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Readiness:  http-get http://:15021/healthz/ready delay=0s timeout=3s period=15s #success=1 #failure=4
+    Startup:    http-get http://:15021/healthz/ready delay=0s timeout=3s period=1s #success=1 #failure=600
+    Environment:
+      PILOT_CERT_PROVIDER:           istiod
+      CA_ADDR:                       istiod.istio-system.svc:15012
+      POD_NAME:                      open5gs-bsf-5c87d45ccd-49pnv (v1:metadata.name)
+      POD_NAMESPACE:                 open5gs (v1:metadata.namespace)
+      INSTANCE_IP:                    (v1:status.podIP)
+      SERVICE_ACCOUNT:                (v1:spec.serviceAccountName)
+      HOST_IP:                        (v1:status.hostIP)
+      ISTIO_CPU_LIMIT:               2 (limits.cpu)
+      PROXY_CONFIG:                  {}
+                                     
+      ISTIO_META_POD_PORTS:          [
+                                         {"name":"sbi","containerPort":7777,"protocol":"TCP"}
+                                     ]
+      ISTIO_META_APP_CONTAINERS:     open5gs-bsf
+      GOMEMLIMIT:                    1073741824 (limits.memory)
+      GOMAXPROCS:                    2 (limits.cpu)
+      ISTIO_META_CLUSTER_ID:         Kubernetes
+      ISTIO_META_NODE_NAME:           (v1:spec.nodeName)
+      ISTIO_META_INTERCEPTION_MODE:  REDIRECT
+      ISTIO_META_WORKLOAD_NAME:      open5gs-bsf
+      ISTIO_META_OWNER:              kubernetes://apis/apps/v1/namespaces/open5gs/deployments/open5gs-bsf
+      ISTIO_META_MESH_ID:            cluster.local
+      TRUST_DOMAIN:                  cluster.local
+      ISTIO_KUBE_APP_PROBERS:        {"/app-health/open5gs-bsf/livez":{"tcpSocket":{"port":7777},"timeoutSeconds":5},"/app-health/open5gs-bsf/readyz":{"tcpSocket":{"port":7777},"timeoutSeconds":1}}
+    Mounts:
+      /etc/istio/pod from istio-podinfo (rw)
+      /etc/istio/proxy from istio-envoy (rw)
+      /var/lib/istio/data from istio-data (rw)
+      /var/run/secrets/credential-uds from credential-socket (rw)
+      /var/run/secrets/istio from istiod-ca-cert (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-gcrpj (ro)
+      /var/run/secrets/tokens from istio-token (rw)
+      /var/run/secrets/workload-spiffe-credentials from workload-certs (rw)
+      /var/run/secrets/workload-spiffe-uds from workload-socket (rw)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  workload-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  credential-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  workload-certs:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-envoy:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  <unset>
+  istio-data:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-podinfo:
+    Type:  DownwardAPI (a volume populated by information about the pod)
+    Items:
+      metadata.labels -> labels
+      metadata.annotations -> annotations
+  istio-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  43200
+  istiod-ca-cert:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      istio-ca-root-cert
+    Optional:  false
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-bsf
+    Optional:  false
+  kube-api-access-gcrpj:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age        From     Message
+  ----     ------          ----       ----     -------
+  Normal   SandboxChanged  <invalid>  kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled          <invalid>  kubelet  spec.initContainers{istio-init}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>  kubelet  spec.initContainers{istio-init}: Container created
+  Normal   Started         <invalid>  kubelet  spec.initContainers{istio-init}: Container started
+  Normal   Pulled          <invalid>  kubelet  spec.containers{open5gs-bsf}: Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>  kubelet  spec.containers{open5gs-bsf}: Container created
+  Normal   Started         <invalid>  kubelet  spec.containers{open5gs-bsf}: Container started
+  Normal   Pulled          <invalid>  kubelet  spec.containers{istio-proxy}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>  kubelet  spec.containers{istio-proxy}: Container created
+  Normal   Started         <invalid>  kubelet  spec.containers{istio-proxy}: Container started
+  Warning  Unhealthy       <invalid>  kubelet  spec.containers{istio-proxy}: Startup probe failed: Get "http://10.42.0.46:15021/healthz/ready": dial tcp 10.42.0.46:15021: connect: connection refused
+Name:                      open5gs-mongodb-766db86b48-r6h48
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           open5gs-mongodb
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Thu, 24 Sep 2026 11:38:41 +0700
+Labels:                    app.kubernetes.io/component=mongodb
+                           app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=mongodb
+                           helm.sh/chart=mongodb-12.1.31
+                           pod-template-hash=766db86b48
+Annotations:               sidecar.istio.io/inject: false
+Status:                    Terminating (lasts 15s)
+Termination Grace Period:  30s
+IP:                        10.42.0.34
+IPs:
+  IP:           10.42.0.34
+Controlled By:  ReplicaSet/open5gs-mongodb-766db86b48
+Containers:
+  mongodb:
+    Container ID:   containerd://baa090f6fff2e1b8e25bb0ae6b71727e0a3f24ddec5b565d784b3e1e12b3e826
+    Image:          docker.io/bitnamilegacy/mongodb:4.4.15
+    Image ID:       docker.io/bitnamilegacy/mongodb@sha256:916202d7af766dd88c2fff63bf711162c9d708ac7a3ffccd2aa812e3f03ae209
+    Port:           27017/TCP (mongodb)
+    Host Port:      0/TCP (mongodb)
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:06 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 18:51:13 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          False
+    Restart Count:  2
+    Liveness:       exec [/bitnami/scripts/ping-mongodb.sh] delay=30s timeout=15s period=20s #success=1 #failure=6
+    Readiness:      exec [/bitnami/scripts/readiness-probe.sh] delay=5s timeout=15s period=20s #success=1 #failure=10
+    Environment:
+      BITNAMI_DEBUG:                    false
+      ALLOW_EMPTY_PASSWORD:             yes
+      MONGODB_SYSTEM_LOG_VERBOSITY:     0
+      MONGODB_DISABLE_SYSTEM_LOG:       no
+      MONGODB_DISABLE_JAVASCRIPT:       no
+      MONGODB_ENABLE_JOURNAL:           yes
+      MONGODB_PORT_NUMBER:              27017
+      MONGODB_ENABLE_IPV6:              no
+      MONGODB_ENABLE_DIRECTORY_PER_DB:  no
+    Mounts:
+      /bitnami/mongodb from datadir (rw)
+      /bitnami/scripts from common-scripts (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-c6s42 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  common-scripts:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-mongodb-common-scripts
+    Optional:  false
+  datadir:
+    Type:       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:  open5gs-mongodb
+    ReadOnly:   false
+  kube-api-access-c6s42:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason          Age        From     Message
+  ----    ------          ----       ----     -------
+  Normal  SandboxChanged  <invalid>  kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal  Pulled          <invalid>  kubelet  spec.containers{mongodb}: Container image "docker.io/bitnamilegacy/mongodb:4.4.15" already present on machine and can be accessed by the pod
+  Normal  Created         <invalid>  kubelet  spec.containers{mongodb}: Container created
+  Normal  Started         <invalid>  kubelet  spec.containers{mongodb}: Container started
+Name:                      open5gs-nrf-845b79f978-wvnh4
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 19:36:16 +0700
+Labels:                    app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=nrf
+                           helm.sh/chart=nrf-2.2.0
+                           pod-template-hash=845b79f978
+                           security.istio.io/tlsMode=istio
+                           service.istio.io/canonical-name=nrf
+                           service.istio.io/canonical-revision=latest
+Annotations:               istio.io/rev: default
+                           kubectl.kubernetes.io/default-container: open5gs-nrf
+                           kubectl.kubernetes.io/default-logs-container: open5gs-nrf
+                           kubectl.kubernetes.io/restartedAt: 2026-09-29T19:36:16+07:00
+                           prometheus.io/path: /stats/prometheus
+                           prometheus.io/port: 15020
+                           prometheus.io/scrape: true
+                           sidecar.istio.io/status:
+                             {"initContainers":["istio-init"],"containers":["istio-proxy"],"volumes":["workload-socket","credential-socket","workload-certs","istio-env...
+Status:                    Terminating (lasts 14s)
+Termination Grace Period:  30s
+IP:                        10.42.0.35
+IPs:
+  IP:           10.42.0.35
+Controlled By:  ReplicaSet/open5gs-nrf-845b79f978
+Init Containers:
+  istio-init:
+    Container ID:  containerd://4591622ee1f99a6594ae92c8c095ea2c9cfff4b5ad1d6ca8886328209e9fd097
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      istio-iptables
+      -p
+      15001
+      -z
+      15006
+      -u
+      1337
+      -m
+      REDIRECT
+      -i
+      *
+      -x
+      
+      -b
+      *
+      -d
+      15090,15021,15020
+      --log_output_level=default:info
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 04 Oct 2026 04:54:06 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:06 +0700
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 29 Sep 2026 19:36:17 +0700
+      Finished:     Tue, 29 Sep 2026 19:36:17 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-w7mhq (ro)
+Containers:
+  open5gs-nrf:
+    Container ID:  containerd://4db85d1168e506ede091b80626b28bbf608083f3ed2c00a18a0d37e21c2ccdaf
+    Image:         docker.io/gradiant/open5gs:2.7.0
+    Image ID:      docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986
+    Port:          7777/TCP (sbi)
+    Host Port:     0/TCP (sbi)
+    Args:
+      open5gs-nrfd
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:36:17 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          False
+    Restart Count:  1
+    Liveness:       http-get http://:15020/app-health/open5gs-nrf/livez delay=600s timeout=5s period=10s #success=1 #failure=5
+    Readiness:      http-get http://:15020/app-health/open5gs-nrf/readyz delay=30s timeout=1s period=5s #success=1 #failure=5
+    Environment:    <none>
+    Mounts:
+      /opt/open5gs/etc/open5gs/nrf.yaml from config (rw,path="nrf.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-w7mhq (ro)
+  istio-proxy:
+    Container ID:  containerd://eb0704976555e91fd4b2c0fb873c48f2f47e018ff1b8e64fd70d17a8c7bf0d7f
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          15090/TCP (http-envoy-prom)
+    Host Port:     0/TCP (http-envoy-prom)
+    Args:
+      proxy
+      sidecar
+      --domain
+      $(POD_NAMESPACE).svc.cluster.local
+      --proxyLogLevel=warning
+      --proxyComponentLogLevel=misc:error
+      --log_output_level=default:info
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:36:17 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Readiness:  http-get http://:15021/healthz/ready delay=0s timeout=3s period=15s #success=1 #failure=4
+    Startup:    http-get http://:15021/healthz/ready delay=0s timeout=3s period=1s #success=1 #failure=600
+    Environment:
+      PILOT_CERT_PROVIDER:           istiod
+      CA_ADDR:                       istiod.istio-system.svc:15012
+      POD_NAME:                      open5gs-nrf-845b79f978-wvnh4 (v1:metadata.name)
+      POD_NAMESPACE:                 open5gs (v1:metadata.namespace)
+      INSTANCE_IP:                    (v1:status.podIP)
+      SERVICE_ACCOUNT:                (v1:spec.serviceAccountName)
+      HOST_IP:                        (v1:status.hostIP)
+      ISTIO_CPU_LIMIT:               2 (limits.cpu)
+      PROXY_CONFIG:                  {}
+                                     
+      ISTIO_META_POD_PORTS:          [
+                                         {"name":"sbi","containerPort":7777,"protocol":"TCP"}
+                                     ]
+      ISTIO_META_APP_CONTAINERS:     open5gs-nrf
+      GOMEMLIMIT:                    1073741824 (limits.memory)
+      GOMAXPROCS:                    2 (limits.cpu)
+      ISTIO_META_CLUSTER_ID:         Kubernetes
+      ISTIO_META_NODE_NAME:           (v1:spec.nodeName)
+      ISTIO_META_INTERCEPTION_MODE:  REDIRECT
+      ISTIO_META_WORKLOAD_NAME:      open5gs-nrf
+      ISTIO_META_OWNER:              kubernetes://apis/apps/v1/namespaces/open5gs/deployments/open5gs-nrf
+      ISTIO_META_MESH_ID:            cluster.local
+      TRUST_DOMAIN:                  cluster.local
+      ISTIO_KUBE_APP_PROBERS:        {"/app-health/open5gs-nrf/livez":{"tcpSocket":{"port":7777},"timeoutSeconds":5},"/app-health/open5gs-nrf/readyz":{"tcpSocket":{"port":7777},"timeoutSeconds":1}}
+    Mounts:
+      /etc/istio/pod from istio-podinfo (rw)
+      /etc/istio/proxy from istio-envoy (rw)
+      /var/lib/istio/data from istio-data (rw)
+      /var/run/secrets/credential-uds from credential-socket (rw)
+      /var/run/secrets/istio from istiod-ca-cert (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-w7mhq (ro)
+      /var/run/secrets/tokens from istio-token (rw)
+      /var/run/secrets/workload-spiffe-credentials from workload-certs (rw)
+      /var/run/secrets/workload-spiffe-uds from workload-socket (rw)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  workload-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  credential-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  workload-certs:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-envoy:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  <unset>
+  istio-data:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-podinfo:
+    Type:  DownwardAPI (a volume populated by information about the pod)
+    Items:
+      metadata.labels -> labels
+      metadata.annotations -> annotations
+  istio-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  43200
+  istiod-ca-cert:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      istio-ca-root-cert
+    Optional:  false
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-nrf
+    Optional:  false
+  kube-api-access-w7mhq:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled          <invalid>                      kubelet  spec.initContainers{istio-init}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.initContainers{istio-init}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.initContainers{istio-init}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{open5gs-nrf}: Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{open5gs-nrf}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{open5gs-nrf}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{istio-proxy}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{istio-proxy}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{istio-proxy}: Container started
+  Warning  Unhealthy       <invalid> (x6 over <invalid>)  kubelet  spec.containers{istio-proxy}: Startup probe failed: Get "http://10.42.0.35:15021/healthz/ready": dial tcp 10.42.0.35:15021: connect: connection refused
+Name:                      open5gs-pcf-5d586c5858-blshv
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 19:37:34 +0700
+Labels:                    app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=pcf
+                           helm.sh/chart=pcf-2.2.0
+                           pod-template-hash=5d586c5858
+                           security.istio.io/tlsMode=istio
+                           service.istio.io/canonical-name=pcf
+                           service.istio.io/canonical-revision=latest
+Annotations:               istio.io/rev: default
+                           kubectl.kubernetes.io/default-container: open5gs-pcf
+                           kubectl.kubernetes.io/default-logs-container: open5gs-pcf
+                           kubectl.kubernetes.io/restartedAt: 2026-09-29T19:37:33+07:00
+                           prometheus.io/path: /stats/prometheus
+                           prometheus.io/port: 15020
+                           prometheus.io/scrape: true
+                           sidecar.istio.io/status:
+                             {"initContainers":["istio-init"],"containers":["istio-proxy"],"volumes":["workload-socket","credential-socket","workload-certs","istio-env...
+Status:                    Terminating (lasts 14s)
+Termination Grace Period:  30s
+IP:                        10.42.0.41
+IPs:
+  IP:           10.42.0.41
+Controlled By:  ReplicaSet/open5gs-pcf-5d586c5858
+Init Containers:
+  istio-init:
+    Container ID:  containerd://9a1c8c32f0725528c1647a5af82665ffd3e070cb071b7305d9424ab994ca0b5f
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      istio-iptables
+      -p
+      15001
+      -z
+      15006
+      -u
+      1337
+      -m
+      REDIRECT
+      -i
+      *
+      -x
+      
+      -b
+      *
+      -d
+      15090,15021,15020
+      --log_output_level=default:info
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 04 Oct 2026 04:54:07 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:07 +0700
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 29 Sep 2026 19:37:35 +0700
+      Finished:     Tue, 29 Sep 2026 19:37:35 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-7dnvx (ro)
+Containers:
+  open5gs-pcf:
+    Container ID:  containerd://dbe8b78ef426ee33c1c6bae5a5e278aca21ae80b70e495b196ece58ede88cf9a
+    Image:         docker.io/gradiant/open5gs:2.7.0
+    Image ID:      docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986
+    Ports:         7777/TCP (sbi), 9090/TCP (metrics)
+    Host Ports:    0/TCP (sbi), 0/TCP (metrics)
+    Args:
+      open5gs-pcfd
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:08 +0700
+    Ready:          False
+    Restart Count:  3
+    Liveness:       http-get http://:15020/app-health/open5gs-pcf/livez delay=600s timeout=5s period=10s #success=1 #failure=5
+    Readiness:      http-get http://:15020/app-health/open5gs-pcf/readyz delay=30s timeout=1s period=5s #success=1 #failure=5
+    Environment:
+      DB_URI:  mongodb://open5gs-mongodb/open5gs
+    Mounts:
+      /opt/open5gs/etc/open5gs/pcf.yaml from config (rw,path="pcf.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-7dnvx (ro)
+  istio-proxy:
+    Container ID:  containerd://145519c4d8dc68b8bc7e2a9f4b46431cf58ab69c289fabcccd7da87284968f77
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          15090/TCP (http-envoy-prom)
+    Host Port:     0/TCP (http-envoy-prom)
+    Args:
+      proxy
+      sidecar
+      --domain
+      $(POD_NAMESPACE).svc.cluster.local
+      --proxyLogLevel=warning
+      --proxyComponentLogLevel=misc:error
+      --log_output_level=default:info
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:37:36 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Readiness:  http-get http://:15021/healthz/ready delay=0s timeout=3s period=15s #success=1 #failure=4
+    Startup:    http-get http://:15021/healthz/ready delay=0s timeout=3s period=1s #success=1 #failure=600
+    Environment:
+      PILOT_CERT_PROVIDER:           istiod
+      CA_ADDR:                       istiod.istio-system.svc:15012
+      POD_NAME:                      open5gs-pcf-5d586c5858-blshv (v1:metadata.name)
+      POD_NAMESPACE:                 open5gs (v1:metadata.namespace)
+      INSTANCE_IP:                    (v1:status.podIP)
+      SERVICE_ACCOUNT:                (v1:spec.serviceAccountName)
+      HOST_IP:                        (v1:status.hostIP)
+      ISTIO_CPU_LIMIT:               2 (limits.cpu)
+      PROXY_CONFIG:                  {}
+                                     
+      ISTIO_META_POD_PORTS:          [
+                                         {"name":"sbi","containerPort":7777,"protocol":"TCP"}
+                                         ,{"name":"metrics","containerPort":9090,"protocol":"TCP"}
+                                     ]
+      ISTIO_META_APP_CONTAINERS:     open5gs-pcf
+      GOMEMLIMIT:                    1073741824 (limits.memory)
+      GOMAXPROCS:                    2 (limits.cpu)
+      ISTIO_META_CLUSTER_ID:         Kubernetes
+      ISTIO_META_NODE_NAME:           (v1:spec.nodeName)
+      ISTIO_META_INTERCEPTION_MODE:  REDIRECT
+      ISTIO_META_WORKLOAD_NAME:      open5gs-pcf
+      ISTIO_META_OWNER:              kubernetes://apis/apps/v1/namespaces/open5gs/deployments/open5gs-pcf
+      ISTIO_META_MESH_ID:            cluster.local
+      TRUST_DOMAIN:                  cluster.local
+      ISTIO_KUBE_APP_PROBERS:        {"/app-health/open5gs-pcf/livez":{"tcpSocket":{"port":7777},"timeoutSeconds":5},"/app-health/open5gs-pcf/readyz":{"tcpSocket":{"port":7777},"timeoutSeconds":1}}
+    Mounts:
+      /etc/istio/pod from istio-podinfo (rw)
+      /etc/istio/proxy from istio-envoy (rw)
+      /var/lib/istio/data from istio-data (rw)
+      /var/run/secrets/credential-uds from credential-socket (rw)
+      /var/run/secrets/istio from istiod-ca-cert (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-7dnvx (ro)
+      /var/run/secrets/tokens from istio-token (rw)
+      /var/run/secrets/workload-spiffe-credentials from workload-certs (rw)
+      /var/run/secrets/workload-spiffe-uds from workload-socket (rw)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  workload-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  credential-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  workload-certs:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-envoy:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  <unset>
+  istio-data:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-podinfo:
+    Type:  DownwardAPI (a volume populated by information about the pod)
+    Items:
+      metadata.labels -> labels
+      metadata.annotations -> annotations
+  istio-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  43200
+  istiod-ca-cert:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      istio-ca-root-cert
+    Optional:  false
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-pcf
+    Optional:  false
+  kube-api-access-7dnvx:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled          <invalid>                      kubelet  spec.initContainers{istio-init}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.initContainers{istio-init}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.initContainers{istio-init}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{open5gs-pcf}: Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{open5gs-pcf}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{open5gs-pcf}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{istio-proxy}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{istio-proxy}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{istio-proxy}: Container started
+  Warning  Unhealthy       <invalid> (x3 over <invalid>)  kubelet  spec.containers{istio-proxy}: Startup probe failed: Get "http://10.42.0.41:15021/healthz/ready": dial tcp 10.42.0.41:15021: connect: connection refused
+  Warning  BackOff         <invalid> (x7 over <invalid>)  kubelet  spec.containers{open5gs-pcf}: Back-off restarting failed container open5gs-pcf in pod open5gs-pcf-5d586c5858-blshv_open5gs(c14e937c-e72a-463b-92d1-f3cb2744e4e8)
+Name:                      open5gs-smf-78bfd4858c-5pbsk
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 19:40:02 +0700
+Labels:                    app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=smf
+                           helm.sh/chart=smf-2.2.0
+                           pod-template-hash=78bfd4858c
+                           security.istio.io/tlsMode=istio
+                           service.istio.io/canonical-name=smf
+                           service.istio.io/canonical-revision=latest
+Annotations:               istio.io/rev: default
+                           kubectl.kubernetes.io/default-container: open5gs-smf
+                           kubectl.kubernetes.io/default-logs-container: open5gs-smf
+                           kubectl.kubernetes.io/restartedAt: 2026-09-29T19:40:02+07:00
+                           prometheus.io/path: /stats/prometheus
+                           prometheus.io/port: 15020
+                           prometheus.io/scrape: true
+                           sidecar.istio.io/status:
+                             {"initContainers":["istio-init"],"containers":["istio-proxy"],"volumes":["workload-socket","credential-socket","workload-certs","istio-env...
+Status:                    Terminating (lasts 16s)
+Termination Grace Period:  30s
+IP:                        10.42.0.44
+IPs:
+  IP:           10.42.0.44
+Controlled By:  ReplicaSet/open5gs-smf-78bfd4858c
+Init Containers:
+  istio-init:
+    Container ID:  containerd://d12fc92f7391ce638851e571e8b43e0cb292be0908389293ceb327586258ccad
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      istio-iptables
+      -p
+      15001
+      -z
+      15006
+      -u
+      1337
+      -m
+      REDIRECT
+      -i
+      *
+      -x
+      
+      -b
+      *
+      -d
+      15090,15021,15020
+      --log_output_level=default:info
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 04 Oct 2026 04:54:07 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:07 +0700
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 29 Sep 2026 19:40:03 +0700
+      Finished:     Tue, 29 Sep 2026 19:40:03 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-b88mk (ro)
+Containers:
+  open5gs-smf:
+    Container ID:  containerd://1c0284282705f3e433bddea51a51d41eac4d9725759df48c20d5c798bc6e89b4
+    Image:         docker.io/gradiant/open5gs:2.7.0
+    Image ID:      docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986
+    Ports:         7777/TCP (sbi), 9090/TCP (metrics), 8805/UDP (pfcp), 2123/UDP (gtpc), 2152/UDP (gtpu)
+    Host Ports:    0/TCP (sbi), 0/TCP (metrics), 0/UDP (pfcp), 0/UDP (gtpc), 0/UDP (gtpu)
+    Args:
+      open5gs-smfd
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:09 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:40:03 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          False
+    Restart Count:  1
+    Liveness:       http-get http://:15020/app-health/open5gs-smf/livez delay=600s timeout=5s period=10s #success=1 #failure=5
+    Readiness:      http-get http://:15020/app-health/open5gs-smf/readyz delay=30s timeout=1s period=5s #success=1 #failure=5
+    Environment:    <none>
+    Mounts:
+      /opt/open5gs/etc/open5gs/smf.yaml from config (rw,path="smf.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-b88mk (ro)
+  istio-proxy:
+    Container ID:  containerd://a6bf833bbd2820cac1e7812657bcbb052618c99717cc25c78b4d1ca246274e6e
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          15090/TCP (http-envoy-prom)
+    Host Port:     0/TCP (http-envoy-prom)
+    Args:
+      proxy
+      sidecar
+      --domain
+      $(POD_NAMESPACE).svc.cluster.local
+      --proxyLogLevel=warning
+      --proxyComponentLogLevel=misc:error
+      --log_output_level=default:info
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:09 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:40:03 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Readiness:  http-get http://:15021/healthz/ready delay=0s timeout=3s period=15s #success=1 #failure=4
+    Startup:    http-get http://:15021/healthz/ready delay=0s timeout=3s period=1s #success=1 #failure=600
+    Environment:
+      PILOT_CERT_PROVIDER:           istiod
+      CA_ADDR:                       istiod.istio-system.svc:15012
+      POD_NAME:                      open5gs-smf-78bfd4858c-5pbsk (v1:metadata.name)
+      POD_NAMESPACE:                 open5gs (v1:metadata.namespace)
+      INSTANCE_IP:                    (v1:status.podIP)
+      SERVICE_ACCOUNT:                (v1:spec.serviceAccountName)
+      HOST_IP:                        (v1:status.hostIP)
+      ISTIO_CPU_LIMIT:               2 (limits.cpu)
+      PROXY_CONFIG:                  {}
+                                     
+      ISTIO_META_POD_PORTS:          [
+                                         {"name":"sbi","containerPort":7777,"protocol":"TCP"}
+                                         ,{"name":"metrics","containerPort":9090,"protocol":"TCP"}
+                                         ,{"name":"pfcp","containerPort":8805,"protocol":"UDP"}
+                                         ,{"name":"gtpc","containerPort":2123,"protocol":"UDP"}
+                                         ,{"name":"gtpu","containerPort":2152,"protocol":"UDP"}
+                                     ]
+      ISTIO_META_APP_CONTAINERS:     open5gs-smf
+      GOMEMLIMIT:                    1073741824 (limits.memory)
+      GOMAXPROCS:                    2 (limits.cpu)
+      ISTIO_META_CLUSTER_ID:         Kubernetes
+      ISTIO_META_NODE_NAME:           (v1:spec.nodeName)
+      ISTIO_META_INTERCEPTION_MODE:  REDIRECT
+      ISTIO_META_WORKLOAD_NAME:      open5gs-smf
+      ISTIO_META_OWNER:              kubernetes://apis/apps/v1/namespaces/open5gs/deployments/open5gs-smf
+      ISTIO_META_MESH_ID:            cluster.local
+      TRUST_DOMAIN:                  cluster.local
+      ISTIO_KUBE_APP_PROBERS:        {"/app-health/open5gs-smf/livez":{"tcpSocket":{"port":7777},"timeoutSeconds":5},"/app-health/open5gs-smf/readyz":{"tcpSocket":{"port":7777},"timeoutSeconds":1}}
+    Mounts:
+      /etc/istio/pod from istio-podinfo (rw)
+      /etc/istio/proxy from istio-envoy (rw)
+      /var/lib/istio/data from istio-data (rw)
+      /var/run/secrets/credential-uds from credential-socket (rw)
+      /var/run/secrets/istio from istiod-ca-cert (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-b88mk (ro)
+      /var/run/secrets/tokens from istio-token (rw)
+      /var/run/secrets/workload-spiffe-credentials from workload-certs (rw)
+      /var/run/secrets/workload-spiffe-uds from workload-socket (rw)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  workload-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  credential-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  workload-certs:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-envoy:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  <unset>
+  istio-data:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-podinfo:
+    Type:  DownwardAPI (a volume populated by information about the pod)
+    Items:
+      metadata.labels -> labels
+      metadata.annotations -> annotations
+  istio-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  43200
+  istiod-ca-cert:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      istio-ca-root-cert
+    Optional:  false
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-smf
+    Optional:  false
+  kube-api-access-b88mk:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled          <invalid>                      kubelet  spec.initContainers{istio-init}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.initContainers{istio-init}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.initContainers{istio-init}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{open5gs-smf}: Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{open5gs-smf}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{open5gs-smf}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{istio-proxy}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{istio-proxy}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{istio-proxy}: Container started
+  Warning  Unhealthy       <invalid> (x2 over <invalid>)  kubelet  spec.containers{istio-proxy}: Startup probe failed: Get "http://10.42.0.44:15021/healthz/ready": dial tcp 10.42.0.44:15021: connect: connection refused
+Name:                      open5gs-udr-6d5d7bcdfb-h8gvt
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 19:36:51 +0700
+Labels:                    app.kubernetes.io/instance=open5gs
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=udr
+                           helm.sh/chart=udr-2.2.0
+                           pod-template-hash=6d5d7bcdfb
+                           security.istio.io/tlsMode=istio
+                           service.istio.io/canonical-name=udr
+                           service.istio.io/canonical-revision=latest
+Annotations:               istio.io/rev: default
+                           kubectl.kubernetes.io/default-container: open5gs-udr
+                           kubectl.kubernetes.io/default-logs-container: open5gs-udr
+                           kubectl.kubernetes.io/restartedAt: 2026-09-29T19:36:51+07:00
+                           prometheus.io/path: /stats/prometheus
+                           prometheus.io/port: 15020
+                           prometheus.io/scrape: true
+                           sidecar.istio.io/status:
+                             {"initContainers":["istio-init"],"containers":["istio-proxy"],"volumes":["workload-socket","credential-socket","workload-certs","istio-env...
+Status:                    Terminating (lasts 16s)
+Termination Grace Period:  30s
+IP:                        10.42.0.37
+IPs:
+  IP:           10.42.0.37
+Controlled By:  ReplicaSet/open5gs-udr-6d5d7bcdfb
+Init Containers:
+  istio-init:
+    Container ID:  containerd://bf9a3e459e963ab577c4b3ea8037927931c00888e1bffec808941ae561c8d2d0
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      istio-iptables
+      -p
+      15001
+      -z
+      15006
+      -u
+      1337
+      -m
+      REDIRECT
+      -i
+      *
+      -x
+      
+      -b
+      *
+      -d
+      15090,15021,15020
+      --log_output_level=default:info
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 04 Oct 2026 04:54:06 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:06 +0700
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 29 Sep 2026 19:36:52 +0700
+      Finished:     Tue, 29 Sep 2026 19:36:52 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:        100m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-tbr5x (ro)
+Containers:
+  open5gs-udr:
+    Container ID:  containerd://01591574c75f910248b9382739e845f5ffbd1d882e24d8bc586af7854c5ce2ce
+    Image:         docker.io/gradiant/open5gs:2.7.0
+    Image ID:      docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986
+    Port:          7777/TCP (sbi)
+    Host Port:     0/TCP (sbi)
+    Args:
+      open5gs-udrd
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:08 +0700
+    Ready:          False
+    Restart Count:  3
+    Liveness:       http-get http://:15020/app-health/open5gs-udr/livez delay=600s timeout=5s period=10s #success=1 #failure=5
+    Readiness:      http-get http://:15020/app-health/open5gs-udr/readyz delay=30s timeout=1s period=5s #success=1 #failure=5
+    Environment:
+      DB_URI:  mongodb://open5gs-mongodb/open5gs
+    Mounts:
+      /opt/open5gs/etc/open5gs/udr.yaml from config (rw,path="udr.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-tbr5x (ro)
+  istio-proxy:
+    Container ID:  containerd://07d6aaa240bb47d1d5c0489725b0b29d0691b788fe111fe5a56b6de8ab407aec
+    Image:         docker.io/istio/proxyv2:1.24.2
+    Image ID:      docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae
+    Port:          15090/TCP (http-envoy-prom)
+    Host Port:     0/TCP (http-envoy-prom)
+    Args:
+      proxy
+      sidecar
+      --domain
+      $(POD_NAMESPACE).svc.cluster.local
+      --proxyLogLevel=warning
+      --proxyComponentLogLevel=misc:error
+      --log_output_level=default:info
+    State:          Running
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+    Last State:     Terminated
+      Reason:       Unknown
+      Exit Code:    255
+      Started:      Tue, 29 Sep 2026 19:36:52 +0700
+      Finished:     Sun, 04 Oct 2026 04:53:56 +0700
+    Ready:          True
+    Restart Count:  1
+    Limits:
+      cpu:     2
+      memory:  1Gi
+    Requests:
+      cpu:      100m
+      memory:   128Mi
+    Readiness:  http-get http://:15021/healthz/ready delay=0s timeout=3s period=15s #success=1 #failure=4
+    Startup:    http-get http://:15021/healthz/ready delay=0s timeout=3s period=1s #success=1 #failure=600
+    Environment:
+      PILOT_CERT_PROVIDER:           istiod
+      CA_ADDR:                       istiod.istio-system.svc:15012
+      POD_NAME:                      open5gs-udr-6d5d7bcdfb-h8gvt (v1:metadata.name)
+      POD_NAMESPACE:                 open5gs (v1:metadata.namespace)
+      INSTANCE_IP:                    (v1:status.podIP)
+      SERVICE_ACCOUNT:                (v1:spec.serviceAccountName)
+      HOST_IP:                        (v1:status.hostIP)
+      ISTIO_CPU_LIMIT:               2 (limits.cpu)
+      PROXY_CONFIG:                  {}
+                                     
+      ISTIO_META_POD_PORTS:          [
+                                         {"name":"sbi","containerPort":7777,"protocol":"TCP"}
+                                     ]
+      ISTIO_META_APP_CONTAINERS:     open5gs-udr
+      GOMEMLIMIT:                    1073741824 (limits.memory)
+      GOMAXPROCS:                    2 (limits.cpu)
+      ISTIO_META_CLUSTER_ID:         Kubernetes
+      ISTIO_META_NODE_NAME:           (v1:spec.nodeName)
+      ISTIO_META_INTERCEPTION_MODE:  REDIRECT
+      ISTIO_META_WORKLOAD_NAME:      open5gs-udr
+      ISTIO_META_OWNER:              kubernetes://apis/apps/v1/namespaces/open5gs/deployments/open5gs-udr
+      ISTIO_META_MESH_ID:            cluster.local
+      TRUST_DOMAIN:                  cluster.local
+      ISTIO_KUBE_APP_PROBERS:        {"/app-health/open5gs-udr/livez":{"tcpSocket":{"port":7777},"timeoutSeconds":5},"/app-health/open5gs-udr/readyz":{"tcpSocket":{"port":7777},"timeoutSeconds":1}}
+    Mounts:
+      /etc/istio/pod from istio-podinfo (rw)
+      /etc/istio/proxy from istio-envoy (rw)
+      /var/lib/istio/data from istio-data (rw)
+      /var/run/secrets/credential-uds from credential-socket (rw)
+      /var/run/secrets/istio from istiod-ca-cert (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-tbr5x (ro)
+      /var/run/secrets/tokens from istio-token (rw)
+      /var/run/secrets/workload-spiffe-credentials from workload-certs (rw)
+      /var/run/secrets/workload-spiffe-uds from workload-socket (rw)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  workload-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  credential-socket:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  workload-certs:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-envoy:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  <unset>
+  istio-data:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  <unset>
+  istio-podinfo:
+    Type:  DownwardAPI (a volume populated by information about the pod)
+    Items:
+      metadata.labels -> labels
+      metadata.annotations -> annotations
+  istio-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  43200
+  istiod-ca-cert:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      istio-ca-root-cert
+    Optional:  false
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      open5gs-udr
+    Optional:  false
+  kube-api-access-tbr5x:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled          <invalid>                      kubelet  spec.initContainers{istio-init}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.initContainers{istio-init}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.initContainers{istio-init}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{open5gs-udr}: Container image "docker.io/gradiant/open5gs:2.7.0" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{open5gs-udr}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{open5gs-udr}: Container started
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{istio-proxy}: Container image "docker.io/istio/proxyv2:1.24.2" already present on machine and can be accessed by the pod
+  Normal   Created         <invalid>                      kubelet  spec.containers{istio-proxy}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{istio-proxy}: Container started
+  Warning  Unhealthy       <invalid> (x3 over <invalid>)  kubelet  spec.containers{istio-proxy}: Startup probe failed: Get "http://10.42.0.37:15021/healthz/ready": dial tcp 10.42.0.37:15021: connect: connection refused
+  Warning  BackOff         <invalid> (x8 over <invalid>)  kubelet  spec.containers{open5gs-udr}: Back-off restarting failed container open5gs-udr in pod open5gs-udr-6d5d7bcdfb-h8gvt_open5gs(7e732d14-7449-4106-bd87-3be754c0a7f2)
+Name:                      ueransim-gnb-7596db45d6-tx8f5
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 21:30:17 +0700
+Labels:                    app.kubernetes.io/component=gnb
+                           app.kubernetes.io/instance=ueransim-gnb
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=ueransim-gnb
+                           helm.sh/chart=ueransim-gnb-0.2.6
+                           pod-template-hash=7596db45d6
+Annotations:               kubectl.kubernetes.io/restartedAt: 2026-09-29T21:30:17+07:00
+                           sidecar.istio.io/inject: false
+Status:                    Terminating (lasts 16s)
+Termination Grace Period:  30s
+IP:                        10.42.0.38
+IPs:
+  IP:           10.42.0.38
+Controlled By:  ReplicaSet/ueransim-gnb-7596db45d6
+Containers:
+  gnodeb:
+    Container ID:  containerd://d42b93b115d28f658364d4461d9224ba3e49888667637b85c51eeb979d9e3ccb
+    Image:         docker.io/gradiant/ueransim:3.2.6
+    Image ID:      docker.io/gradiant/ueransim@sha256:015b30d5fa0f9fa847cfa254ba48a336195c2a77a25122cea71114d8b09265ab
+    Ports:         4997/UDP (gnb-ue), 2152/UDP (gnb-upf)
+    Host Ports:    0/UDP (gnb-ue), 0/UDP (gnb-upf)
+    Args:
+      gnb
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+      Started:      Sun, 04 Oct 2026 04:54:08 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:08 +0700
+    Ready:          False
+    Restart Count:  1
+    Environment:
+      AMF_HOSTNAME:  open5gs-amf-ngap
+      N2_IFACE:      eth0
+      N3_IFACE:      eth0
+      RADIO_IFACE:   eth0
+    Mounts:
+      /etc/ueransim/gnb.yaml from config (rw,path="gnb.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-rsxcg (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      ueransim-gnb
+    Optional:  false
+  kube-api-access-rsxcg:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulling         <invalid>                      kubelet  spec.containers{gnodeb}: Pulling image "docker.io/gradiant/ueransim:3.2.6"
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{gnodeb}: Successfully pulled image "docker.io/gradiant/ueransim:3.2.6" in 2.599s (2.606s including waiting). Image size: 95403557 bytes.
+  Normal   Created         <invalid>                      kubelet  spec.containers{gnodeb}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{gnodeb}: Container started
+  Warning  BackOff         <invalid> (x2 over <invalid>)  kubelet  spec.containers{gnodeb}: Back-off restarting failed container gnodeb in pod ueransim-gnb-7596db45d6-tx8f5_open5gs(31d921c0-b109-4b7a-ad70-dba4f8ea7102)
+Name:                      ueransim-gnb-ues-6f9769c4fc-pcjpw
+Namespace:                 open5gs
+Priority:                  0
+Service Account:           default
+Node:                      dean-modern-14-c5m/192.168.1.30
+Start Time:                Tue, 29 Sep 2026 21:30:21 +0700
+Labels:                    app.kubernetes.io/component=ues
+                           app.kubernetes.io/instance=ueransim-gnb
+                           app.kubernetes.io/managed-by=Helm
+                           app.kubernetes.io/name=ueransim-gnb
+                           helm.sh/chart=ueransim-gnb-0.2.6
+                           pod-template-hash=6f9769c4fc
+Annotations:               kubectl.kubernetes.io/restartedAt: 2026-09-21T21:27:59+07:00
+                           sidecar.istio.io/inject: false
+Status:                    Terminating (lasts 16s)
+Termination Grace Period:  30s
+IP:                        10.42.0.26
+IPs:
+  IP:           10.42.0.26
+Controlled By:  ReplicaSet/ueransim-gnb-ues-6f9769c4fc
+Containers:
+  ues:
+    Container ID:  containerd://8fd61a129217125911074c6a2c4b4b7c8f212c93616c10d59b6a71eec308b9c2
+    Image:         docker.io/gradiant/ueransim:3.2.6
+    Image ID:      docker.io/gradiant/ueransim@sha256:015b30d5fa0f9fa847cfa254ba48a336195c2a77a25122cea71114d8b09265ab
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      ue
+      -n
+      2
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    134
+      Started:      Sun, 04 Oct 2026 04:54:07 +0700
+      Finished:     Sun, 04 Oct 2026 04:54:08 +0700
+    Ready:          False
+    Restart Count:  1
+    Environment:
+      GNB_HOSTNAME:  ueransim-gnb
+    Mounts:
+      /etc/ueransim/ue.yaml from config (rw,path="ue.yaml")
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-8mvtp (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+  DisruptionTarget            True 
+Volumes:
+  config:
+    Type:      ConfigMap (a volume populated by a ConfigMap)
+    Name:      ueransim-gnb-ues
+    Optional:  false
+  kube-api-access-8mvtp:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason          Age                            From     Message
+  ----     ------          ----                           ----     -------
+  Normal   SandboxChanged  <invalid>                      kubelet  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulling         <invalid>                      kubelet  spec.containers{ues}: Pulling image "docker.io/gradiant/ueransim:3.2.6"
+  Normal   Pulled          <invalid>                      kubelet  spec.containers{ues}: Successfully pulled image "docker.io/gradiant/ueransim:3.2.6" in 2.279s (2.279s including waiting). Image size: 95403557 bytes.
+  Normal   Created         <invalid>                      kubelet  spec.containers{ues}: Container created
+  Normal   Started         <invalid>                      kubelet  spec.containers{ues}: Container started
+  Warning  BackOff         <invalid> (x2 over <invalid>)  kubelet  spec.containers{ues}: Back-off restarting failed container ues in pod ueransim-gnb-ues-6f9769c4fc-pcjpw_open5gs(70da4359-7bb4-4847-9ed6-d9c5fe32b885)
+=== CPU isolation and cpuset ===
+0-11
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+pid 1's current affinity list: 0-11
+=== IRQ distribution ===
+            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       CPU8       CPU9       CPU10      CPU11      
+   0:        136          0          0          0          0          0          0          0          0          0          0          0  IR-IO-APIC    2-edge      timer
+   1:          0          0          0          0          0          0          0          0          0          0        162          0  IR-IO-APIC    1-edge      i8042
+   6:          0          0        727          0          0          0          0          0          0          0          0          0  IR-IO-APIC    6-edge      AMDI0010:03
+   7:          0          0          0          0          0          0         13          0          0          0          0          0  IR-IO-APIC    7-fasteoi   pinctrl_amd
+   8:          0          0          0          0          0          0          0          0          0          0          0          0  IR-IO-APIC    8-edge      rtc0
+   9:          0          0          0          0          0          0          0          0          0          0          0          0  IR-IO-APIC    9-fasteoi   acpi
+  25:          0          0          0          0          0          0          0          0          0          0          0          0  IOMMU-MSI  368-edge      AMD-Vi0-Evt
+  26:          0          0          0          0          0          0          0          0          0          0          0          0  IOMMU-MSI  376-edge      AMD-Vi0-PPR
+  27:          0          0          0          0          0          0          0          0          0          0          0          0  IOMMU-MSI  384-edge      AMD-Vi0-GA
+  28:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio    0  ACPI:Event
+  29:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   44  ACPI:Event
+  30:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   61  ACPI:Event
+  31:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   62  ACPI:Event
+  32:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   58  ACPI:Event
+  33:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   59  ACPI:Event
+  34:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio    2  ACPI:Event
+  35:          0          0          0          0          0          0         12          0          0          0          0          0  amd_gpio   49  ACPI:Event
+  36:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   17  ACPI:Event
+  37:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   11  ACPI:Event
+  38:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   18  ACPI:Event
+  39:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   24  ACPI:Event
+  40:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   68  ACPI:Event
+  41:          0          0          0          0          0          0          0          0          0          0          0          0  amd_gpio   54  ACPI:Event
+  42:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSI-0000:00:02.2    0-edge      PCIe PME
+  43:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSI-0000:00:02.4    0-edge      PCIe PME
+  44:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSI-0000:00:08.1    0-edge      PCIe PME
+  45:          0          0          0          0          0          0          1          0          0          0          0          0  amd_gpio    9  ELAN0307:00
+  47:        201          0          0          0          0          0          0          0          0          5          0          0  IR-PCI-MSIX-0000:03:00.3    0-edge      xhci_hcd
+  56:          0        849          0          0       4213          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:03:00.4    0-edge      xhci_hcd
+  65:          0          0         30          0          0          0          0         40          0          8        128          0  IR-PCI-MSIX-0000:02:00.0    0-edge      nvme0q0
+  66:      12113          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    1-edge      nvme0q1
+  67:          0       7248          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    2-edge      nvme0q2
+  68:          0          0      23614          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    3-edge      nvme0q3
+  69:          0          0          0      10503          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    4-edge      nvme0q4
+  70:          0          0          0          0      11049          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    5-edge      nvme0q5
+  71:          0          0          0          0          0       5462          0          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    6-edge      nvme0q6
+  72:          0          0          0          0          0          0      17850          0          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    7-edge      nvme0q7
+  73:          0          0          0          0          0          0          0       7101          0          0          0          0  IR-PCI-MSIX-0000:02:00.0    8-edge      nvme0q8
+  74:          0          0          0          0          0          0          0          0      13325          0          0          0  IR-PCI-MSIX-0000:02:00.0    9-edge      nvme0q9
+  75:          0          0          0          0          0          0          0          0          0       8098          0          0  IR-PCI-MSIX-0000:02:00.0   10-edge      nvme0q10
+  76:          0          0          0          0          0          0          0          0          0          0      10888          0  IR-PCI-MSIX-0000:02:00.0   11-edge      nvme0q11
+  77:          0          0          0          0          0          0          0          0          0          0          0       6042  IR-PCI-MSIX-0000:02:00.0   12-edge      nvme0q12
+  79:          0          0          0          0          0          0          0          0          0          0          0          0  IR-PCI-MSIX-0000:03:00.2    0-edge      psp-1
+  82:          0          0          0          0        238          0          0          0          0          0          0          0  IR-PCI-MSI-0000:03:00.5    0-edge      ACP_PDM_IRQ
+  84:          0          0          0          0          0          0          0        442          0          0          0     347652  IR-PCI-MSI-0000:01:00.0    0-edge      mt7921e
+  85:          0          0          0          0          0        133          0          0          0          0          0          0  IR-PCI-MSI-0000:03:00.1    0-edge      snd_hda_intel:card0
+  86:          0          0          0          0          0          0        763          0          0          0          0          0  IR-PCI-MSI-0000:03:00.6    0-edge      snd_hda_intel:card1
+  87:          0          0          0          0          0          0          0          0       1435     100558          0          0  IR-PCI-MSIX-0000:03:00.0    0-edge      amdgpu
+ NMI:         10          6         13          8          7          4         13          8          9          5          8          5   Non-maskable interrupts
+ LOC:     618528     315452     569135     322961     570545     290560     552481     326343     557271     303391     556648     477588   Local timer interrupts
+ SPU:          0          0          0          0          0          0          0          0          0          0          0          0   Spurious interrupts
+ PMI:         10          6         13          8          7          4         13          8          9          5          8          5   Performance monitoring interrupts
+ IWI:          0          0          0          0          0          0          0          0         89      11642          0          0   IRQ work interrupts
+ RTR:          0          0          0          0          0          0          0          0          0          0          0          0   APIC ICR read retries
+ RES:      20757       9619      23823      22795      25681      13293      20937       8832      24593      10729      22340      12971   Rescheduling interrupts
+ CAL:     577343     335068     406374     394381     398450     216766     397945     263619     391673     233269     384069     199947   Function call interrupts
+ TLB:      44429      34581      39150      36304      44618      32836      46844      33920      42144      35044      37995      34601   TLB shootdowns
+ TRM:          0          0          0          0          0          0          0          0          0          0          0          0   Thermal event interrupts
+ THR:          0          0          0          0          0          0          0          0          0          0          0          0   Threshold APIC interrupts
+ DFR:          0          0          0          0          0          0          0          0          0          0          0          0   Deferred Error APIC interrupts
+ MCE:          0          0          0          0          0          0          0          0          0          0          0          0   Machine check exceptions
+ MCP:          3          3          3          3          3          3          3          3          3          3          3          3   Machine check polls
+ ERR:          0
+ MIS:          0
+ PIN:          0          0          0          0          0          0          0          0          0          0          0          0   Posted-interrupt notification event
+ NPI:          0          0          0          0          0          0          0          0          0          0          0          0   Nested posted-interrupt event
+ PIW:          0          0          0          0          0          0          0          0          0          0          0          0   Posted-interrupt wakeup event
+=== softirq counters ===
+                    CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       CPU8       CPU9       CPU10      CPU11      
+          HI:          9        560          0          2       4213          0          0          2          0          3          0          3
+       TIMER:      27023      19832      21499      12784      20740      13650      18546      14574      18054      14367      17128      43186
+      NET_TX:          0          1          3          1          0          2          2          2          2         13          3          2
+      NET_RX:      23409      14384      23670      14721      20081      11409      23136      16561      21507      12733      20009     122934
+       BLOCK:       1084        699        661        342       1011        232        580        598        592       1196       1005        566
+    IRQ_POLL:          0          0          0          0          0          0          0          0          0          0          0          0
+     TASKLET:      46337      17013      21284       3802      25559      27090      11878       5667      12785       2973       9583     566320
+       SCHED:     270596     151582     116797      77404     100044      53826     103783      65085     102785      57326      97623     104714
+     HRTIMER:          0          0          0          0          0          0          0          0          0          0          0          0
+         RCU:     157660      93564     157011     110609     134816      77655     152523     102955     140364      89655     136706     137999
+=== background sync/indexing/updates candidates ===
+  22959       1 root     snapd            6.9  0.3 Ssl      202
+   1156     927 dean     gnome-shell      3.9  1.8 Ssl      698
+   1841    1156 dean     firefox          3.7  2.5 Sl       692
+   1521     927 dean     tracker-miner-f  0.2  0.2 SNsl     696
+   1213     927 dean     gnome-shell-cal  0.0  0.1 Sl       697
+   1294       1 root     packagekitd      0.0  0.1 Ssl      697
+=== user service units ===
+UNIT                                                LOAD   ACTIVE SUB     DESCRIPTION
+dbus.service                                        loaded active running D-Bus User Message Bus
+dconf.service                                       loaded active running User preferences database
+evolution-addressbook-factory.service               loaded active running Evolution address book service
+evolution-calendar-factory.service                  loaded active running Evolution calendar service
+evolution-source-registry.service                   loaded active running Evolution source registry
+gnome-session-manager@ubuntu.service                loaded active running GNOME Session Manager (session: ubuntu)
+gnome-session-monitor.service                       loaded active running Monitor Session leader for GNOME Session
+gnome-terminal-server.service                       loaded active running GNOME Terminal Server
+gvfs-afc-volume-monitor.service                     loaded active running Virtual filesystem service - Apple File Conduit monitor
+gvfs-daemon.service                                 loaded active running Virtual filesystem service
+gvfs-goa-volume-monitor.service                     loaded active running Virtual filesystem service - GNOME Online Accounts monitor
+gvfs-gphoto2-volume-monitor.service                 loaded active running Virtual filesystem service - digital camera monitor
+gvfs-metadata.service                               loaded active running Virtual filesystem metadata service
+gvfs-mtp-volume-monitor.service                     loaded active running Virtual filesystem service - Media Transfer Protocol monitor
+gvfs-udisks2-volume-monitor.service                 loaded active running Virtual filesystem service - disk device monitor
+org.freedesktop.IBus.session.GNOME.service          loaded active running IBus Daemon for GNOME
+org.gnome.SettingsDaemon.A11ySettings.service       loaded active running GNOME accessibility service
+org.gnome.SettingsDaemon.Color.service              loaded active running GNOME color management service
+org.gnome.SettingsDaemon.Datetime.service           loaded active running GNOME date & time service
+org.gnome.SettingsDaemon.Housekeeping.service       loaded active running GNOME maintenance of expirable data service
+org.gnome.SettingsDaemon.Keyboard.service           loaded active running GNOME keyboard configuration service
+org.gnome.SettingsDaemon.MediaKeys.service          loaded active running GNOME keyboard shortcuts service
+org.gnome.SettingsDaemon.Power.service              loaded active running GNOME power management service
+org.gnome.SettingsDaemon.PrintNotifications.service loaded active running GNOME printer notifications service
+org.gnome.SettingsDaemon.Rfkill.service             loaded active running GNOME RFKill support service
+org.gnome.SettingsDaemon.ScreensaverProxy.service   loaded active running GNOME FreeDesktop screensaver service
+org.gnome.SettingsDaemon.Sharing.service            loaded active running GNOME file sharing service
+org.gnome.SettingsDaemon.Smartcard.service          loaded active running GNOME smartcard service
+org.gnome.SettingsDaemon.Sound.service              loaded active running GNOME sound sample caching service
+org.gnome.SettingsDaemon.Wacom.service              loaded active running GNOME Wacom tablet support service
+org.gnome.SettingsDaemon.XSettings.service          loaded active running GNOME XSettings service
+org.gnome.Shell@wayland.service                     loaded active running GNOME Shell on Wayland
+pipewire-media-session.service                      loaded active running PipeWire Media Session Manager
+pipewire.service                                    loaded active running PipeWire Multimedia Service
+pulseaudio.service                                  loaded active running Sound Service
+tracker-miner-fs-3.service                          loaded active running Tracker file system data miner
+xdg-desktop-portal-gnome.service                    loaded active running Portal service (GNOME implementation)
+xdg-desktop-portal-gtk.service                      loaded active running Portal service (GTK/GNOME implementation)
+xdg-desktop-portal.service                          loaded active running Portal service
+xdg-document-portal.service                         loaded active running flatpak document portal service
+xdg-permission-store.service                        loaded active running sandboxed app permission store
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+41 loaded units listed.
+=== host timestamp vs Kubernetes node lease and events ===
+2026-10-03T22:05:27+07:00
+apiVersion: coordination.k8s.io/v1
+kind: Lease
+metadata:
+  creationTimestamp: "2026-08-19T14:59:01Z"
+  name: dean-modern-14-c5m
+  namespace: kube-node-lease
+  ownerReferences:
+  - apiVersion: v1
+    kind: Node
+    name: dean-modern-14-c5m
+    uid: 6150b259-e690-402e-b533-da0d9735a9dc
+  resourceVersion: "278963"
+  uid: b23653b3-be4e-4f99-bc3f-be26bb5a81c3
+spec:
+  holderIdentity: dean-modern-14-c5m
+  leaseDurationSeconds: 40
+  renewTime: "2026-10-03T21:54:12.274757Z"
+NAMESPACE      LAST SEEN   TYPE      REASON                           OBJECT                                                          MESSAGE
+istio-system   5m23s       Warning   FailedScheduling                 pod/istiod-59d575f656-2kzc5                                     0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+kube-system    5m22s       Warning   FailedScheduling                 pod/local-path-provisioner-58d557dc48-scbww                     0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+monitoring     5m23s       Warning   FailedScheduling                 pod/kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj    0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+kube-system    5m23s       Warning   FailedScheduling                 pod/traefik-59b7647586-8qxtk                                    0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+monitoring     5m21s       Warning   FailedScheduling                 pod/kube-prometheus-stack-operator-76d8dd58c6-z9t22             0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+monitoring     5m22s       Warning   FailedScheduling                 pod/kube-prometheus-stack-grafana-7b84f574d9-qqd5r              0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+kube-system    5m21s       Warning   FailedScheduling                 pod/coredns-54996dc9b4-qnn8w                                    0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+kube-system    5m22s       Warning   FailedScheduling                 pod/metrics-server-5b9b894ddc-mjr4n                             0/1 nodes are available: 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+default        <invalid>   Normal    Starting                         node/dean-modern-14-c5m                                         
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-nssf                            failed to get cpu utilization: missing request for cpu in container open5gs-nssf of Pod open5gs-nssf-6569f8b766-gm5xb
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-pcf                             failed to get cpu utilization: missing request for cpu in container open5gs-pcf of Pod open5gs-pcf-5d586c5858-blshv
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-smf                             failed to get cpu utilization: missing request for cpu in container open5gs-smf of Pod open5gs-smf-78bfd4858c-5pbsk
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-amf                             failed to get cpu utilization: missing request for cpu in container open5gs-amf of Pod open5gs-amf-57ff9cc787-hjhth
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-udm                             failed to get cpu utilization: missing request for cpu in container open5gs-udm of Pod open5gs-udm-577f57f9c4-2b9fr
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-scp                             failed to get cpu utilization: missing request for cpu in container open5gs-scp of Pod open5gs-scp-cf447dc97-mx9jh
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-udr                             failed to get cpu utilization: missing request for cpu in container open5gs-udr of Pod open5gs-udr-6d5d7bcdfb-h8gvt
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-nrf                             failed to get cpu utilization: missing request for cpu in container open5gs-nrf of Pod open5gs-nrf-845b79f978-wvnh4
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-ausf                            failed to get cpu utilization: missing request for cpu in container open5gs-ausf of Pod open5gs-ausf-7987f64874-vmp2v
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-upf                             failed to get cpu utilization: missing request for cpu in container open5gs-upf of Pod open5gs-upf-dd99cb4c7-6hrw9
+open5gs        3d15h       Warning   FailedGetResourceMetric          horizontalpodautoscaler/open5gs-bsf                             failed to get cpu utilization: missing request for cpu in container open5gs-bsf of Pod open5gs-bsf-5c87d45ccd-49pnv
+open5gs        3d15h       Warning   FailedGetScale                   horizontalpodautoscaler/ueransim-gnb                            statefulsets.apps "ueransim-gnb" not found
+istio-system   10m         Warning   NodeNotReady                     pod/istiod-59d575f656-s2t4m                                     Node is not ready
+monitoring     10m         Warning   FailedToUpdateEndpointSlices     service/kube-prometheus-stack-prometheus-node-exporter          Error updating Endpoint Slices for Service monitoring/kube-prometheus-stack-prometheus-node-exporter: failed to update kube-prometheus-stack-prometheus-node-exporter-4xgp2 EndpointSlice for Service monitoring/kube-prometheus-stack-prometheus-node-exporter: Unauthorized
+monitoring     10m         Warning   NodeNotReady                     pod/kube-prometheus-stack-kube-state-metrics-f86c785bd-8z84z    Node is not ready
+monitoring     10m         Warning   NodeNotReady                     pod/kube-prometheus-stack-operator-76d8dd58c6-dhpxg             Node is not ready
+monitoring     10m         Warning   NodeNotReady                     pod/kube-prometheus-stack-prometheus-node-exporter-mkds2        Node is not ready
+kube-system    10m         Warning   NodeNotReady                     pod/local-path-provisioner-58d557dc48-5tld6                     Node is not ready
+default        10m         Normal    NodeNotReady                     node/dean-modern-14-c5m                                         Node dean-modern-14-c5m status is now: NodeNotReady
+open5gs        10m         Warning   NodeNotReady                     pod/open5gs-upf-dd99cb4c7-6hrw9                                 Node is not ready
+kube-system    10m         Warning   NodeNotReady                     pod/traefik-59b7647586-pff2z                                    Node is not ready
+kube-system    10m         Warning   NodeNotReady                     pod/coredns-54996dc9b4-5mdw5                                    Node is not ready
+kube-system    10m         Warning   NodeNotReady                     pod/svclb-traefik-08e59a80-hqbvq                                Node is not ready
+monitoring     10m         Warning   FailedToUpdateEndpoint           endpoints/kube-prometheus-stack-prometheus-node-exporter        Failed to update endpoint monitoring/kube-prometheus-stack-prometheus-node-exporter: Unauthorized
+kube-system    10m         Warning   UnAvailableLoadBalancer          service/traefik                                                 There are no available nodes for LoadBalancer

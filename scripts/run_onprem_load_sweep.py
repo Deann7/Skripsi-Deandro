@@ -63,6 +63,9 @@ def wait_rollout(deployment, timeout=180):
 
 
 def validate_cluster():
+    # Fail early when Wi-Fi changed and K3s advertises an unassigned local IP.
+    from ensure_onprem_node_address import ensure
+    ensure(apply=False)
     node_ready = kubectl("get", "nodes", "-o", "json")
     nodes = json.loads(node_ready)["items"]
     if not nodes or not any(c["type"] == "Ready" and c["status"] == "True"
@@ -105,6 +108,32 @@ def patch_deployment(name, patch):
     kubectl("-n", NAMESPACE, "patch", "deployment", name, "--type=strategic", "-p", json.dumps(patch))
 
 
+def wait_amf_endpoint_stable(timeout=180):
+    """Do not let a new gNB connect to a draining AMF (publishNotReadyAddresses).
+
+    Kubernetes can report rollout complete while old pods still terminate.
+    Wait for exactly one Ready AMF and for its NGAP endpoint to be the only
+    service target before starting the simulator association.
+    """
+    deadline = time.monotonic() + timeout
+    selector = "app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=amf"
+    while time.monotonic() < deadline:
+        pods = json.loads(kubectl('-n', NAMESPACE, 'get', 'pods', '-l', selector, '-o', 'json'))['items']
+        live = [p for p in pods if not p['metadata'].get('deletionTimestamp')]
+        if len(pods) == len(live) == 1:
+            pod = live[0]
+            statuses = pod.get('status', {}).get('containerStatuses', [])
+            if statuses and all(c.get('ready') for c in statuses):
+                slices = json.loads(kubectl('-n', NAMESPACE, 'get', 'endpointslices', '-l',
+                                            'kubernetes.io/service-name=open5gs-amf-ngap', '-o', 'json'))['items']
+                targets = [e for item in slices for e in item.get('endpoints', [])]
+                if targets and all(e.get('targetRef', {}).get('name') == pod['metadata']['name']
+                                   and not e.get('conditions', {}).get('terminating', False) for e in targets):
+                    return
+        time.sleep(1)
+    raise TimeoutError('AMF still draining or NGAP endpoints not stable; refusing gNB restart')
+
+
 def set_condition(condition):
     annotation = "false" if condition == "baseline_no_mtls" else None
     for deployment in NF_DEPLOYMENTS:
@@ -122,6 +151,7 @@ def set_condition(condition):
                        "open5gs-amf"):
         kubectl("-n", NAMESPACE, "rollout", "restart", f"deployment/{deployment}")
         wait_rollout(deployment, timeout=180)
+    wait_amf_endpoint_stable()
     # UERANSIM does not retry NG Setup after AMF disappears.  Delete the pod
     # only after AMF is fully re-registered, then wait for a fresh association.
     kubectl("-n", NAMESPACE, "delete", "pod", "-l", "app.kubernetes.io/component=gnb", "--wait=false")
@@ -139,7 +169,8 @@ def set_ue_count(count):
 
 def get_ue_pod():
     data = json.loads(kubectl("-n", NAMESPACE, "get", "pods", "-l", UE_SELECTOR, "-o", "json"))
-    pods = [p for p in data["items"] if p.get("status", {}).get("phase") == "Running"]
+    pods = [p for p in data["items"] if p.get("status", {}).get("phase") == "Running"
+            and not p["metadata"].get("deletionTimestamp")]
     if not pods:
         raise RuntimeError("pod UE Running tidak ditemukan")
     return pods[0]["metadata"]["name"]

@@ -1,0 +1,43 @@
+2026-10-07T10:18:24+07:00
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+wlp1s0           UP             10.11.227.7/19 fe80::6212:466:23f5:1e59/64 
+flannel.1        UNKNOWN        10.42.0.0/32 fe80::50b6:f1ff:fe89:59e5/64 
+cni0             UP             10.42.0.1/24 fe80::b423:78ff:fed8:e023/64 
+vethb91480c1@if2 UP             fe80::b001:24ff:fe7c:bb23/64 
+vethb0ddf5f4@if2 UP             fe80::78c8:b4ff:fe0b:bddc/64 
+veth78f724b1@if2 UP             fe80::6465:fcff:fe0a:c6fd/64 
+veth98b9c53f@if2 UP             fe80::7054:34ff:fe87:fdd0/64 
+vetha332bb4c@if2 UP             fe80::9e:f1ff:fe45:1a02/64 
+veth96ea7fdf@if2 UP             fe80::185a:eaff:fe11:f780/64 
+veth444d9c4c@if2 UP             fe80::d8df:bfff:fe3f:c841/64 
+vethdcbb6f71@if2 UP             fe80::b09f:92ff:feab:7c00/64 
+vethfbf6f802@if2 UP             fe80::20c1:87ff:fe2a:ae09/64 
+veth539854bb@if2 UP             fe80::2c08:5ff:fe12:6885/64 
+veth1bf5da4e@if2 UP             fe80::828:9fff:fed4:fdaf/64 
+vethceb3b3df@if2 UP             fe80::6802:3fff:fec7:f01d/64 
+vethc21ce85d@if2 UP             fe80::d070:c7ff:fec6:8a52/64 
+vethd7ac1de9@if2 UP             fe80::808e:2cff:fef0:15dd/64 
+veth5c887464@if2 UP             fe80::ece5:ceff:fe2a:a8d6/64 
+veth2bb21ccc@if2 UP             fe80::50a1:aff:fe0f:f2e/64 
+veth8bc9c788@if2 UP             fe80::a84a:1ff:fef2:8fc3/64 
+veth37fbb2f7@if2 UP             fe80::a413:b0ff:fe94:5734/64 
+vethf4ea9e79@if2 UP             fe80::b8a3:d4ff:fea9:5b72/64 
+veth0915cbc7@if2 UP             fe80::28ee:5cff:fe78:5d90/64 
+vethf8654f47@if2 UP             fe80::805:25ff:fecd:93d7/64 
+veth2b69c6e7@if2 UP             fe80::745e:35ff:feb9:7c29/64 
+vetha87936b5@if2 UP             fe80::d8ff:15ff:fe20:abd3/64 
+vethed04be43@if2 UP             fe80::7ca0:3aff:fe40:2172/64 
+veth6d524431@if2 UP             fe80::882c:c6ff:fe12:c28b/64 
+vetha955a913@if2 UP             fe80::688e:23ff:fe4c:453e/64 
+default via 10.11.224.1 dev wlp1s0 proto dhcp metric 600 
+10.11.224.0/19 dev wlp1s0 proto kernel scope link src 10.11.227.7 metric 600 
+10.42.0.0/24 dev cni0 proto kernel scope link src 10.42.0.1 
+169.254.0.0/16 dev flannel.1 scope link metric 1000 
+NAME                 STATUS   ROLES           AGE   VERSION        INTERNAL-IP    EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION              CONTAINER-RUNTIME
+dean-modern-14-c5m   Ready    control-plane   48d   v1.36.3+k3s1   192.168.1.30   <none>        Ubuntu 22.04.5 LTS   6.8.0-138-generic (amd64)   containerd://2.3.2-k3s2
+Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
+NAME         ENDPOINTS           AGE
+kubernetes   192.168.1.30:6443   48d
+total 29060
+-rw------- 1 root root   409214 Oct  7 10:03 server-config.tar.gz
+-rw------- 1 root root 29347840 Oct  7 10:01 state.db

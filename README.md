@@ -32,3 +32,40 @@ reports/    Laporan tertulis per tahap eksperimen
 Tahap 1 (baseline, bare-metal), Tahap 2 (Istio mTLS on-prem, mode PERMISSIVE), dan Tahap 3 (replikasi ke AKS) selesai — lihat [reports/tahap1-baseline.md](reports/tahap1-baseline.md), [reports/tahap2-mtls.md](reports/tahap2-mtls.md), dan status eksekusi Tahap 3 di [reports/tahap3-aks-plan.md](reports/tahap3-aks-plan.md) (laporan naratif lengkap Tahap 3 menyusul).
 
 Overhead attach total mTLS PERMISSIVE: **+193.8%** on-prem, **+195.1%** AKS (keduanya signifikan secara statistik, Mann-Whitney U p≈0, effect size maksimum) — overhead relatif konsisten lintas platform. STRICT mTLS gagal identik di kedua platform karena keterbatasan arsitektur service discovery Open5GS (pod IP langsung, tidak kompatibel dengan STRICT). Tahap 4 (sweep beban UE) berikutnya.
+
+## Pilot mitigasi variasi latency on-prem
+
+`run_variance_mitigation.py` menguji 2 UE, lima run per kondisi keamanan,
+untuk tiga perlakuan host: kondisi awal, penghentian service update/indexing
+non-esensial, dan tambahan governor CPU `performance`. NF dikonfigurasi pada
+batas pergantian keamanan; setiap run terukur hanya merekreasi pod UE.
+Governor dan service selalu dipulihkan; kernel/CPU isolation/IRQ affinity tidak
+berubah. Trace CPU host dan resource CRI simulator melengkapi log UE/core,
+resource NF/sidecar, event Kubernetes, serta status restart/Ready per run.
+
+Jalankan dari direktori project memakai folder hasil baru:
+
+```bash
+sudo env KUBECONFIG=/home/dean/.kube/config python3 scripts/run_variance_mitigation.py \
+  --output-dir results/variance_mitigation_TANGGAL_JAM --repetitions 5
+python3 scripts/analyze_variance_mitigation.py results/variance_mitigation_TANGGAL_JAM
+```
+
+Ringkasan yang dibaca adalah `hasil_utama.csv`; `run_level.csv` mempertahankan
+run sebagai unit analisis. Lima run adalah pilot, sehingga p95 dan SD belum
+presisi dan perbedaan antarperlakuan tidak otomatis membuktikan penyebab.
+Kampanye berhenti jika attach, kesiapan core, atau pengukuran resource gagal.
+
+Node lokal tetap mengiklankan `192.168.1.30`. Jika Wi-Fi berubah, helper
+`ensure_onprem_node_address.py --apply` memasang IP yang hilang pada loopback,
+tanpa restart K3s atau pemutusan Wi-Fi. Runner memanggil helper ini setelah
+memastikan konteks adalah cluster K3s lokal yang tepat. Alias hanya bertahan
+sampai reboot; pertahankan selama host tidak memiliki IP node pada interface
+lain. Ini pemulihan konektivitas kontrol cluster, bukan perlakuan latency.
+
+Pemulihan host manual jika proses terputus:
+
+```bash
+sudo python3 scripts/restore_variance_host.py \
+  results/variance_mitigation_TANGGAL_JAM/treatment_state.json
+```

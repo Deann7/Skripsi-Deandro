@@ -1,0 +1,40 @@
+drainDuration: 45s
+proxyAdminPort: 15000
+serviceCluster: istio-proxy
+statNameLength: 189
+statusPort: 15020
+terminationDrainDuration: 5s
+
+2026-10-07T03:18:49.535270Z	info	JWT policy is third-party-jwt
+2026-10-07T03:18:49.535279Z	info	using credential fetcher of JWT type in cluster.local trust domain
+2026-10-07T03:18:49.739059Z	info	Starting default Istio SDS Server
+2026-10-07T03:18:49.739037Z	info	Opening status port 15020
+2026-10-07T03:18:49.739102Z	info	CA Endpoint istiod.istio-system.svc:15012, provider Citadel
+2026-10-07T03:18:49.739143Z	info	Using CA istiod.istio-system.svc:15012 cert with certs: var/run/secrets/istio/root-cert.pem
+2026-10-07T03:18:49.740116Z	info	xdsproxy	Initializing with upstream address "istiod.istio-system.svc:15012" and cluster "Kubernetes"
+2026-10-07T03:18:49.742541Z	info	Pilot SAN: [istiod.istio-system.svc]
+2026-10-07T03:18:49.746036Z	info	sds	Starting SDS grpc server
+2026-10-07T03:18:49.746067Z	info	sds	Starting SDS server for workload certificates, will listen on "var/run/secrets/workload-spiffe-uds/socket"
+2026-10-07T03:18:49.746222Z	info	starting Http service at 127.0.0.1:15004
+2026-10-07T03:18:49.746757Z	info	Starting proxy agent
+2026-10-07T03:18:49.746845Z	info	Envoy command: [-c etc/istio/proxy/envoy-rev.json --drain-time-s 45 --drain-strategy immediate --local-address-ip-version v4 --file-flush-interval-msec 1000 --disable-hot-restart --allow-unknown-static-fields -l warning --component-log-level misc:error --concurrency 2]
+2026-10-07T03:18:49.820949Z	warning	envoy main external/envoy/source/server/server.cc:852	Usage of the deprecated runtime key overload.global_downstream_max_connections, consider switching to `envoy.resource_monitors.global_downstream_max_connections` instead.This runtime key will be removed in future.	thread=13
+2026-10-07T03:18:49.821306Z	warning	envoy main external/envoy/source/server/server.cc:948	There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.global_downstream_max_connections` resource monitor.	thread=13
+2026-10-07T03:18:49.827636Z	info	xdsproxy	connected to delta upstream XDS server: istiod.istio-system.svc:15012	id=1
+2026-10-07T03:18:49.875801Z	info	ads	ADS: new connection for node:1
+2026-10-07T03:18:49.876550Z	info	ads	ADS: new connection for node:2
+2026-10-07T03:18:49.909436Z	info	cache	generated new workload certificate	resourceName=default latency=168.976161ms ttl=23h59m59.090573515s
+2026-10-07T03:18:49.909507Z	info	cache	Root cert has changed, start rotating root cert
+2026-10-07T03:18:49.909575Z	info	cache	returned workload certificate from cache	ttl=23h59m59.090431805s
+2026-10-07T03:18:49.909589Z	info	cache	returned workload trust anchor from cache	ttl=23h59m59.090415602s
+2026-10-07T03:18:49.909740Z	info	cache	returned workload trust anchor from cache	ttl=23h59m59.090306928s
+2026-10-07T03:18:49.910204Z	info	cache	returned workload trust anchor from cache	ttl=23h59m59.089799248s
+2026-10-07T03:18:50.729736Z	info	Readiness succeeded in 1.199218996s
+2026-10-07T03:18:50.730214Z	info	Envoy proxy is ready
+[2026-10-07T03:19:00.116Z] "- - -" 0 UH - - "-" 0 0 0 - "-" "-" "-" "-" "-" outbound|27017||open5gs-mongodb.open5gs.svc.cluster.local - 10.43.10.134:27017 10.42.0.75:56320 - -
+[2026-10-07T03:19:21.114Z] "PUT /nnrf-nfm/v1/nf-instances/e364657c-c1fd-41f1-999d-f539222d42ee HTTP/2" 503 URX,UF upstream_reset_before_response_started{remote_connection_failure|TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end} - "TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end" 1330 239 69 - "-" "PCF" "071024d7-fee4-4012-9729-601f81f0a8a5" "open5gs-scp-sbi:7777" "10.42.0.66:7777" outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local - 10.43.41.37:7777 10.42.0.75:49440 - default
+[2026-10-07T03:19:32.124Z] "PUT /nnrf-nfm/v1/nf-instances/e364657c-c1fd-41f1-999d-f539222d42ee HTTP/2" 503 URX,UF upstream_reset_before_response_started{remote_connection_failure|TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end} - "TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end" 1330 239 17 - "-" "PCF" "2300106c-7e90-4f0f-87d2-e8ca1affe069" "open5gs-scp-sbi:7777" "10.42.0.66:7777" outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local - 10.43.41.37:7777 10.42.0.75:49440 - default
+[2026-10-07T03:19:43.125Z] "PUT /nnrf-nfm/v1/nf-instances/e364657c-c1fd-41f1-999d-f539222d42ee HTTP/2" 503 URX,UF upstream_reset_before_response_started{remote_connection_failure|TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end} - "TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end" 1330 239 56 - "-" "PCF" "6add6c19-3eac-4a97-96c4-876152748823" "open5gs-scp-sbi:7777" "10.42.0.66:7777" outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local - 10.43.41.37:7777 10.42.0.75:49440 - default
+[2026-10-07T03:19:54.128Z] "PUT /nnrf-nfm/v1/nf-instances/e364657c-c1fd-41f1-999d-f539222d42ee HTTP/2" 503 URX,UF upstream_reset_before_response_started{remote_connection_failure|TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end} - "TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end" 1330 239 13 - "-" "PCF" "b5130319-e81a-4bf1-a41b-74843183dc3c" "open5gs-scp-sbi:7777" "10.42.0.66:7777" outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local - 10.43.41.37:7777 10.42.0.75:49440 - default
+[2026-10-07T03:20:05.132Z] "PUT /nnrf-nfm/v1/nf-instances/e364657c-c1fd-41f1-999d-f539222d42ee HTTP/2" 503 URX,UF upstream_reset_before_response_started{remote_connection_failure|TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end} - "TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end" 1330 239 31 - "-" "PCF" "b8d8d299-0d5e-4c6f-be11-a94439c4a24c" "open5gs-scp-sbi:7777" "10.42.0.66:7777" outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local - 10.43.41.37:7777 10.42.0.75:49440 - default
+[2026-10-07T03:20:16.137Z] "PUT /nnrf-nfm/v1/nf-instances/e364657c-c1fd-41f1-999d-f539222d42ee HTTP/2" 503 URX,UF upstream_reset_before_response_started{remote_connection_failure|TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end} - "TLS_error:|268435581:SSL_routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED:TLS_error_end" 1330 239 10 - "-" "PCF" "9cd85836-fd1d-474c-9855-fb6a2fe6fc77" "open5gs-scp-sbi:7777" "10.42.0.66:7777" outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local - 10.43.41.37:7777 10.42.0.75:49440 - default

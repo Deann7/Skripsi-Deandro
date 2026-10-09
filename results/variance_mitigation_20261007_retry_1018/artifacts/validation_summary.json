@@ -1,0 +1,17 @@
+{
+  "measured_runs": 30,
+  "successful_ue_attaches": 60,
+  "core_status_stable_all_runs": true,
+  "cri_cpu_intervals_valid_all_runs": true,
+  "mutual_tls_classifier_revalidated": true,
+  "irq_affinity_manually_modified": false,
+  "irqbalance_active": true,
+  "observed_irq_affinity_changes": [
+    {
+      "file": "/proc/irq/66/smp_affinity_list",
+      "before": "8",
+      "after": "5"
+    }
+  ],
+  "restore_errors": []
+}

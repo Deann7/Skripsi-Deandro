@@ -1,0 +1,458 @@
+=== timestamp/host ===
+2026-10-07T09:56:44+07:00
+ 09:56:44 up 3 days, 12:03,  1 user,  load average: 1.00, 1.20, 1.29
+Linux dean-Modern-14-C5M 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+6.8.0-138-generic
+none
+=== CPU/RAM/governor ===
+12
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 5 5625U with Radeon Graphics
+CPU family:                              25
+Model:                                   80
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+Stepping:                                0
+CPU max MHz:                             4388.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                4591.65
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor smca fsrm debug_swap ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               192 KiB (6 instances)
+L1i cache:                               192 KiB (6 instances)
+L2 cache:                                3 MiB (6 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.4Gi       3.9Gi        53Mi       6.7Gi        10Gi
+Swap:          2.0Gi          0B       2.0Gi
+1.00 1.20 1.29 2/1761 193667
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu10/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu11/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu4/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu5/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu6/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu7/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu8/cpufreq/scaling_governor powersave
+/sys/devices/system/cpu/cpu9/cpufreq/scaling_governor powersave
+=== current top CPU ===
+    PID    PPID COMMAND         %CPU %MEM STAT ELAPSED
+ 193224    1841 Web Content      0.4  0.4 Sl        22
+   1703       1 k3s-server       0.3  7.2 Ssl   302573
+ 193110  168610 kube-state-metr  0.2  0.2 Ssl       24
+   1236     927 gvfs-udisks2-vo  0.1  0.0 Ssl   302575
+   1806    1703 containerd       0.1  1.4 Sl    302570
+ 182473    1156 gjs              0.1  0.4 Sl       451
+ 192324    1841 Web Content      0.1  0.4 Sl        59
+      1       0 systemd          0.0  0.1 Ss    302583
+      2       0 kthreadd         0.0  0.0 S     302583
+      3       2 pool_workqueue_  0.0  0.0 S     302583
+      4       2 kworker/R-rcu_g  0.0  0.0 I<    302583
+      5       2 kworker/R-rcu_p  0.0  0.0 I<    302583
+      6       2 kworker/R-slub_  0.0  0.0 I<    302583
+      7       2 kworker/R-netns  0.0  0.0 I<    302583
+     10       2 kworker/0:0H-ev  0.0  0.0 I<    302583
+     12       2 kworker/R-mm_pe  0.0  0.0 I<    302583
+     13       2 rcu_tasks_kthre  0.0  0.0 I     302583
+     14       2 rcu_tasks_rude_  0.0  0.0 I     302583
+     15       2 rcu_tasks_trace  0.0  0.0 I     302583
+     16       2 ksoftirqd/0      0.0  0.0 S     302583
+     17       2 rcu_preempt      0.0  0.0 I     302583
+     18       2 migration/0      0.0  0.0 S     302583
+     19       2 idle_inject/0    0.0  0.0 S     302583
+     20       2 cpuhp/0          0.0  0.0 S     302583
+     21       2 cpuhp/2          0.0  0.0 S     302583
+=== relevant service states ===
+Id=k3s.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=containerd.service
+LoadState=not-found
+ActiveState=inactive
+SubState=dead
+Id=unattended-upgrades.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=packagekit.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=cron.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=gdm.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=cups.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=cups-browsed.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=snapd.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+Id=power-profiles-daemon.service
+LoadState=loaded
+ActiveState=active
+SubState=running
+tracker-miner-fs-3.service                          loaded active running Tracker file system data miner
+=== K3s version / time ===
+k3s version v1.36.3+k3s1 (5aed4d7b)
+go version go1.26.5
+               Local time: Wed 2026-10-07 09:56:45 WIB
+           Universal time: Wed 2026-10-07 02:56:45 UTC
+                 RTC time: Wed 2026-10-07 02:56:45
+                Time zone: Asia/Jakarta (WIB, +0700)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+=== node/pods ===
+NAME                 STATUS   ROLES           AGE   VERSION        INTERNAL-IP    EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION              CONTAINER-RUNTIME
+dean-modern-14-c5m   Ready    control-plane   48d   v1.36.3+k3s1   192.168.1.30   <none>        Ubuntu 22.04.5 LTS   6.8.0-138-generic (amd64)   containerd://2.3.2-k3s2
+NAMESPACE      NAME                                                       READY   STATUS             RESTARTS        AGE     IP             NODE                 NOMINATED NODE   READINESS GATES
+istio-system   istiod-59d575f656-2kzc5                                    1/1     Running            0               3d11h   10.42.0.49     dean-modern-14-c5m   <none>           <none>
+kube-system    coredns-54996dc9b4-qnn8w                                   1/1     Running            0               3d11h   10.42.0.51     dean-modern-14-c5m   <none>           <none>
+kube-system    local-path-provisioner-58d557dc48-scbww                    1/1     Running            0               3d11h   10.42.0.56     dean-modern-14-c5m   <none>           <none>
+kube-system    metrics-server-5b9b894ddc-mjr4n                            0/1     Running            0               3d11h   10.42.0.50     dean-modern-14-c5m   <none>           <none>
+kube-system    svclb-traefik-08e59a80-hqbvq                               2/2     Running            36 (3d5h ago)   48d     10.42.0.23     dean-modern-14-c5m   <none>           <none>
+kube-system    traefik-59b7647586-8qxtk                                   1/1     Running            0               3d11h   10.42.0.53     dean-modern-14-c5m   <none>           <none>
+monitoring     alertmanager-kube-prometheus-stack-alertmanager-0          2/2     Running            0               2d14h   10.42.0.57     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-grafana-7b84f574d9-qqd5r             3/3     Running            0               3d11h   10.42.0.52     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   0/1     Running            7 (3m17s ago)   3d11h   10.42.0.54     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-operator-76d8dd58c6-z9t22            1/1     Running            0               3d11h   10.42.0.55     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-prometheus-node-exporter-mkds2       0/1     CrashLoopBackOff   72 (46s ago)    48d     192.168.1.30   dean-modern-14-c5m   <none>           <none>
+monitoring     prometheus-kube-prometheus-stack-prometheus-0              2/2     Running            0               2d14h   10.42.0.58     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-amf-57ff9cc787-nlrxw                               2/2     Running            0               2d14h   10.42.0.64     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-ausf-7987f64874-44hqg                              2/2     Running            0               2d14h   10.42.0.65     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-bsf-5c87d45ccd-5542t                               2/2     Running            0               2d14h   10.42.0.67     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nrf-845b79f978-pnt6n                               2/2     Running            0               2d14h   10.42.0.62     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nssf-6569f8b766-bjfnr                              2/2     Running            0               2d14h   10.42.0.68     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-pcf-5d586c5858-9tj9k                               1/2     CrashLoopBackOff   6 (4m11s ago)   2d14h   10.42.0.60     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-scp-cf447dc97-7bwjf                                2/2     Running            0               2d14h   10.42.0.66     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-smf-78bfd4858c-8bl7w                               2/2     Running            0               2d14h   10.42.0.61     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udm-577f57f9c4-fdb5h                               2/2     Running            0               2d14h   10.42.0.63     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udr-6d5d7bcdfb-w74tn                               1/2     CrashLoopBackOff   6 (3m28s ago)   2d14h   10.42.0.59     dean-modern-14-c5m   <none>           <none>
+=== deployment/statefulset desired/current ===
+Deployment    istio-system   istiod                                            1     1        1
+Deployment    kube-system    coredns                                           1     1        1
+Deployment    kube-system    local-path-provisioner                            1     1        1
+Deployment    kube-system    metrics-server                                    1     <none>   <none>
+Deployment    kube-system    traefik                                           1     1        1
+Deployment    monitoring     kube-prometheus-stack-grafana                     1     1        1
+Deployment    monitoring     kube-prometheus-stack-kube-state-metrics          1     <none>   <none>
+Deployment    monitoring     kube-prometheus-stack-operator                    1     1        1
+Deployment    open5gs        open5gs-amf                                       1     1        1
+Deployment    open5gs        open5gs-ausf                                      1     1        1
+Deployment    open5gs        open5gs-bsf                                       1     1        1
+Deployment    open5gs        open5gs-mongodb                                   1     <none>   <none>
+Deployment    open5gs        open5gs-nrf                                       1     1        1
+Deployment    open5gs        open5gs-nssf                                      1     1        1
+Deployment    open5gs        open5gs-pcf                                       1     <none>   <none>
+Deployment    open5gs        open5gs-scp                                       1     1        1
+Deployment    open5gs        open5gs-smf                                       1     1        1
+Deployment    open5gs        open5gs-udm                                       1     1        1
+Deployment    open5gs        open5gs-udr                                       1     <none>   <none>
+Deployment    open5gs        open5gs-upf                                       1     <none>   <none>
+Deployment    open5gs        open5gs-webui                                     1     <none>   <none>
+Deployment    open5gs        ueransim-gnb                                      1     <none>   <none>
+Deployment    open5gs        ueransim-gnb-ues                                  1     <none>   <none>
+StatefulSet   monitoring     alertmanager-kube-prometheus-stack-alertmanager   1     1        1
+StatefulSet   monitoring     prometheus-kube-prometheus-stack-prometheus       1     1        1
+=== workload endpoints ===
+Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
+NAME                       TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)             AGE   SELECTOR
+service/iperf3-server      ClusterIP   10.43.194.88    <none>        5201/TCP            42d   app=iperf3-server,security.istio.io/tlsMode=istio,service.istio.io/canonical-name=iperf3-server,service.istio.io/canonical-revision=latest
+service/open5gs-amf-ngap   ClusterIP   10.43.82.55     <none>        38412/SCTP          48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=amf
+service/open5gs-amf-sbi    ClusterIP   10.43.27.204    <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=amf
+service/open5gs-ausf-sbi   ClusterIP   10.43.123.186   <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=ausf
+service/open5gs-bsf-sbi    ClusterIP   10.43.89.48     <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=bsf
+service/open5gs-mongodb    ClusterIP   10.43.10.134    <none>        27017/TCP           48d   app.kubernetes.io/component=mongodb,app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=mongodb
+service/open5gs-nrf-sbi    ClusterIP   10.43.129.102   <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=nrf
+service/open5gs-nssf-sbi   ClusterIP   10.43.79.119    <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=nssf
+service/open5gs-pcf-sbi    ClusterIP   10.43.137.240   <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=pcf
+service/open5gs-scp-sbi    ClusterIP   10.43.41.37     <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=scp
+service/open5gs-smf-gtpc   ClusterIP   10.43.113.202   <none>        2123/UDP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-smf-gtpu   ClusterIP   10.43.221.251   <none>        2152/UDP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-smf-pfcp   ClusterIP   10.43.177.199   <none>        8805/UDP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-smf-sbi    ClusterIP   10.43.40.92     <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=smf
+service/open5gs-udm-sbi    ClusterIP   10.43.98.9      <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=udm
+service/open5gs-udr-sbi    ClusterIP   10.43.84.197    <none>        7777/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=udr
+service/open5gs-upf-gtpu   ClusterIP   10.43.6.30      <none>        2152/UDP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=upf
+service/open5gs-upf-pfcp   ClusterIP   10.43.100.117   <none>        8805/UDP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=upf
+service/open5gs-webui      ClusterIP   10.43.214.160   <none>        9999/TCP            48d   app.kubernetes.io/instance=open5gs,app.kubernetes.io/name=webui
+service/ueransim-gnb       ClusterIP   None            <none>        4997/UDP,2152/UDP   48d   app.kubernetes.io/component=gnb,app.kubernetes.io/instance=ueransim-gnb,app.kubernetes.io/name=ueransim-gnb
+
+NAME                         ENDPOINTS          AGE
+endpoints/iperf3-server      <none>             42d
+endpoints/open5gs-amf-ngap   10.42.0.64:38412   48d
+endpoints/open5gs-amf-sbi    10.42.0.64:7777    48d
+endpoints/open5gs-ausf-sbi   10.42.0.65:7777    48d
+endpoints/open5gs-bsf-sbi    10.42.0.67:7777    48d
+endpoints/open5gs-mongodb    <none>             48d
+endpoints/open5gs-nrf-sbi    10.42.0.62:7777    48d
+endpoints/open5gs-nssf-sbi   10.42.0.68:7777    48d
+endpoints/open5gs-pcf-sbi    10.42.0.60:7777    48d
+endpoints/open5gs-scp-sbi    10.42.0.66:7777    48d
+endpoints/open5gs-smf-gtpc   10.42.0.61:2123    48d
+endpoints/open5gs-smf-gtpu   10.42.0.61:2152    48d
+endpoints/open5gs-smf-pfcp   10.42.0.61:8805    48d
+endpoints/open5gs-smf-sbi    10.42.0.61:7777    48d
+endpoints/open5gs-udm-sbi    10.42.0.63:7777    48d
+endpoints/open5gs-udr-sbi    10.42.0.59:7777    48d
+endpoints/open5gs-upf-gtpu   <none>             48d
+endpoints/open5gs-upf-pfcp   <none>             48d
+endpoints/open5gs-webui      <none>             48d
+endpoints/ueransim-gnb       <none>             48d
+=== kubectl metrics ===
+error: Metrics API not available
+error: Metrics API not available
+=== failing pod logs ===
+--- open5gs-pcf-5d586c5858-9tj9k / open5gs-pcf current ---
+Open5GS daemon v2.7.0
+
+[32m10/07 02:52:34.110[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/pcf.yaml' (../lib/app/ogs-init.c:130)
+[32m10/07 02:52:34.115[0m: [[33mdbi[0m] [1;36mWARNING[0m: Failed to connect to server [mongodb://open5gs-mongodb/open5gs] (../lib/dbi/ogs-mongoc.c:122)
+[32m10/07 02:52:34.115[0m: [[33mapp[0m] [1;33mERROR[0m: Failed to initialize PCF (../src/pcf/app.c:28)
+--- open5gs-udr-6d5d7bcdfb-w74tn / open5gs-udr current ---
+Open5GS daemon v2.7.0
+
+[32m10/07 02:53:17.126[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/udr.yaml' (../lib/app/ogs-init.c:130)
+[32m10/07 02:53:17.131[0m: [[33mdbi[0m] [1;36mWARNING[0m: Failed to connect to server [mongodb://open5gs-mongodb/open5gs] (../lib/dbi/ogs-mongoc.c:122)
+[32m10/07 02:53:17.131[0m: [[33mapp[0m] [1;36mWARNING[0m: Failed to initialize UDR (../src/udr/app.c:28)
+--- metrics-server-5b9b894ddc-mjr4n / metrics-server current ---
+I1007 02:54:33.009686       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:35.008549       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:37.008958       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:39.009498       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:41.008963       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:43.008817       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:45.009001       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:54:45.027938       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:54:47.009227       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:49.008604       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:51.009157       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:53.009526       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:55.008718       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:57.009693       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:54:59.009353       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:55:00.022248       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:55:01.009369       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:03.009184       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:05.008720       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:55:06.682646       1 reflector.go:227] "Failed to watch" err="failed to list *v1.ConfigMap: Get \"https://10.43.0.1:443/api/v1/namespaces/kube-system/configmaps?fieldSelector=metadata.name%3Dextension-apiserver-authentication&resourceVersion=282157\": dial tcp 10.43.0.1:443: connect: network is unreachable" logger="UnhandledError" reflector="k8s.io/client-go@v0.36.2/tools/cache/reflector.go:343" type="*v1.ConfigMap"
+I1007 02:55:07.009594       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:09.008609       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:11.009369       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:13.009313       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:15.009104       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:55:15.021849       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:55:17.009685       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:19.009149       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:21.009171       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:23.008675       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:25.009369       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:27.009374       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:29.008859       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:55:30.028950       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:55:31.009726       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:33.008668       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:35.009073       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:37.009102       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:39.009341       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:41.009185       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:43.009687       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:45.008596       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:55:45.025463       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:55:47.009551       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:49.010035       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:51.009394       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:53.008761       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:55.008595       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:57.008677       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:55:59.008234       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:56:00.022013       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:56:01.008777       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:03.009110       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:05.009064       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:56:05.030379       1 scraper.go:149] "Failed to scrape node" err="Get \"https://192.168.1.30:10250/metrics/resource\": dial tcp 192.168.1.30:10250: connect: network is unreachable" node="dean-modern-14-c5m"
+I1007 02:56:07.009691       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:09.009348       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:11.008893       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:13.008501       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:15.008933       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:17.008713       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:19.009192       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:21.009255       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:23.009148       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:25.008904       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:27.008447       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:29.009491       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:56:30.023043       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:56:31.008265       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:33.009452       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:56:33.898668       1 reflector.go:227] "Failed to watch" err="failed to list *v1.PartialObjectMetadata: Get \"https://10.43.0.1:443/api/v1/pods?fieldSelector=status.phase%3DRunning&resourceVersion=282157\": dial tcp 10.43.0.1:443: i/o timeout" logger="UnhandledError" reflector="k8s.io/client-go@v0.36.2/tools/cache/reflector.go:343" type="*v1.PartialObjectMetadata"
+I1007 02:56:35.008611       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:37.009764       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:56:38.505489       1 reflector.go:227] "Failed to watch" err="failed to list *v1.Node: Get \"https://10.43.0.1:443/api/v1/nodes?resourceVersion=282161\": dial tcp 10.43.0.1:443: i/o timeout" logger="UnhandledError" reflector="k8s.io/client-go@v0.36.2/tools/cache/reflector.go:343" type="*v1.Node"
+I1007 02:56:39.009379       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:41.008569       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:43.008395       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+I1007 02:56:45.008013       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+E1007 02:56:45.027848       1 scraper.go:147] "Failed to scrape node, timeout to access kubelet" err="Get \"https://192.168.1.30:10250/metrics/resource\": context deadline exceeded" node="dean-modern-14-c5m" timeout="10s"
+I1007 02:56:47.008984       1 server.go:192] "Failed probe" probe="metric-storage-ready" err="no metrics to serve"
+--- kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj / kube-state-metrics current ---
+I1007 02:56:21.147135       1 wrapper.go:151] "Starting kube-state-metrics"
+W1007 02:56:21.147381       1 client_config.go:682] Neither --kubeconfig nor --master was specified.  Using the inClusterConfig.  This might not work.
+I1007 02:56:21.147569       1 server.go:223] "Used resources" resources=["certificatesigningrequests","endpointslices","ingresses","namespaces","nodes","poddisruptionbudgets","replicasets","resourcequotas","cronjobs","deployments","horizontalpodautoscalers","jobs","leases","limitranges","networkpolicies","replicationcontrollers","configmaps","mutatingwebhookconfigurations","secrets","volumeattachments","daemonsets","persistentvolumeclaims","persistentvolumes","pods","services","statefulsets","storageclasses","validatingwebhookconfigurations"]
+I1007 02:56:21.147600       1 types.go:195] "Using all namespaces"
+I1007 02:56:21.147620       1 server.go:256] "Metric allow-denylisting" allowDenyStatus="Excluding the following lists that were on denylist: "
+W1007 02:56:21.147638       1 client_config.go:682] Neither --kubeconfig nor --master was specified.  Using the inClusterConfig.  This might not work.
+I1007 02:56:21.148154       1 utils.go:70] "Tested communication with server"
+--- kube-prometheus-stack-prometheus-node-exporter-mkds2 / node-exporter current ---
+time=2026-10-07T02:55:34.098Z level=INFO source=node_exporter.go:217 msg="Starting node_exporter" version="(version=1.12.1, branch=HEAD, revision=6044da783597cc3b57aef7580ddcdcff58a4ee99)"
+time=2026-10-07T02:55:34.098Z level=INFO source=node_exporter.go:218 msg="Build context" build_context="(go=go1.26.5, platform=linux/amd64, user=root@3a6b59999579, date=20260714-12:05:11, tags=unknown)"
+time=2026-10-07T02:55:34.099Z level=INFO source=diskstats_common.go:110 msg="Parsed flag --collector.diskstats.device-exclude" collector=diskstats flag=^(z?ram|loop|fd|(h|s|v|xv)d[a-z]|nvme\d+n\d+p)\d+$
+time=2026-10-07T02:55:34.100Z level=INFO source=filesystem_common.go:263 msg="Parsed flag --collector.filesystem.mount-points-exclude" collector=filesystem flag=^/(dev|proc|sys|run/containerd/.+|var/lib/docker/.+|var/lib/kubelet/.+)($|/)
+time=2026-10-07T02:55:34.100Z level=INFO source=filesystem_common.go:292 msg="Parsed flag --collector.filesystem.fs-types-exclude" collector=filesystem flag=^(autofs|binfmt_misc|bpf|cgroup2?|configfs|debugfs|devpts|devtmpfs|fusectl|hugetlbfs|iso9660|mqueue|nsfs|overlay|proc|procfs|pstore|rpc_pipefs|securityfs|selinuxfs|squashfs|sysfs|tracefs|erofs)$
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:136 msg="Enabled collectors"
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=arp
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=bcache
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=bcachefs
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=bonding
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=btrfs
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=conntrack
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=cpu
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=cpufreq
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=diskstats
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=dmi
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=dmmultipath
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=edac
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=entropy
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=fibrechannel
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=filefd
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=filesystem
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=hwmon
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=infiniband
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=ipvs
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=kernel_hung
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=loadavg
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=mdadm
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=meminfo
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=netclass
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=netdev
+time=2026-10-07T02:55:34.100Z level=INFO source=node_exporter.go:142 msg=netstat
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=nfs
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=nfsd
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=nvme
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=os
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=powersupplyclass
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=pressure
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=rapl
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=schedstat
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=selinux
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=sockstat
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=softnet
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=stat
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=tapestats
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=textfile
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=thermal_zone
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=time
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=timex
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=udp_queues
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=uname
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=vmstat
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=watchdog
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=xfs
+time=2026-10-07T02:55:34.101Z level=INFO source=node_exporter.go:142 msg=zfs
+time=2026-10-07T02:55:34.101Z level=INFO source=tls_config.go:372 msg="Listening on" address=[::]:9100
+time=2026-10-07T02:55:34.101Z level=INFO source=tls_config.go:375 msg="TLS is disabled." http2=false address=[::]:9100
+=== recent warning events ===
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-scp-cf447dc97                               Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-nssf-6569f8b766                             Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-amf-57ff9cc787                              Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-smf-78bfd4858c                              Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-pcf-5d586c5858                              Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-nrf-845b79f978                              Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-udm-577f57f9c4                              Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-ausf-7987f64874                             Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-bsf-5c87d45ccd                              Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-udr-6d5d7bcdfb                              Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedToUpdateEndpoint         endpoints/open5gs-webui                                        Failed to update endpoint open5gs/open5gs-webui: Unauthorized
+open5gs        2d14h       Warning   FailedCreate                   replicaset/ueransim-gnb-7596db45d6                             Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+kube-system    2d14h       Warning   Unhealthy                      pod/coredns-54996dc9b4-qnn8w                                   Readiness probe failed: HTTP probe failed with statuscode: 503
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-scp-cf447dc97-mx9jh                                Readiness probe failed: HTTP probe failed with statuscode: 503
+istio-system   2d14h       Warning   Unhealthy                      pod/istiod-59d575f656-2kzc5                                    Readiness probe failed: HTTP probe failed with statuscode: 503
+kube-system    2d14h       Warning   Unhealthy                      pod/metrics-server-5b9b894ddc-mjr4n                            Readiness probe failed: Get "https://10.42.0.50:10250/readyz": dial tcp 10.42.0.50:10250: connect: connection refused
+monitoring     2d14h       Warning   Unhealthy                      pod/kube-prometheus-stack-operator-76d8dd58c6-z9t22            Readiness probe failed: Get "https://10.42.0.55:10250/healthz": dial tcp 10.42.0.55:10250: connect: connection refused
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-webui-7bbbb9d978                            Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/ueransim-gnb-ues-6f9769c4fc                         Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-amf-57ff9cc787-hjhth                               Readiness probe failed: HTTP probe failed with statuscode: 503
+monitoring     2d14h       Warning   Unhealthy                      pod/kube-prometheus-stack-grafana-7b84f574d9-qqd5r             Readiness probe failed: Get "http://10.42.0.52:3000/api/health": dial tcp 10.42.0.52:3000: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-smf-78bfd4858c-5pbsk                               Readiness probe failed: HTTP probe failed with statuscode: 503
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-mongodb-766db86b48                          Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   FailedCreate                   replicaset/open5gs-upf-dd99cb4c7                               Error creating: Internal error occurred: failed calling webhook "namespace.sidecar-injector.istio.io": failed to call webhook: Post "https://istiod.istio-system.svc:443/inject?timeout=10s": no endpoints available for service "istiod"
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-ausf-7987f64874-vmp2v                              Readiness probe failed: HTTP probe failed with statuscode: 503
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-scp-cf447dc97-mx9jh                                Readiness probe failed: Get "http://10.42.0.45:15021/healthz/ready": dial tcp 10.42.0.45:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-smf-78bfd4858c-5pbsk                               Readiness probe failed: Get "http://10.42.0.44:15021/healthz/ready": dial tcp 10.42.0.44:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-amf-57ff9cc787-hjhth                               Readiness probe failed: Get "http://10.42.0.47:15021/healthz/ready": dial tcp 10.42.0.47:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-ausf-7987f64874-vmp2v                              Readiness probe failed: Get "http://10.42.0.42:15021/healthz/ready": dial tcp 10.42.0.42:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-nssf-6569f8b766-gm5xb                              Readiness probe failed: Get "http://10.42.0.43:15021/healthz/ready": dial tcp 10.42.0.43:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-nrf-845b79f978-wvnh4                               Readiness probe failed: Get "http://10.42.0.35:15021/healthz/ready": dial tcp 10.42.0.35:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-udm-577f57f9c4-2b9fr                               Readiness probe failed: Get "http://10.42.0.40:15021/healthz/ready": dial tcp 10.42.0.40:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-smf-78bfd4858c-8bl7w                               Startup probe failed: Get "http://10.42.0.61:15021/healthz/ready": dial tcp 10.42.0.61:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-nrf-845b79f978-pnt6n                               Startup probe failed: Get "http://10.42.0.62:15021/healthz/ready": dial tcp 10.42.0.62:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-smf-78bfd4858c-5pbsk                               Readiness probe failed: Get "http://10.42.0.44:15020/app-health/open5gs-smf/readyz": dial tcp 10.42.0.44:15020: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-udm-577f57f9c4-2b9fr                               Readiness probe failed: Get "http://10.42.0.40:15020/app-health/open5gs-udm/readyz": dial tcp 10.42.0.40:15020: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-ausf-7987f64874-vmp2v                              Readiness probe failed: Get "http://10.42.0.42:15020/app-health/open5gs-ausf/readyz": dial tcp 10.42.0.42:15020: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-amf-57ff9cc787-hjhth                               Readiness probe failed: Get "http://10.42.0.47:15020/app-health/open5gs-amf/readyz": dial tcp 10.42.0.47:15020: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-nrf-845b79f978-wvnh4                               Readiness probe failed: Get "http://10.42.0.35:15020/app-health/open5gs-nrf/readyz": dial tcp 10.42.0.35:15020: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-nssf-6569f8b766-gm5xb                              Readiness probe failed: Get "http://10.42.0.43:15020/app-health/open5gs-nssf/readyz": dial tcp 10.42.0.43:15020: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-scp-cf447dc97-mx9jh                                Readiness probe failed: Get "http://10.42.0.45:15020/app-health/open5gs-scp/readyz": dial tcp 10.42.0.45:15020: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-bsf-5c87d45ccd-49pnv                               Readiness probe failed: Get "http://10.42.0.46:15021/healthz/ready": dial tcp 10.42.0.46:15021: connect: connection refused
+open5gs        2d14h       Warning   Unhealthy                      pod/open5gs-bsf-5c87d45ccd-49pnv                               Readiness probe failed: Get "http://10.42.0.46:15020/app-health/open5gs-bsf/readyz": dial tcp 10.42.0.46:15020: connect: connection refused
+open5gs        2d2h        Warning   FailedToUpdateEndpointSlices   service/open5gs-amf-ngap                                       Error updating Endpoint Slices for Service open5gs/open5gs-amf-ngap: failed to update open5gs-amf-ngap-btb7b EndpointSlice for Service open5gs/open5gs-amf-ngap: Unauthorized
+open5gs        2d2h        Warning   FailedToUpdateEndpointSlices   service/open5gs-amf-sbi                                        Error updating Endpoint Slices for Service open5gs/open5gs-amf-sbi: failed to update open5gs-amf-sbi-rj2ck EndpointSlice for Service open5gs/open5gs-amf-sbi: Unauthorized
+kube-system    7m37s       Warning   FailedToUpdateEndpoint         endpoints/metrics-server                                       Failed to update endpoint kube-system/metrics-server: Unauthorized
+kube-system    7m37s       Warning   FailedToUpdateEndpointSlices   service/metrics-server                                         Error updating Endpoint Slices for Service kube-system/metrics-server: failed to update metrics-server-bf485 EndpointSlice for Service kube-system/metrics-server: Unauthorized
+monitoring     7m14s       Warning   Unhealthy                      pod/kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   Liveness probe failed: Get "http://10.42.0.54:8080/livez": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+monitoring     7m10s       Warning   Unhealthy                      pod/kube-prometheus-stack-prometheus-node-exporter-mkds2       Liveness probe failed: Get "http://192.168.1.30:9100/": dial tcp 192.168.1.30:9100: connect: network is unreachable
+monitoring     6m19s       Warning   Unhealthy                      pod/kube-prometheus-stack-prometheus-node-exporter-mkds2       Liveness probe failed: Get "http://192.168.1.30:9100/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+monitoring     4m40s       Warning   Unhealthy                      pod/kube-prometheus-stack-prometheus-node-exporter-mkds2       Readiness probe failed: Get "http://192.168.1.30:9100/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+kube-system    3m57s       Warning   Unhealthy                      pod/metrics-server-5b9b894ddc-mjr4n                            Readiness probe failed: HTTP probe failed with statuscode: 500
+monitoring     3m20s       Warning   Unhealthy                      pod/kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   Readiness probe failed: Get "http://10.42.0.54:8081/readyz": dial tcp 10.42.0.54:8081: connect: connection refused
+monitoring     3m19s       Warning   Unhealthy                      pod/kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   Liveness probe failed: Get "http://10.42.0.54:8080/livez": dial tcp 10.42.0.54:8080: connect: connection refused
+monitoring     112s        Warning   BackOff                        pod/kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   Back-off restarting failed container kube-state-metrics in pod kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj_monitoring(9ef1be0b-e936-460a-82c6-083b9a211bd3)
+open5gs        52s         Warning   BackOff                        pod/open5gs-udr-6d5d7bcdfb-w74tn                               Back-off restarting failed container open5gs-udr in pod open5gs-udr-6d5d7bcdfb-w74tn_open5gs(ea63de6c-287f-4460-b952-7d3c40f13229)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-pcf                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-smf                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-upf                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-udr                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-ausf                           failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetScale                 horizontalpodautoscaler/ueransim-gnb                           statefulsets.apps "ueransim-gnb" not found
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-udm                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-nssf                           failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-nrf                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-bsf                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+istio-system   34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/istiod                                 failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-amf                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        34s         Warning   FailedGetResourceMetric        horizontalpodautoscaler/open5gs-scp                            failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+open5gs        6s          Warning   BackOff                        pod/open5gs-pcf-5d586c5858-9tj9k                               Back-off restarting failed container open5gs-pcf in pod open5gs-pcf-5d586c5858-9tj9k_open5gs(bb8154a4-c0c2-4484-97bb-695b3bd3e5db)
