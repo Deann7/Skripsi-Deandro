@@ -1,0 +1,10 @@
+Checkpoint logical K3s, created 2026-10-07 10:03 WIB, before any experiment workload changes
+
+Host is bare-metal dual-boot (systemd-detect-virt: none), not a VM. No VM snapshot facility was available, so this is a logical K3s checkpoint, not a full host snapshot.
+
+Root-only directory: /var/backups/k3s-variance-20261007-095644 (mode 0700, root:root)
+- state.db: SQLite online backup via Python sqlite3 backup API; PRAGMA quick_check returned ok; 2 tables reported.
+  SHA-256: ed841cee01003ee49c2cd6025461e6d72574ed37394f31a5aeb4537e10614148
+- server-config.tar.gz: /var/lib/rancher/k3s/server except live SQLite state.db* files, /etc/rancher/k3s, and /etc/systemd/system/k3s.service. Kine socket was skipped by tar.
+  SHA-256: 805e923ba8c260262c2a2b50ddf9f3cbbba08153d3731b9969f35d28790552f8
+Both files are root:root mode 0600. No restore was performed.

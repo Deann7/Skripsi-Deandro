@@ -1,0 +1,8 @@
+2026-10-07T10:42:19.259434853+07:00 [32m10/07 03:42:19.259[0m: [[33mupf[0m] [1;32mINFO[0m: [Removed] Number of UPF-sessions is now 3 (../src/upf/context.c:252)
+2026-10-07T10:42:19.479742991+07:00 [32m10/07 03:42:19.479[0m: [[33mupf[0m] [1;32mINFO[0m: [Removed] Number of UPF-sessions is now 2 (../src/upf/context.c:252)
+2026-10-07T10:42:22.728274860+07:00 [32m10/07 03:42:22.728[0m: [[33mupf[0m] [1;32mINFO[0m: [Added] Number of UPF-Sessions is now 3 (../src/upf/context.c:208)
+2026-10-07T10:42:22.728308170+07:00 [32m10/07 03:42:22.728[0m: [[33mupf[0m] [1;32mINFO[0m: UE F-SEID[UP:0x7c6 CP:0xa1a] APN[internet] PDN-Type[1] IPv4[10.45.0.22] IPv6[] (../src/upf/context.c:485)
+2026-10-07T10:42:22.728325000+07:00 [32m10/07 03:42:22.728[0m: [[33mupf[0m] [1;32mINFO[0m: UE F-SEID[UP:0x7c6 CP:0xa1a] APN[internet] PDN-Type[1] IPv4[10.45.0.22] IPv6[] (../src/upf/context.c:485)
+2026-10-07T10:42:22.740489698+07:00 [32m10/07 03:42:22.740[0m: [[33mupf[0m] [1;32mINFO[0m: [Added] Number of UPF-Sessions is now 4 (../src/upf/context.c:208)
+2026-10-07T10:42:22.740526780+07:00 [32m10/07 03:42:22.740[0m: [[33mupf[0m] [1;32mINFO[0m: UE F-SEID[UP:0x515 CP:0x266] APN[internet] PDN-Type[1] IPv4[10.45.0.23] IPv6[] (../src/upf/context.c:485)
+2026-10-07T10:42:22.740536836+07:00 [32m10/07 03:42:22.740[0m: [[33mupf[0m] [1;32mINFO[0m: UE F-SEID[UP:0x515 CP:0x266] APN[internet] PDN-Type[1] IPv4[10.45.0.23] IPv6[] (../src/upf/context.c:485)

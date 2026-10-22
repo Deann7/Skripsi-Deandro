@@ -1,0 +1,57 @@
+2026-10-07T10:08:14+07:00
+NAME                 STATUS   ROLES           AGE   VERSION        INTERNAL-IP    EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION              CONTAINER-RUNTIME
+dean-modern-14-c5m   Ready    control-plane   48d   v1.36.3+k3s1   192.168.1.30   <none>        Ubuntu 22.04.5 LTS   6.8.0-138-generic (amd64)   containerd://2.3.2-k3s2
+NAMESPACE      NAME                                                       READY   STATUS             RESTARTS         AGE     IP             NODE                 NOMINATED NODE   READINESS GATES
+istio-system   istiod-59d575f656-2kzc5                                    1/1     Running            0                3d12h   10.42.0.49     dean-modern-14-c5m   <none>           <none>
+kube-system    coredns-54996dc9b4-qnn8w                                   1/1     Running            0                3d12h   10.42.0.51     dean-modern-14-c5m   <none>           <none>
+kube-system    local-path-provisioner-58d557dc48-scbww                    1/1     Running            0                3d12h   10.42.0.56     dean-modern-14-c5m   <none>           <none>
+kube-system    metrics-server-5b9b894ddc-mjr4n                            0/1     Running            0                3d12h   10.42.0.50     dean-modern-14-c5m   <none>           <none>
+kube-system    svclb-traefik-08e59a80-hqbvq                               2/2     Running            36 (3d5h ago)    48d     10.42.0.23     dean-modern-14-c5m   <none>           <none>
+kube-system    traefik-59b7647586-8qxtk                                   1/1     Running            0                3d12h   10.42.0.53     dean-modern-14-c5m   <none>           <none>
+monitoring     alertmanager-kube-prometheus-stack-alertmanager-0          2/2     Running            0                2d14h   10.42.0.57     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-grafana-7b84f574d9-qqd5r             3/3     Running            0                3d12h   10.42.0.52     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-kube-state-metrics-f86c785bd-xxplj   0/1     Running            10 (5m17s ago)   3d12h   10.42.0.54     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-operator-76d8dd58c6-z9t22            1/1     Running            0                3d12h   10.42.0.55     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-prometheus-node-exporter-mkds2       0/1     CrashLoopBackOff   76 (6s ago)      48d     192.168.1.30   dean-modern-14-c5m   <none>           <none>
+monitoring     prometheus-kube-prometheus-stack-prometheus-0              2/2     Running            0                2d14h   10.42.0.58     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-amf-57ff9cc787-nlrxw                               2/2     Running            0                2d14h   10.42.0.64     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-ausf-7987f64874-44hqg                              2/2     Running            0                2d14h   10.42.0.65     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-bsf-5c87d45ccd-5542t                               2/2     Running            0                2d14h   10.42.0.67     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-mongodb-766db86b48-n2cvw                           1/1     Running            0                6m      10.42.0.70     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nrf-845b79f978-pnt6n                               2/2     Running            0                2d14h   10.42.0.62     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nssf-6569f8b766-bjfnr                              2/2     Running            0                2d14h   10.42.0.68     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-pcf-5d586c5858-9tj9k                               1/2     Running            9 (5m15s ago)    2d14h   10.42.0.60     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-scp-cf447dc97-7bwjf                                2/2     Running            0                2d14h   10.42.0.66     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-smf-78bfd4858c-8bl7w                               2/2     Running            0                2d14h   10.42.0.61     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udm-577f57f9c4-fdb5h                               2/2     Running            0                2d14h   10.42.0.63     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udr-6d5d7bcdfb-w74tn                               1/2     CrashLoopBackOff   8 (4m24s ago)    2d14h   10.42.0.59     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-upf-dd99cb4c7-znfb9                                1/1     Running            0                5m57s   10.42.0.73     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-webui-7bbbb9d978-n2kdm                             1/1     Running            0                5m58s   10.42.0.71     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-7596db45d6-lsxtn                              1/1     Running            0                5m58s   10.42.0.72     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-ues-6f9769c4fc-b9l5s                          0/1     CrashLoopBackOff   5 (2m32s ago)    6m1s    10.42.0.69     dean-modern-14-c5m   <none>           <none>
+Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
+NAME               ENDPOINTS                         AGE
+iperf3-server      <none>                            42d
+open5gs-amf-ngap   10.42.0.64:38412                  48d
+open5gs-amf-sbi    10.42.0.64:7777                   48d
+open5gs-ausf-sbi   10.42.0.65:7777                   48d
+open5gs-bsf-sbi    10.42.0.67:7777                   48d
+open5gs-mongodb    10.42.0.70:27017                  48d
+open5gs-nrf-sbi    10.42.0.62:7777                   48d
+open5gs-nssf-sbi   10.42.0.68:7777                   48d
+open5gs-pcf-sbi    10.42.0.60:7777                   48d
+open5gs-scp-sbi    10.42.0.66:7777                   48d
+open5gs-smf-gtpc   10.42.0.61:2123                   48d
+open5gs-smf-gtpu   10.42.0.61:2152                   48d
+open5gs-smf-pfcp   10.42.0.61:8805                   48d
+open5gs-smf-sbi    10.42.0.61:7777                   48d
+open5gs-udm-sbi    10.42.0.63:7777                   48d
+open5gs-udr-sbi    10.42.0.59:7777                   48d
+open5gs-upf-gtpu   10.42.0.73:2152                   48d
+open5gs-upf-pfcp   10.42.0.73:8805                   48d
+open5gs-webui      10.42.0.71:9999                   48d
+ueransim-gnb       10.42.0.72:2152,10.42.0.72:4997   48d
+NAME                     SERVICE                      AVAILABLE                  AGE
+v1beta1.metrics.k8s.io   kube-system/metrics-server   False (MissingEndpoints)   48d
+error: Metrics API not available
+error: Metrics API not available

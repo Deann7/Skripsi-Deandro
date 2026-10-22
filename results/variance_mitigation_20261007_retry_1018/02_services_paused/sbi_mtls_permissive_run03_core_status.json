@@ -1,0 +1,194 @@
+{
+  "before": {
+    "open5gs-amf-6c8ccb685d-r5xwb": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-67d475559-4vp2h": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-55f974c474-4mxdx": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-n2cvw": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-6f469bddb7-ftpm4": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-8f9d75d65-hcpbl": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-7d77dc47b4-4w5dd": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-pcf": 2
+      }
+    },
+    "open5gs-scp-7bdf7d9fbf-tv2xw": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-74dc64b94b-qvh8c": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-c65f85b7-sk2gr": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-74bd654955-5zzw8": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udr": 2
+      }
+    },
+    "open5gs-upf-dd99cb4c7-znfb9": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-n2kdm": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-shtq7": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  },
+  "after": {
+    "open5gs-amf-6c8ccb685d-r5xwb": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-67d475559-4vp2h": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-55f974c474-4mxdx": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-n2cvw": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-6f469bddb7-ftpm4": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-8f9d75d65-hcpbl": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-7d77dc47b4-4w5dd": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-pcf": 2
+      }
+    },
+    "open5gs-scp-7bdf7d9fbf-tv2xw": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-74dc64b94b-qvh8c": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-c65f85b7-sk2gr": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-74bd654955-5zzw8": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udr": 2
+      }
+    },
+    "open5gs-upf-dd99cb4c7-znfb9": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-n2kdm": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-shtq7": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  }
+}

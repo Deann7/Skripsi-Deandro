@@ -1,0 +1,77 @@
+{
+  "started_at_utc": "2026-10-07T03:28:38.367+00:00",
+  "services": {
+    "apt-daily.timer": "active",
+    "apt-daily-upgrade.timer": "active",
+    "unattended-upgrades.service": "active",
+    "packagekit.service": "active"
+  },
+  "tracker": "active",
+  "governors": {
+    "/sys/devices/system/cpu/cpu11/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu9/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu7/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu5/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu3/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu1/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu10/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu8/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu6/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu4/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu2/cpufreq/scaling_governor": "powersave",
+    "/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor": "powersave"
+  },
+  "stopped": [
+    "apt-daily.timer",
+    "apt-daily-upgrade.timer",
+    "unattended-upgrades.service",
+    "packagekit.service"
+  ],
+  "cpu_affinity_or_isolation_applied": false,
+  "irq_affinity_changed": false,
+  "status": "completed",
+  "tracker_stopped": true,
+  "interventions": [
+    {
+      "condition": "baseline_no_mtls",
+      "stage": "services_paused",
+      "at_utc": "2026-10-07T03:41:27.445+00:00"
+    },
+    {
+      "condition": "baseline_no_mtls",
+      "stage": "performance_governor",
+      "at_utc": "2026-10-07T03:42:36.351+00:00"
+    },
+    {
+      "condition": "sbi_mtls_permissive",
+      "stage": "services_paused",
+      "at_utc": "2026-10-07T03:53:11.512+00:00"
+    },
+    {
+      "condition": "sbi_mtls_permissive",
+      "stage": "performance_governor",
+      "at_utc": "2026-10-07T03:54:14.753+00:00"
+    }
+  ],
+  "cpu_treatment": "performance governor; original governors retained for restoration",
+  "restored_attach": [
+    {
+      "imsi": "999700000000001",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 75.0,
+      "pdu_latency_ms": 56.0,
+      "total_attach_latency_ms": 131.0
+    },
+    {
+      "imsi": "999700000000002",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 108.0,
+      "pdu_latency_ms": 45.0,
+      "total_attach_latency_ms": 153.0
+    }
+  ],
+  "restore_errors": [],
+  "finished_at_utc": "2026-10-07T03:55:43.333+00:00"
+}

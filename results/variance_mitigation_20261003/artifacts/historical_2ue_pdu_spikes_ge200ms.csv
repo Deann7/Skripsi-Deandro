@@ -1,0 +1,7 @@
+condition,concurrent_ues,run,imsi,registration_latency_ms,pdu_latency_ms,total_attach_latency_ms
+baseline_no_mtls,2,3,999700000000001,25.0,214.0,239.0
+baseline_no_mtls,2,3,999700000000002,25.0,218.0,243.0
+baseline_no_mtls,2,6,999700000000001,25.0,220.0,245.0
+baseline_no_mtls,2,6,999700000000002,23.0,214.0,237.0
+sbi_mtls_permissive,2,5,999700000000001,64.0,229.0,293.0
+sbi_mtls_permissive,2,5,999700000000002,70.0,234.0,304.0

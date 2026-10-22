@@ -1,0 +1,92 @@
+[
+  {
+    "pid": 632,
+    "comm": "irqbalance",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 1156,
+    "comm": "gnome-shell",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 1703,
+    "comm": "k3s-server",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 1806,
+    "comm": "containerd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 1841,
+    "comm": "firefox",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 202637,
+    "comm": "open5gs-upfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 236218,
+    "comm": "open5gs-nrfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 237652,
+    "comm": "open5gs-udrd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 239453,
+    "comm": "open5gs-pcfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 240755,
+    "comm": "open5gs-udmd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 242339,
+    "comm": "open5gs-ausfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 243883,
+    "comm": "open5gs-nssfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 245433,
+    "comm": "open5gs-smfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 246830,
+    "comm": "open5gs-bsfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 248806,
+    "comm": "open5gs-scpd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 250061,
+    "comm": "open5gs-amfd",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 251642,
+    "comm": "nr-gnb",
+    "allowed_cpus": "0-11"
+  },
+  {
+    "pid": 254694,
+    "comm": "nr-ue",
+    "allowed_cpus": "0-11"
+  }
+]

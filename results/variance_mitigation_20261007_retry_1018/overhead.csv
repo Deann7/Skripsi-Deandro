@@ -1,0 +1,10 @@
+phase,metric,median_overhead_pct,p95_overhead_pct
+01_original,registration_latency_ms,115.385,121.687
+01_original,pdu_latency_ms,82.692,-77.88
+01_original,total_attach_latency_ms,103.077,-42.029
+02_services_paused,registration_latency_ms,122.368,112.941
+02_services_paused,pdu_latency_ms,87.5,98.039
+02_services_paused,total_attach_latency_ms,110.484,102.941
+03_services_paused_performance,registration_latency_ms,209.091,226.667
+03_services_paused_performance,pdu_latency_ms,161.111,160.526
+03_services_paused_performance,total_attach_latency_ms,183.871,198.98

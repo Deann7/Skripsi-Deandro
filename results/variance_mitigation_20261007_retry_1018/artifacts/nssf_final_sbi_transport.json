@@ -1,0 +1,1268 @@
+{
+  "captured_at_utc": "2026-10-07T03:56:19.894401Z",
+  "clusters": [
+    {
+      "name": "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-amf-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-ausf-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-bsf-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-nrf-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-nssf-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-pcf-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-scp-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-smf-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-udm-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local",
+      "transport_socket_matches": [
+        {
+          "name": "tlsMode-istio",
+          "match": {
+            "tlsMode": "istio"
+          },
+          "transport_socket": {
+            "name": "envoy.transport_sockets.tls",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.tls.v3.UpstreamTlsContext",
+              "common_tls_context": {
+                "tls_params": {
+                  "tls_minimum_protocol_version": "TLSv1_2",
+                  "tls_maximum_protocol_version": "TLSv1_3"
+                },
+                "alpn_protocols": [
+                  "istio-peer-exchange",
+                  "istio",
+                  "h2"
+                ],
+                "tls_certificate_sds_secret_configs": [
+                  {
+                    "name": "default",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                ],
+                "combined_validation_context": {
+                  "default_validation_context": {
+                    "match_subject_alt_names": [
+                      {
+                        "exact": "spiffe://cluster.local/ns/open5gs/sa/default"
+                      }
+                    ]
+                  },
+                  "validation_context_sds_secret_config": {
+                    "name": "ROOTCA",
+                    "sds_config": {
+                      "api_config_source": {
+                        "api_type": "GRPC",
+                        "grpc_services": [
+                          {
+                            "envoy_grpc": {
+                              "cluster_name": "sds-grpc"
+                            }
+                          }
+                        ],
+                        "set_node_on_first_message_only": true,
+                        "transport_api_version": "V3"
+                      },
+                      "initial_fetch_timeout": "0s",
+                      "resource_api_version": "V3"
+                    }
+                  }
+                }
+              },
+              "sni": "outbound_.7777_._.open5gs-udr-sbi.open5gs.svc.cluster.local"
+            }
+          }
+        },
+        {
+          "name": "tlsMode-disabled",
+          "match": {},
+          "transport_socket": {
+            "name": "envoy.transport_sockets.raw_buffer",
+            "typed_config": {
+              "@type": "type.googleapis.com/envoy.extensions.transport_sockets.raw_buffer.v3.RawBuffer"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "endpoints": [
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.148",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "istio": {
+                    "workload": "open5gs-bsf;open5gs;bsf;;Kubernetes"
+                  },
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.149",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  },
+                  "istio": {
+                    "workload": "open5gs-scp;open5gs;scp;;Kubernetes"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.150",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "istio": {
+                    "workload": "open5gs-amf;open5gs;amf;;Kubernetes"
+                  },
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.141",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "istio": {
+                    "workload": "open5gs-nrf;open5gs;nrf;;Kubernetes"
+                  },
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.144",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  },
+                  "istio": {
+                    "workload": "open5gs-udm;open5gs;udm;;Kubernetes"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.143",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  },
+                  "istio": {
+                    "workload": "open5gs-pcf;open5gs;pcf;;Kubernetes"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.142",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "istio": {
+                    "workload": "open5gs-udr;open5gs;udr;;Kubernetes"
+                  },
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.145",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  },
+                  "istio": {
+                    "workload": "open5gs-ausf;open5gs;ausf;;Kubernetes"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.147",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  },
+                  "istio": {
+                    "workload": "open5gs-smf;open5gs;smf;;Kubernetes"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    },
+    {
+      "@type": "type.googleapis.com/envoy.config.endpoint.v3.ClusterLoadAssignment",
+      "cluster_name": "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+      "endpoints": [
+        {
+          "locality": {},
+          "lb_endpoints": [
+            {
+              "endpoint": {
+                "address": {
+                  "socket_address": {
+                    "address": "10.42.0.146",
+                    "port_value": 7777
+                  }
+                },
+                "health_check_config": {}
+              },
+              "health_status": "HEALTHY",
+              "metadata": {
+                "filter_metadata": {
+                  "istio": {
+                    "workload": "open5gs-nssf;open5gs;nssf;;Kubernetes"
+                  },
+                  "envoy.transport_socket_match": {
+                    "tlsMode": "istio"
+                  }
+                }
+              },
+              "load_balancing_weight": 1
+            }
+          ],
+          "load_balancing_weight": 1
+        }
+      ],
+      "policy": {
+        "overprovisioning_factor": 140
+      }
+    }
+  ],
+  "note": "NF pod set is unchanged across host treatments; captured after campaign. Compare per-run core_status JSON."
+}
