@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-10-20T02:07:09.698846Z",
+  "runs": 0,
+  "ue_rows": 0,
+  "ue_successes": 0,
+  "pdu_ge200ms": 0,
+  "test_failure": "TimeoutError('AMF container did not restart and become ready')",
+  "restored": false,
+  "host_timer_ms": 200,
+  "amf_timer_ms": "200"
+}

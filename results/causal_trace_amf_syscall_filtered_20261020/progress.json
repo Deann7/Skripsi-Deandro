@@ -1,0 +1,142 @@
+[
+  {
+    "run": 1,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_01",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 740750,
+      "perf_bytes": 2612284,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_01_perf_script.txt"
+    }
+  },
+  {
+    "run": 2,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_02",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 709804,
+      "perf_bytes": 2429116,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_02_perf_script.txt"
+    }
+  },
+  {
+    "run": 3,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_03",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 699322,
+      "perf_bytes": 2757244,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_03_perf_script.txt"
+    }
+  },
+  {
+    "run": 4,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_04",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 681094,
+      "perf_bytes": 2430044,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_04_perf_script.txt"
+    }
+  },
+  {
+    "run": 5,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_05",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 708512,
+      "perf_bytes": 2607292,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_05_perf_script.txt"
+    }
+  },
+  {
+    "run": 6,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_06",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 620456,
+      "perf_bytes": 2511300,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_06_perf_script.txt"
+    }
+  },
+  {
+    "run": 7,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_07",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 738932,
+      "perf_bytes": 2461308,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_07_perf_script.txt"
+    }
+  },
+  {
+    "run": 8,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_08",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 709318,
+      "perf_bytes": 2560836,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_08_perf_script.txt"
+    }
+  },
+  {
+    "run": 9,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_09",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 738078,
+      "perf_bytes": 2619636,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_09_perf_script.txt"
+    }
+  },
+  {
+    "run": 10,
+    "successful_ues": 8,
+    "expected_ues": 8,
+    "run_id": "run_sbi_mtls_permissive_ue8_10",
+    "capture": {
+      "tcp_returncode": 0,
+      "perf_returncode": -15,
+      "pcap_bytes": 687582,
+      "perf_bytes": 2559668,
+      "perf_script_exit": 0,
+      "perf_script_file": "run_sbi_mtls_permissive_ue8_10_perf_script.txt"
+    }
+  }
+]

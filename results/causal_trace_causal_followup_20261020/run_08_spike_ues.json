@@ -1,0 +1,20 @@
+[
+  {
+    "imsi": "999700000000006",
+    "success": 1,
+    "failure_reason": "",
+    "registration_latency_ms": 42.0,
+    "pdu_latency_ms": 227.0,
+    "total_attach_latency_ms": 269.0,
+    "run": 8,
+    "run_id": "followup_mtls_ue8_08",
+    "condition": "sbi_mtls_permissive",
+    "concurrent_ues": 8,
+    "started_utc": "2026-10-20T01:45:46.225Z",
+    "finished_utc": "2026-10-20T01:45:52.363Z",
+    "pod": "ueransim-gnb-ues-6c98b97647-zbbl9",
+    "pod_phase": "Running",
+    "pod_restarts": 0,
+    "pod_ready": true
+  }
+]

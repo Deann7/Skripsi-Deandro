@@ -1,0 +1,2 @@
+[ perf record: Woken up 1 times to write data ]
+[ perf record: Captured and wrote 2.495 MB /home/dean/skripsi/results/causal_trace_sctp_socket_delay_20261020/campaign_8ue_mtls_200ms_reversal/runs/run_sbi_mtls_permissive_ue8_03/run_sbi_mtls_permissive_ue8_03.perf.data (1927 samples) ]

@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-10-20T02:00:30.256099Z",
+  "runs": 10,
+  "ue_rows": 80,
+  "ue_successes": 80,
+  "pdu_ge200ms": 2,
+  "test_failure": null,
+  "restored": true,
+  "host_timer_ms": 200,
+  "amf_timer_ms": "200"
+}

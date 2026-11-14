@@ -1,0 +1,8 @@
+{
+  "completed_utc": "2026-10-20T01:46:12.125Z",
+  "restore_verified": true,
+  "runs": 10,
+  "ue_level_spikes": 2,
+  "stop_rule": "3 UE-level spikes or 10 runs",
+  "final_ue_args": "[\"ue\",\"-n\",\"2\"]"
+}

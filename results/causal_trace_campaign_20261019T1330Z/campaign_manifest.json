@@ -1,0 +1,15 @@
+{
+  "campaign_started_at_utc": "2026-10-19T13:35:12.328Z",
+  "host_type": "bare-metal",
+  "conditions": [
+    "baseline_no_mtls",
+    "sbi_mtls_permissive"
+  ],
+  "loads_requested": [
+    2
+  ],
+  "repetitions": 10,
+  "kernel_rt": false,
+  "cpu_affinity_changed": false,
+  "service_treatment": "none; services kept active"
+}

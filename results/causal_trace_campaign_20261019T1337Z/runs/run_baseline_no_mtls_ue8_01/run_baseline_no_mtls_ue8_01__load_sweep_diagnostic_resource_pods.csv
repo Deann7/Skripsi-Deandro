@@ -1,0 +1,15 @@
+condition,concurrent_ues,run,collected_at_utc,pod,container,cpu_millicores,memory_mib
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-amf-5bcffcd4c5-bzc46,open5gs-amf,1.0,19.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-ausf-7d5b884c99-w9qcw,open5gs-ausf,1.0,5.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-bsf-758dfbb667-9r5zd,open5gs-bsf,1.0,5.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-mongodb-766db86b48-h8tm5,mongodb,155.0,235.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-nrf-5fb78db94c-mq655,open5gs-nrf,3.0,7.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-nssf-5755cd7968-pqdnw,open5gs-nssf,1.0,5.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-pcf-795b586dff-kc4n9,open5gs-pcf,2.0,7.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-scp-77b54fcd8-rzpfn,open5gs-scp,1.0,6.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-smf-896b49484-cj76p,open5gs-smf,3.0,27.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-udm-86b47b5d6f-vl467,open5gs-udm,2.0,6.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-udr-54999d8669-xrq4l,open5gs-udr,2.0,6.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-upf-dd99cb4c7-l8t2x,open5gs-upf,1.0,18.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,open5gs-webui-7bbbb9d978-slpt8,open5gs-webui,1.0,95.0
+baseline_no_mtls,8,1,2026-10-19T14:34:11.366Z,ueransim-gnb-7596db45d6-lxq7t,gnodeb,1.0,3.0

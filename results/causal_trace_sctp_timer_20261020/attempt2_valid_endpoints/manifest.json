@@ -1,0 +1,17 @@
+{
+  "start_utc": "2026-10-20T01:55:33.265062Z",
+  "amf_pod": "open5gs-amf-5cdfcb474d-nq6xj",
+  "amf_pid": 300182,
+  "host_timer_before_ms": 200,
+  "amf_namespace_timer_before_ms": 200,
+  "test_timer_ms": 20,
+  "ue_count": 8,
+  "condition": "SBI mTLS PERMISSIVE",
+  "repetitions_max": 10,
+  "stop_rule": "10 runs or 3 UE spikes",
+  "invalid_initial_attempt": "See parent directory: UE DNS initially included terminating gNB endpoint; no measurements used.",
+  "amf_timer_test_ms": 20,
+  "host_timer_during_test_ms": 200,
+  "test_gnb_pod": "ueransim-gnb-7596db45d6-jbjn5",
+  "test_gnb_ip": "10.42.0.18"
+}

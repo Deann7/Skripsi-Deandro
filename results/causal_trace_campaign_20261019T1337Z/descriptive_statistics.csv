@@ -1,0 +1,5 @@
+condition,concurrent_ues,runs,mean_run_success_pct,all_ue_success_pct,registration_latency_ms_median_of_run_medians,registration_latency_ms_p95_of_run_medians,registration_latency_ms_sd_of_run_medians,registration_latency_ms_median_of_run_p95,pdu_latency_ms_median_of_run_medians,pdu_latency_ms_p95_of_run_medians,pdu_latency_ms_sd_of_run_medians,pdu_latency_ms_median_of_run_p95,total_attach_latency_ms_median_of_run_medians,total_attach_latency_ms_p95_of_run_medians,total_attach_latency_ms_sd_of_run_medians,total_attach_latency_ms_median_of_run_p95
+baseline_no_mtls,2,10,100.0,100.0,27.25,29.5,1.9550504398153574,31.5,17.75,19.5,1.2649110640673518,18.0,44.75,48.0,2.770880325416054,49.0
+baseline_no_mtls,8,10,100.0,100.0,39.75,66.0,9.667959683637724,59.5,22.5,26.0,3.690829476177709,122.0,63.25,91.0,11.991779591777767,161.5
+sbi_mtls_permissive,2,10,100.0,100.0,67.5,76.0,4.353797831268185,78.0,37.0,42.5,2.282785822435191,38.0,105.5,118.0,6.12281707132337,114.5
+sbi_mtls_permissive,8,10,100.0,100.0,91.0,103.0,7.342607771690443,118.0,40.5,47.5,4.347732486915194,141.5,128.25,147.0,9.83135573334398,219.0

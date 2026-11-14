@@ -1,0 +1,6 @@
+{
+  "utc": "2026-10-20T02:45:29.424Z",
+  "error": "UnsupportedOperation('not readable')",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/run_amf_syscall_filtered_probe_socket20.py\", line 38, in <module>\n    rows,diag,manifest=trace.run_one(out,'sbi_mtls_permissive',8,run)\n  File \"/home/dean/skripsi/scripts/run_causal_trace_campaign.py\", line 292, in run_one\n    capture = start_capture(run_dir, run_id)\n  File \"/tmp/run_amf_syscall_filtered_probe_socket20.py\", line 19, in start_target_capture\n    if tcp.poll() is not None: raise RuntimeError(f'tcpdump failed: {tcp_log.read()}')\nio.UnsupportedOperation: not readable\n",
+  "completed_runs": []
+}

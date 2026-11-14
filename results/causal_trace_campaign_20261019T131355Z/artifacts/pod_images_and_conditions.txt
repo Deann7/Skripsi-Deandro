@@ -1,0 +1,18 @@
+$ kubectl get pods -n open5gs -o custom-columns=NAME:.metadata.name,READY:.status.containerStatuses[*].ready,RESTARTS:.status.containerStatuses[*].restartCount,IMAGES:.spec.containers[*].image,WAITING:.status.containerStatuses[*].state.waiting.reason
+exit=0
+NAME                                READY        RESTARTS   IMAGES                                                            WAITING
+open5gs-amf-6c8ccb685d-sph55        true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   <none>
+open5gs-ausf-67d475559-lpjrr        true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   <none>
+open5gs-bsf-55f974c474-kbqdv        true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   <none>
+open5gs-mongodb-766db86b48-7mp2h    true         2          docker.io/bitnamilegacy/mongodb:4.4.15                            <none>
+open5gs-nrf-6f469bddb7-mhmrt        true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   <none>
+open5gs-nssf-8f9d75d65-2twh5        true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   <none>
+open5gs-pcf-7d77dc47b4-vfdgk        true,false   2,7        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   CrashLoopBackOff
+open5gs-scp-7bdf7d9fbf-rljt7        true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   <none>
+open5gs-smf-74dc64b94b-xp9s7        true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   CrashLoopBackOff
+open5gs-udm-c65f85b7-r5mbw          true,false   2,2        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   <none>
+open5gs-udr-74bd654955-7mvxt        true,false   2,7        docker.io/gradiant/open5gs:2.7.0,docker.io/istio/proxyv2:1.24.2   CrashLoopBackOff
+open5gs-upf-dd99cb4c7-ln2jw         true         2          docker.io/gradiant/open5gs:2.7.0                                  <none>
+open5gs-webui-7bbbb9d978-zw4wg      false        1          docker.io/gradiant/open5gs-webui:2.7.0                            <none>
+ueransim-gnb-7596db45d6-6lkdm       false        2          docker.io/gradiant/ueransim:3.2.6                                 CrashLoopBackOff
+ueransim-gnb-ues-6f9769c4fc-x9xdk   false        4          docker.io/gradiant/ueransim:3.2.6                                 <none>

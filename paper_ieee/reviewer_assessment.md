@@ -1,30 +1,31 @@
-# Penilaian reviewer internal — draf artikel IEEE
+# Internal reviewer assessment — revised measurement-guideline paper
 
-**Keputusan simulasi:** *major revision* bila langsung diajukan sebagai artikel jurnal, tetapi naskah sudah layak menjadi draf yang dibahas dengan pembimbing. Penilaian ini menyangkut kekuatan bukti dan kecocokan venue; status Q3/Q4 dan penerimaan publikasi tidak dapat dipastikan dari naskah atau template.
+**Current assessment:** coherent on-premises methodological case study suitable for supervisor review. It is not yet submission-ready: the revised LaTeX has not been compiled locally because no TeX engine is installed, and external replication of the proposed guideline remains absent.
 
-## Yang sudah kuat
+## Contribution and scope
 
-- Pertanyaan penelitian terukur: perubahan latency, keberhasilan attach, CPU/RAM, dan cakupan keamanan saat beban UE berubah.
-- Unit replikasi load sweep adalah **run**, bukan UE individual. Naskah memisahkan p95 dalam run dari p95 antar-run dan menyatakan CI bootstrap sebagai interval per titik.
-- Hasil utama disajikan bersama batasnya: semua attach yang diamati berhasil hingga 32 UE, overhead latency tidak monoton, dan CPU sidecar naik pada sesi 1–16 UE. Titik 32 UE diberi label sesi berbeda.
-- Pilot host melaporkan seluruh fase termasuk hasil mesh yang tidak membaik konsisten; spike sekitar 200 ms dilokalisasi secara temporal tanpa mengklaim penyebab yang belum terbukti.
-- Konfigurasi keamanan disebut **Istio PERMISSIVE**, dengan trafik plaintext/passthrough dan denominator coverage dijelaskan. Naskah tidak menyebutnya mTLS penuh.
-- Daftar pustaka kini berisi 30 entri yang semuanya disitir, termasuk 25 sumber dari daftar pustaka skripsi. Artikel jurnal yang tersedia diprioritaskan dibanding versi preprint; contoh: tinjauan Gambo dan Almulhem diperbarui ke *Journal of Network and Systems Management* 2026. Tahun sumber GSMA diperbaiki menjadi 2025 dan nama penulis tesis Cicchiello diperbaiki.
+The manuscript presents a practical evaluation sequence for service mesh in a Kubernetes 5G core: define protocol and security scope, preflight the attach path, make the run the statistical unit, sweep UE load, separate NF and proxy resources, and investigate tail events before assigning a cause. AKS measurements are intentionally excluded from the paper per the supervisor's direction and remain part of the thesis.
 
-## Temuan mayor sebelum pengajuan jurnal
+The empirical demonstration uses on-premises Open5GS, UERANSIM, k3s, and Istio. It includes the initial two-UE baseline/mesh comparison, 1–32 UE load sweep, host-control pilot, and a separate eight-UE mTLS SCTP A–B–A intervention. The 32-UE point remains identified as a separate acquisition session.
 
-1. **Biaya mTLS kriptografis belum terisolasi.** Perbandingan baseline versus mesh PERMISSIVE mencampur efek proxy, routing, dan TLS. Artikel kini secara konsisten menyebut hasil sebagai biaya *konfigurasi mesh yang diuji*. Jika venue menuntut klaim biaya mTLS murni, perlu kondisi kontrol sidecar tanpa mTLS.
-2. **Generalisasi lintas platform masih terbatas.** AKS hanya memiliki pengukuran awal dua UE; load sweep dan pilot host hanya on-premises. Kedekatan overhead rata-rata awal tidak membuktikan kesetaraan platform. Artikel sudah menghindari klaim kesetaraan dan tidak memproyeksikan kurva beban on-premises ke AKS.
-3. **Mekanisme spike sekitar 200 ms belum teridentifikasi.** Log membatasi interval sebelum AMF mencatat Registration Complete, tetapi tidak membedakan transport, scheduling, atau waktu logging. Pilot hanya lima run per kondisi/fase dan urutannya tetap. Jangan menyebut penghentian service atau governor sebagai penyebab terkonfirmasi sampai ada capture/trace saat spike.
-4. **Audit cakupan historis terbatas.** Raw log Envoy load sweep tidak tersedia; persentase historis tidak sebanding dengan pilot yang memakai parser dan jendela observasi lain. Coverage pilot adalah klasifikasi request berdasarkan route/konfigurasi/respons, bukan bukti paket untuk setiap hop.
+## Delayed-SACK interpretation
 
-## Temuan minor dan kualitas rujukan
+The new A–B–A evidence materially strengthens the paper's tail-event analysis. At 200/20/200 ms, the median across-run within-run PDU p95 was 147.5/49.5/53.0 ms; PDU observations ≥200 ms were 5/80, 0/80, and 2/80. Packet-level DATA-to-SACK p95 moved from about 207 ms to about 21 ms and returned to about 207 ms. All 240 UE attaches succeeded. The manuscript calls delayed SACK a strong trigger in this specific eight-UE mTLS testbed, not a deterministic or universal cause.
 
-- Selisih dua kampanye pada beban dua UE cukup besar: median run awal on-premises 37,75/108,75 ms dan load sweep berikutnya 62,0/169,0 ms untuk baseline/mesh. Artikel kini menyajikan angka ini sebagai variasi antarsesi, bukan menggabungkan keduanya.
-- Jumlah transfer throughput tidak sama pada on-premises (sembilan baseline valid versus sepuluh mesh); naskah kini menyebutkannya.
-- Daftar 30 rujukan memenuhi permintaan memasukkan seluruh sumber skripsi, tetapi berisi beberapa tesis, preprint, dan tiga sumber industri. Dalam versi untuk venue tertentu, reviewer kemungkinan lebih menyukai rujukan jurnal/konferensi yang paling langsung relevan dan bisa meminta sumber industri dipangkas. Sumber industri di artikel hanya dipakai untuk konteks, bukan pembuktian hasil eksperimen.
-- Template saat ini adalah **IEEE conference**, sedangkan jurnal IEEE atau jurnal Scopus Q3/Q4 tertentu dapat meminta template, panjang, serta struktur berbeda. Periksa panduan venue sebelum submission.
+The earlier two-UE baseline host-control spikes remain a separate unresolved observation because that event was not packet-captured in the same campaign. The intervention's packet snap length also did not permit full NGAP payload decoding. The sequential A–B–A order and ten runs per block limit generalization.
 
-## Pemeriksaan yang telah dilakukan
+## Remaining risks
 
-Naskah dikompilasi lokal menjadi delapan halaman dua kolom dengan Tectonic/XeTeX. Tidak ada rujukan sitasi yang hilang, entri pustaka yang tidak disitir, contoh teks template, atau peringatan teks melampaui kolom. Overleaf dengan pdfLaTeX dapat menghasilkan sedikit perbedaan tata letak; PDF final tetap perlu diperiksa di sana.
+1. The guideline is demonstrated on one testbed and has not been externally validated.
+2. Baseline versus PERMISSIVE mesh does not isolate cryptographic cost; proxy, routing, and partial plaintext paths remain part of the measured treatment.
+3. The load-sweep and host-control campaigns are sequential, and five-run p95 values are coarse.
+4. Historical load-sweep Envoy logs were not retained, so coverage estimates from different sessions cannot be directly compared.
+5. The revised paper source needs a full pdfLaTeX compile on Overleaf, including visual review of the new intervention table and final page flow.
+
+## Verification performed
+
+- Removed AKS-specific results and platform-comparison claims from the paper text.
+- Added the delayed-SACK intervention, run-level summary, packet timing, limits, and primary references.
+- Confirmed every `\\cite{}` key has a bibliography item and every bibliography item is cited.
+- Confirmed LaTeX `begin`/`end` environment counts are balanced.
+- No current PDF preview was generated; any archived preview predates this revision.

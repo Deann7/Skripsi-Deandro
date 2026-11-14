@@ -1,0 +1,6 @@
+{
+  "utc": "2026-10-20T02:31:41.752Z",
+  "error": "RuntimeError('Tidak ditemukan satu pod gNB yang aktif')",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/run_amf_sched_filtered_probe_retry.py\", line 34, in <module>\n    pre=trace.ready_check()\n  File \"/home/dean/skripsi/scripts/run_causal_trace_campaign.py\", line 110, in ready_check\n    raise RuntimeError(\"Tidak ditemukan satu pod gNB yang aktif\")\nRuntimeError: Tidak ditemukan satu pod gNB yang aktif\n",
+  "completed_runs": []
+}

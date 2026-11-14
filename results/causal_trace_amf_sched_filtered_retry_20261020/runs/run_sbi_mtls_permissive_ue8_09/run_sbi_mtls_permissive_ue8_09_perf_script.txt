@@ -1,0 +1,1130 @@
+          nr-gnb  956636 [007] 26770.121521:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.121536:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.121540:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.121937:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.121955:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.121977:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.121981:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.122012:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.135960:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.135970:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.135973:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.136246:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.136256:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.136297:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.138501:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.138511:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.138515:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.138727:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.138737:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.138757:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.138763:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.138789:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.142871:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.142879:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.142881:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.143068:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.143077:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.143102:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.152245:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+    wrk:worker_0  300266 [008] 26770.152248: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=10 dest_cpu=7
+         swapper       0 [007] 26770.152258:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.152261:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.152281:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26770.152289:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26770.152491:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.152501:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.152526:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.154396:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.154406:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.154409:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.154547:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.154609:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.154898:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.154909:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.154933:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.154941:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.155106:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.155112:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.155127:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.155131:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.155156:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.172394:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+    wrk:worker_0  300266 [008] 26770.172398: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=7 dest_cpu=4
+         swapper       0 [004] 26770.172409:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26770.172413:       sched:sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [004] 26770.172757:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=R ==> next_comm=migration/4 next_pid=29 next_prio=0
+     migration/4      29 [004] 26770.172763: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=4 dest_cpu=0
+         swapper       0 [000] 26770.172772:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26770.172820:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.172831:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.172907:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.172914:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.172947:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.175462:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26770.175471:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26770.175474:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26770.175722:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175731:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175748:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175752:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175799:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175803:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175818:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175822:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.175851:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26770.181859:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+    wrk:worker_0  300266 [004] 26770.181863: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=0 dest_cpu=7
+         swapper       0 [007] 26770.181873:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.181876:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.182193:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.182205:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.182265:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.182272:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.182283:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26770.182285:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26770.182319:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.195881:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.195893:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.195897:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.196219:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.196231:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.196284:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26770.196292:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26770.196293:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26770.196295:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26770.196312:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.196319:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.196348:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26770.199038:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.199046:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.199048:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.199222:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199284:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199285:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26770.199287:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26770.199327:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199354:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199621:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199630:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199646:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199651:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199785:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199791:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199807:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199810:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199950:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199957:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199976:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.199979:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.200116:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.200124:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.200143:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.200147:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.200193:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [009] 26770.218992:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.219004:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.219008:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.219525:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219535:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219594:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219600:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219655:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219660:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219714:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219717:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.219743:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [009] 26770.222965:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.222976:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.222979:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.223432:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223443:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223464:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223470:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223534:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223540:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223560:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223565:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223617:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223623:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223642:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223646:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223696:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223700:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223715:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223719:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.223735:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [009] 26770.232341:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.232353:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26770.232356:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26770.232749:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232760:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232812:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232817:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232863:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232867:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232928:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232931:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26770.232962:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [007] 26770.249209:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+    wrk:worker_0  300266 [007] 26770.249212: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=7 dest_cpu=0
+         swapper       0 [000] 26770.249222:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26770.249225:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26770.249676:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249686:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249745:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249751:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249806:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249810:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249862:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249866:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26770.249899:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [007] 26770.253341:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+    wrk:worker_0  300266 [007] 26770.253344: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=0 dest_cpu=10
+         swapper       0 [010] 26770.253354:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.253358:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.253656:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.253712:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.253745:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.253764:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.253857:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.253874:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.254042:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.254090:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.254186:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.254196:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.254212:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.254215:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.254282:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [010] 26770.254292:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [010] 26770.254343:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [007] 26770.265298:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.265310:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.265313:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.265573:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.265582:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.265608:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [007] 26770.267494:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.267506:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.267509:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.267705:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.267716:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.267734:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.267741:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.267764:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [007] 26770.271638:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.271649:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.271652:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.271830:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.271839:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.271863:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [007] 26770.279967:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.279978:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.279981:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.280225:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.280238:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.280268:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [007] 26770.282132:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.282140:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.282143:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.282269:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.282337:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26770.282338:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [010] 26770.282339:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [010] 26770.282472:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+         swapper       0 [010] 26770.489403:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.489408:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26770.489413:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26770.489548:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+         swapper       0 [010] 26771.319286:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26771.319295:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26771.319301:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26771.319547:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26771.319563:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26771.319590:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26771.319596:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26771.319631:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26771.322850:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26771.322862:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26771.322866:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26771.322977:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+     pilot-agent  300256 [010] 26772.060409:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+     pilot-agent  300256 [010] 26772.060414: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=10 dest_cpu=0
+         swapper       0 [000] 26772.060427:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.060432:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.060548:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.060569:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.060593:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          nr-gnb  956636 [002] 26772.269545:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.269556:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.269559:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.269922:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.269938:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.269964:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.269969:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.270004:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [001] 26772.280074:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.280085:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.280089:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.280283:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.280288:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.280318:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280373:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280626:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280635:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280657:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280662:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280862:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280866:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280885:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.280891:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.281075:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.281081:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.281106:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.281112:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.281147:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [010] 26772.292664:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.292677:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.292682:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.292947:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293026:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293251:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293261:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293283:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.293292:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.293293:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.293296:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.293307:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293312:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293340:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [010] 26772.293485:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.293496:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.293499:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.293682:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293725:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293912:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.293924:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294062:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294070:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294095:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294118:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294138:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          nr-gnb  956636 [002] 26772.294157:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.294165:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.294168:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.294281:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.294290:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.294291:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.294294:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.294331:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294341:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294363:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294369:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.294392:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26772.302289:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.302302:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.302306:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.302541:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.302628:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.302855:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.302866:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.302887:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.302893:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.302934:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26772.305689:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.305699:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.305702:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.305929:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.305938:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.305984:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306027:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306152:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306174:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306370:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306379:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306401:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306404:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306450:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          nr-gnb  956636 [004] 26772.306557:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.306567:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.306571:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.306748:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306757:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306780:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306786:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.306811:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [001] 26772.312377:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.312389:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.312392:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.312787:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.312799:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.312865:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.312928:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.313092:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.313099:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.313283:        irq:softirq_entry: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [000] 26772.313288:         irq:softirq_exit: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [000] 26772.313289:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.313298:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.313299:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.313300:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.313354:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.313364:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.313383:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.313386:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.313405:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.319620:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.319630:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.319633:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.319698:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.320077:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.320084:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.320086:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.320104:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320111:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320281:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.320287:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.320288:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.320292:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.320433:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320441:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320493:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320498:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320616:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320622:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.320646:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.327476:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.327488:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.327491:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.327716:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.327727:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.327900:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.327907:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.328018:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.328024:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.328054:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.329204:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.329215:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.329219:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.329427:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.329436:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.329458:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.329461:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.329482:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [001] 26772.329702:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.329713:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.329716:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.329759:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [001] 26772.330049:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.330058:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.330061:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.330078:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.330083:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.330233:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.330243:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.330263:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.330268:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.330280:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.330283:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.330299:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26772.331398:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.331408:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.331410:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.331668:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.331678:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.331699:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.331704:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.331726:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26772.332348:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.332357:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.332360:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.332538:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.332544:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.332560:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.332564:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.332582:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.332645:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.332653:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.332655:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.332801:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.332808:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.332832:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.334451:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.334461:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.334463:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.334653:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.334662:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.334679:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.334681:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.334700:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.336505:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.336514:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.336517:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.336735:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.336744:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.336760:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.336765:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.336785:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.340521:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.340531:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.340534:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.340777:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.340785:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.340843:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.340895:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.341006:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.341045:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.341236:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.341244:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.341265:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.341269:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.341281:        irq:softirq_entry: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [000] 26772.341282:         irq:softirq_exit: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [000] 26772.341325:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26772.342374:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.342383:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.342385:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.342602:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.342647:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.342702:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=R ==> next_comm=migration/0 next_pid=18 next_prio=0
+     migration/0      18 [000] 26772.342710: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=0 dest_cpu=4
+          nr-gnb  956636 [004] 26772.342720:       sched:sched_switch: prev_comm=nr-gnb prev_pid=956636 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [004] 26772.342855:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.342893:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.342905:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=R ==> next_comm=migration/4 next_pid=29 next_prio=0
+     migration/4      29 [004] 26772.342910: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=4 dest_cpu=0
+          nr-gnb  956637 [000] 26772.342931:       sched:sched_switch: prev_comm=nr-gnb prev_pid=956637 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.343180:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343190:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343208:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343214:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343281:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.343288:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [000] 26772.343290:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.343293:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [000] 26772.343356:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343395:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343634:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343643:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343665:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343671:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343799:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.343825:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.344053:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.344064:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.344085:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.344091:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.344118:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26772.346677:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.346686:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26772.346689:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.346912:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.346924:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.346951:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.355233:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+    wrk:worker_0  300266 [006] 26772.355236: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=0 dest_cpu=10
+         swapper       0 [010] 26772.355246:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26772.355249:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26772.355325:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.355439:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26772.355446:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26772.355448:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26772.355468:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26772.355475:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26772.355659:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26772.355670:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26772.355705:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.356418:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26772.356429:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26772.356432:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26772.356506:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.356820:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+    wrk:worker_0  300266 [011] 26772.356824: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=10 dest_cpu=4
+         swapper       0 [004] 26772.356833:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+    wrk:worker_1  291268 [000] 26772.356840: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=4 dest_cpu=0
+    wrk:worker_1  291268 [000] 26772.356846:       sched:sched_switch: prev_comm=wrk:worker_1 prev_pid=291268 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26772.356869:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.356875:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26772.356971:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.357589:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+    wrk:worker_0  300266 [011] 26772.357592: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=0 dest_cpu=4
+         swapper       0 [004] 26772.357601:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26772.357607:       sched:sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [004] 26772.357676:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/4 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.357836:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26772.357846:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26772.357851:       sched:sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [004] 26772.357869:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.357875:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.357954:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/4 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.358126:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+    wrk:worker_0  300266 [011] 26772.358129: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=4 dest_cpu=2
+         swapper       0 [002] 26772.358139:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+         swapper       0 [002] 26772.358144:       sched:sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [002] 26772.358254:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/2 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.361391:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+         swapper       0 [002] 26772.361402:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+         swapper       0 [002] 26772.361406:       sched:sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [002] 26772.361431:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.361439:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.361477:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/2 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.361889:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+         swapper       0 [002] 26772.361899:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+         swapper       0 [002] 26772.361903:       sched:sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [002] 26772.362132:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.362143:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.362172:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/2 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.363867:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+         swapper       0 [002] 26772.363879:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+         swapper       0 [002] 26772.363883:       sched:sched_switch: prev_comm=swapper/2 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [002] 26772.364098:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.364111:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.364134:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.364142:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [002] 26772.364168:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/2 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.366344:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=002
+    wrk:worker_0  300266 [006] 26772.366347: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=2 dest_cpu=4
+         swapper       0 [004] 26772.366356:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26772.366359:       sched:sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [004] 26772.366583:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.366591:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.366608:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.366612:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.366633:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/4 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.369884:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26772.369895:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26772.369899:       sched:sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [004] 26772.370145:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370154:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370183:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370231:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370282:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [004] 26772.370286:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [004] 26772.370373:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370380:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370400:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370421:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370475:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370483:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370586:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370594:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370612:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370647:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370672:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370679:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370698:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370702:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [004] 26772.370724:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/4 next_pid=0 next_prio=120
+          nr-gnb  956636 [004] 26772.371508:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+          nr-gnb  956636 [004] 26772.371511: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=4 dest_cpu=7
+         swapper       0 [007] 26772.371524:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.371528:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.371718:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.371731:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.371752:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.371756:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.371787:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [011] 26772.374050:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.374060:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.374063:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.374281:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26772.374289:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26772.374315:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374365:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374524:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374533:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374549:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374552:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374662:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374670:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374691:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374694:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.374722:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.380643:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.380654:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.380658:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.380804:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.386105:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.386116:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.386119:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.386150:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.386156:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.386179:    irq:irq_handler_entry: irq=84 name=mt7921e
+    open5gs-amfd  946842 [007] 26772.386183:     irq:irq_handler_exit: irq=84 ret=handled
+    open5gs-amfd  946842 [007] 26772.386184:        irq:softirq_entry: vec=6 [action=TASKLET]
+    open5gs-amfd  946842 [007] 26772.386190:         irq:softirq_exit: vec=6 [action=TASKLET]
+    open5gs-amfd  946842 [007] 26772.386281:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26772.386287:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26772.386288:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386294:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386295:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386298:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386299:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386303:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386304:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386312:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386313:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386316:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26772.386409:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+         swapper       0 [007] 26772.577401:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.577408:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.577421:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.577746:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.577791:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.578205:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.578225:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.578258:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.578265:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.578327:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.591720:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.591738:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.591749:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.591898:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.604641:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.604656:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.604664:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.604868:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.604878:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.604909:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.604991:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.605020:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.605025:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.605056:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          nr-gnb  956636 [009] 26772.606430:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.606438:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.606442:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.606615:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.606624:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.606644:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.606647:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26772.606675:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26772.615031:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.615044:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26772.615048:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26772.615180:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          nr-gnb  956636 [006] 26774.768290:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+          nr-gnb  956636 [006] 26774.768294: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=7 dest_cpu=8
+         swapper       0 [008] 26774.768306:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.768308:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.768730:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.768754:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.768779:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.768785:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.768813:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [002] 26774.778491:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.778501:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.778505:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.778780:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.778848:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779148:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779158:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779179:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779183:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779280:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.779288:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.779395:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779403:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779421:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779425:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779580:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779587:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779603:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779607:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.779625:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.792977:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.792988:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.792993:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.793225:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793289:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793290:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.793291:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.793328:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793334:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793586:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793608:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793681:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793691:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793708:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793710:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793736:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793768:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.793789:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+          nr-gnb  956636 [010] 26774.793812:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+          nr-gnb  956636 [010] 26774.793815: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=8 dest_cpu=7
+         swapper       0 [007] 26774.793824:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.793827:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.793976:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.793986:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.794007:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.794012:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.794036:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.804501:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.804513:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.804515:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.804746:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.804808:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.804938:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.804960:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805134:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805141:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805157:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805159:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805283:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26774.805290:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26774.805291:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26774.805295:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26774.805298:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805305:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805321:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805325:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805344:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          nr-gnb  956636 [004] 26774.805449:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.805458:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.805460:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.805611:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805619:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805635:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805639:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.805656:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.811517:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.811527:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.811530:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.811751:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.811759:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.811785:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [002] 26774.815593:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.815602:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.815605:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.815816:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.815826:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.815894:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [002] 26774.816143:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.816151:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.816153:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.816282:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26774.816284:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26774.816399:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816456:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816487:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816504:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816670:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816679:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816697:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816703:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.816726:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          nr-gnb  956636 [004] 26774.817028:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.817037:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.817039:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.817177:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.817184:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.817200:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.817204:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.817226:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.819995:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.820004:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.820007:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.820186:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.820195:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.820223:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [002] 26774.820484:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.820492:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.820495:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.820649:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.820657:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.820678:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [002] 26774.820883:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.820892:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.820894:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.820934:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [002] 26774.821218:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.821226:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.821228:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.821243:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.821248:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.821282:        irq:softirq_entry: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [007] 26774.821283:         irq:softirq_exit: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [007] 26774.821377:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.821384:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.821407:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [002] 26774.822371:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.822381:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.822384:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.822552:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.822560:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.822575:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.822577:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.822595:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.824396:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.824405:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.824408:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.824620:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.824628:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.824644:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.824648:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.824669:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.824962:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.824970:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.824972:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.825152:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.825159:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.825261:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.825267:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.825302:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26774.830556:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.830568:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.830571:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.830652:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26774.830826:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.830835:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.830837:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.830855:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.830861:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831044:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831051:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831154:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831159:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831182:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26774.831322:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.831331:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.831333:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.831538:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831591:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831775:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831783:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831797:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831801:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.831828:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26774.833148:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.833156:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.833158:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.833281:        irq:softirq_entry: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [007] 26774.833283:         irq:softirq_exit: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [007] 26774.833379:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833387:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833402:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833407:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833534:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833542:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833561:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833566:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.833591:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26774.835046:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.835056:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.835060:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.835282:        irq:softirq_entry: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [007] 26774.835284:         irq:softirq_exit: vec=1 [action=TIMER]
+    open5gs-amfd  946842 [007] 26774.835285:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26774.835290:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [007] 26774.835291:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26774.835292:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [007] 26774.835322:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835329:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835360:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835365:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835556:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835566:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835585:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835591:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.835614:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.835843:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.835854:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.835858:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.836015:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.836023:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.836045:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.840048:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+    wrk:worker_0  300266 [000] 26774.840050: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=7 dest_cpu=8
+         swapper       0 [008] 26774.840060:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.840063:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.840263:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.840271:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.840281:        irq:softirq_entry: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [008] 26774.840289:         irq:softirq_exit: vec=7 [action=SCHED]
+    open5gs-amfd  946842 [008] 26774.840290:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.840291:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.840315:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.843603:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.843612:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.843615:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.843844:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.843895:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.843934:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.843940:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844092:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844124:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844280:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.844284:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [008] 26774.844358:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844385:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844459:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844468:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844682:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844688:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844705:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844709:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.844760:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.846042:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.846052:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.846054:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.846197:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.846206:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.846222:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.846224:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.846248:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26774.847980:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.847987:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.847990:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.848032:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [000] 26774.848415:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.848423:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+         swapper       0 [008] 26774.848425:       sched:sched_switch: prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [008] 26774.848439:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.848445:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.848604:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.848612:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.848626:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.848630:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [008] 26774.848648:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26774.853603:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=008
+    wrk:worker_0  300266 [008] 26774.853606: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=8 dest_cpu=7
+         swapper       0 [007] 26774.853616:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.853619:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.853734:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [008] 26774.854622:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.854632:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.854635:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.854654:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.854662:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.854861:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.854921:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855071:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855104:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855338:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855346:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855364:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855367:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855468:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855492:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855678:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855686:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855702:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855705:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855813:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.855844:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.856029:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.856038:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.856054:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.856058:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.856082:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [009] 26774.863936:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.863948:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.863951:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.864141:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.864150:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.864176:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.864207:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.864220:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.864224:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [007] 26774.864250:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+          nr-gnb  956636 [006] 26774.865271:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+          nr-gnb  956636 [006] 26774.865275: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=7 dest_cpu=0
+         swapper       0 [000] 26774.865287:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+         swapper       0 [000] 26774.865292:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26774.865451:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26774.865461:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26774.865481:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26774.865484:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26774.865511:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [004] 26774.866079:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=000
+    wrk:worker_0  300266 [004] 26774.866082: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=0 dest_cpu=7
+         swapper       0 [007] 26774.866091:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+         swapper       0 [007] 26774.866093:       sched:sched_switch: prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [007] 26774.866196:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [005] 26774.866602:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=007
+    wrk:worker_0  300266 [005] 26774.866605: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=7 dest_cpu=6
+         swapper       0 [006] 26774.866616:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.866621:       sched:sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [006] 26774.866642:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.866650:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.866740:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/6 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [005] 26774.866817:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.866826:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.866829:       sched:sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [006] 26774.866882:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/6 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [005] 26774.866983:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.866992:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.866996:       sched:sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [006] 26774.867013:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.867020:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.867104:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/6 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [005] 26774.877270:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.877281:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.877291:       sched:sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [006] 26774.877415:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/6 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [005] 26774.882395:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.882404:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.882408:       sched:sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [006] 26774.882639:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.882648:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.882679:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.882716:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.882732:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.882737:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.882769:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/6 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [005] 26774.883055:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.883064:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+         swapper       0 [006] 26774.883067:       sched:sched_switch: prev_comm=swapper/6 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [006] 26774.883225:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883233:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883246:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883289:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883291:        irq:softirq_entry: vec=9 [action=RCU]
+    open5gs-amfd  946842 [006] 26774.883292:         irq:softirq_exit: vec=9 [action=RCU]
+    open5gs-amfd  946842 [006] 26774.883379:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883386:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883409:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883427:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883443:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883448:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883467:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883470:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [006] 26774.883498:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/6 next_pid=0 next_prio=120
+          nr-gnb  956636 [006] 26774.883930:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=006
+          nr-gnb  956636 [006] 26774.883933: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=6 dest_cpu=10
+         swapper       0 [010] 26774.883942:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26774.883945:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26774.884112:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26774.884123:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26774.884139:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26774.884144:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26774.884164:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26774.891696:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26774.891707:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26774.891710:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26774.891836:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+     ksoftirqd/6      36 [006] 26775.089517:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26775.089537:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26775.089549:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26775.089944:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.089961:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.089988:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.089994:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.090182:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.090192:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.090216:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.090222:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [010] 26775.090255:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+    wrk:worker_0  300266 [006] 26775.104576:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26775.104590:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+         swapper       0 [010] 26775.104597:       sched:sched_switch: prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [010] 26775.104823:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120
+     pilot-agent  300257 [002] 26777.060636:       sched:sched_waking: comm=open5gs-amfd pid=946842 prio=120 target_cpu=010
+     pilot-agent  300257 [002] 26777.060639: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=10 dest_cpu=4
+         swapper       0 [004] 26777.060652:       sched:sched_wakeup: comm=open5gs-amfd pid=946842 prio=120 target_cpu=004
+         swapper       0 [004] 26777.060655:       sched:sched_switch: prev_comm=swapper/4 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [004] 26777.060686:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=R ==> next_comm=migration/4 next_pid=29 next_prio=0
+     migration/4      29 [004] 26777.060691: sched:sched_migrate_task: comm=open5gs-amfd pid=946842 prio=120 orig_cpu=4 dest_cpu=0
+         swapper       0 [000] 26777.060704:       sched:sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120
+    open5gs-amfd  946842 [000] 26777.060790:        irq:softirq_entry: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26777.060808:         irq:softirq_exit: vec=3 [action=NET_RX]
+    open5gs-amfd  946842 [000] 26777.060828:       sched:sched_switch: prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120

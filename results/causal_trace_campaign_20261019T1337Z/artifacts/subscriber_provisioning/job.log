@@ -1,0 +1,12 @@
+Warning: Could not access file: EACCES: permission denied, mkdir '/data/db/.mongodb'
+MongoServerError: E11000 duplicate key error collection: open5gs.subscribers index: imsi_1 dup key: { imsi: "999700000000003" }
+Warning: Could not access file: EACCES: permission denied, mkdir '/data/db/.mongodb'
+MongoServerError: E11000 duplicate key error collection: open5gs.subscribers index: imsi_1 dup key: { imsi: "999700000000004" }
+Warning: Could not access file: EACCES: permission denied, mkdir '/data/db/.mongodb'
+MongoServerError: E11000 duplicate key error collection: open5gs.subscribers index: imsi_1 dup key: { imsi: "999700000000005" }
+Warning: Could not access file: EACCES: permission denied, mkdir '/data/db/.mongodb'
+MongoServerError: E11000 duplicate key error collection: open5gs.subscribers index: imsi_1 dup key: { imsi: "999700000000006" }
+Warning: Could not access file: EACCES: permission denied, mkdir '/data/db/.mongodb'
+MongoServerError: E11000 duplicate key error collection: open5gs.subscribers index: imsi_1 dup key: { imsi: "999700000000007" }
+Warning: Could not access file: EACCES: permission denied, mkdir '/data/db/.mongodb'
+MongoServerError: E11000 duplicate key error collection: open5gs.subscribers index: imsi_1 dup key: { imsi: "999700000000008" }

@@ -1,0 +1,6 @@
+{
+  "at_utc": "2026-10-20T01:57:30.995914Z",
+  "error": "RuntimeError('restored UE resolved no IP, expected 10.42.0.36')",
+  "host_timer_ms": "200",
+  "amf_timer_ms": "200"
+}

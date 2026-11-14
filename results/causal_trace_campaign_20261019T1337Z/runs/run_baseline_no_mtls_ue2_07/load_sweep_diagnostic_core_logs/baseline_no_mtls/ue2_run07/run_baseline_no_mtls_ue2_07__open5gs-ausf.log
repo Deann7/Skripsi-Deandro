@@ -1,0 +1,2 @@
+2026-10-19T20:45:21.127394980+07:00 [32m10/19 13:45:21.127[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [621c7396-cbc2-41f1-8052-adaa0d0a7122:1] (../lib/sbi/path.c:216)
+2026-10-19T20:45:21.130895402+07:00 [32m10/19 13:45:21.130[0m: [[33msbi[0m] [1;36mWARNING[0m: [UDM] (SCP-discover) NF has already been added [621c7396-cbc2-41f1-8052-adaa0d0a7122:2] (../lib/sbi/path.c:216)

@@ -1,0 +1,4 @@
+{
+  "failed_at_utc": "2026-10-19T13:35:16.226Z",
+  "error": "module 'run_onprem_diagnostic_campaign' has no attribute 'core_status'"
+}

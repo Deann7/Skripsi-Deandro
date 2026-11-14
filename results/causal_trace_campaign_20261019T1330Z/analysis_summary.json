@@ -1,0 +1,6 @@
+{
+  "statistics": [],
+  "spike_count_pdu_ge200ms": 0,
+  "spikes": [],
+  "run_unit": "median across UEs in each run"
+}

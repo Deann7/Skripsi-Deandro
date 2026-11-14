@@ -1,0 +1,375 @@
+{
+  "node": [
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "alpha.kubernetes.io/provided-node-ip": "192.168.1.30",
+          "flannel.alpha.coreos.com/backend-data": "{\"VNI\":1,\"VtepMAC\":\"52:b6:f1:89:59:e5\"}",
+          "flannel.alpha.coreos.com/backend-type": "vxlan",
+          "flannel.alpha.coreos.com/kube-subnet-manager": "true",
+          "flannel.alpha.coreos.com/public-ip": "192.168.1.30",
+          "k3s.io/hostname": "dean-Modern-14-C5M",
+          "k3s.io/internal-ip": "192.168.1.30",
+          "k3s.io/node-args": "[\"server\",\"--node-ip\",\"192.168.1.30\"]",
+          "k3s.io/node-config-hash": "SA5PDOFDUBL7LKL6V6XSU5CKK7TGA23WGNZTWLNCNINZ2323DZMQ====",
+          "k3s.io/node-env": "{}",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-08-19T14:58:51Z",
+        "finalizers": [
+          "wrangler.cattle.io/node"
+        ],
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/instance-type": "k3s",
+          "beta.kubernetes.io/os": "linux",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "dean-modern-14-c5m",
+          "kubernetes.io/os": "linux",
+          "node-role.kubernetes.io/control-plane": "true",
+          "node.kubernetes.io/instance-type": "k3s"
+        },
+        "name": "dean-modern-14-c5m",
+        "resourceVersion": "362311",
+        "uid": "6150b259-e690-402e-b533-da0d9735a9dc"
+      },
+      "spec": {
+        "podCIDR": "10.42.0.0/24",
+        "podCIDRs": [
+          "10.42.0.0/24"
+        ],
+        "providerID": "k3s://dean-modern-14-c5m"
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "192.168.1.30",
+            "type": "InternalIP"
+          },
+          {
+            "address": "dean-Modern-14-C5M",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "12",
+          "ephemeral-storage": "104855010632",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "15734464Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "12",
+          "ephemeral-storage": "107786812Ki",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "15734464Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-10-20T02:48:58Z",
+            "lastTransitionTime": "2026-10-19T13:19:27Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-10-20T02:48:58Z",
+            "lastTransitionTime": "2026-10-19T13:19:27Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-10-20T02:48:58Z",
+            "lastTransitionTime": "2026-10-19T13:19:27Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-10-20T02:48:58Z",
+            "lastTransitionTime": "2026-10-19T13:19:27Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "declaredFeatures": [
+          "ExtendWebSocketsToKubelet",
+          "InPlacePodLevelResourcesVerticalScaling",
+          "InPlacePodVerticalScalingInitContainers",
+          "RestartAllContainersOnContainerExits"
+        ],
+        "features": {
+          "supplementalGroupsPolicy": true
+        },
+        "images": [
+          {
+            "names": [
+              "docker.io/gradiant/open5gs-dbctl@sha256:332031245fceb7714e295c235faf974dcb7ab5538bcbb51600bd219088602197",
+              "docker.io/gradiant/open5gs-dbctl:0.10.3"
+            ],
+            "sizeBytes": 436102475
+          },
+          {
+            "names": [
+              "docker.io/grafana/grafana@sha256:7cb8c64c4d57a57e734073f3cc94620adb24a0acb929bd80ba9f14017e3a975b",
+              "docker.io/grafana/grafana:13.1.1"
+            ],
+            "sizeBytes": 378373023
+          },
+          {
+            "names": [
+              "docker.io/bitnamilegacy/mongodb@sha256:916202d7af766dd88c2fff63bf711162c9d708ac7a3ffccd2aa812e3f03ae209",
+              "docker.io/bitnamilegacy/mongodb:4.4.15"
+            ],
+            "sizeBytes": 217014677
+          },
+          {
+            "names": [
+              "quay.io/prometheus/prometheus@sha256:64f71bb84e03c855948418b0fc5dea53e9543d8e3fc9931598f583805507f05e",
+              "quay.io/prometheus/prometheus:v3.13.2-distroless"
+            ],
+            "sizeBytes": 106447732
+          },
+          {
+            "names": [
+              "docker.io/gradiant/ueransim@sha256:015b30d5fa0f9fa847cfa254ba48a336195c2a77a25122cea71114d8b09265ab",
+              "docker.io/gradiant/ueransim:3.2.6"
+            ],
+            "sizeBytes": 95403557
+          },
+          {
+            "names": [
+              "docker.io/gradiant/open5gs-webui@sha256:61e3e63ccd334217613dd3853638ccd4b8431e56333dd84ce77765bb7ff38d25",
+              "docker.io/gradiant/open5gs-webui:2.7.0"
+            ],
+            "sizeBytes": 95013830
+          },
+          {
+            "names": [
+              "docker.io/istio/proxyv2@sha256:445156b5f4a780242d079a47b7d88199cbbb5959c92358469b721af490eca1ae",
+              "docker.io/istio/proxyv2:1.24.2"
+            ],
+            "sizeBytes": 90253837
+          },
+          {
+            "names": [
+              "docker.io/rancher/local-path-provisioner@sha256:1eba82e9c386038b4af6d69cca7519fac738c28c42735ed48ce70c882ad0d80f",
+              "docker.io/rancher/local-path-provisioner:v0.0.36"
+            ],
+            "sizeBytes": 89390500
+          },
+          {
+            "names": [
+              "docker.io/istio/pilot@sha256:f0bcb10a51dbb2b9e5552e7f82aa7fcc2ff4dd6d0d7d2224986036b1645b855b",
+              "docker.io/istio/pilot:1.24.2"
+            ],
+            "sizeBytes": 74463213
+          },
+          {
+            "names": [
+              "docker.io/rancher/klipper-helm@sha256:5425a2b4613d2458dbdff99218e8d487ebb59c20e7a941f061c0777070f0aac1",
+              "docker.io/rancher/klipper-helm:v0.13.3-build20260727"
+            ],
+            "sizeBytes": 74172006
+          },
+          {
+            "names": [
+              "docker.io/gradiant/open5gs@sha256:b2ce2bc3f2b033c64621d131ace37d6e6dd8f154f1bd9bce2cbd2e7efef57986",
+              "docker.io/gradiant/open5gs:2.7.0"
+            ],
+            "sizeBytes": 73391044
+          },
+          {
+            "names": [
+              "docker.io/rancher/mirrored-library-traefik@sha256:4299bbed850421258fc5448c2e0e6ad350981d4d335a68de11b92448aedbefe5",
+              "docker.io/rancher/mirrored-library-traefik:3.7.8"
+            ],
+            "sizeBytes": 54509210
+          },
+          {
+            "names": [
+              "quay.io/prometheus/alertmanager@sha256:9e082985f56f4c8c9f724e18f2288c6708f472e56a5286b8863d080434ea065d",
+              "quay.io/prometheus/alertmanager:v0.33.1"
+            ],
+            "sizeBytes": 39808609
+          },
+          {
+            "names": [
+              "docker.io/networkstatic/iperf3@sha256:5b99d62400dc1ffd8ac212dba1c576f27ce4df01d6cd3cba0fbdca6850ca1e90",
+              "docker.io/networkstatic/iperf3:latest"
+            ],
+            "sizeBytes": 33540439
+          },
+          {
+            "names": [
+              "docker.io/networkstatic/iperf3@sha256:25bce1d02f5e1c0acb4a4376815b87059ad730cd9a1c18ce8a9cb9babd7ad05f"
+            ],
+            "sizeBytes": 30519127
+          },
+          {
+            "names": [
+              "quay.io/kiwigrid/k8s-sidecar@sha256:21b9fe7bb29d65caf2445ccbf96ff6eda5e589a92bd8f5188f957fe75b551d72",
+              "quay.io/kiwigrid/k8s-sidecar:2.10.0"
+            ],
+            "sizeBytes": 30194362
+          },
+          {
+            "names": [
+              "docker.io/rancher/mirrored-coredns-coredns@sha256:900f9c109f7a33545d3c811516e8376df9019147b750f5ce3e254468769176ea",
+              "docker.io/rancher/mirrored-coredns-coredns:1.14.6"
+            ],
+            "sizeBytes": 23758055
+          },
+          {
+            "names": [
+              "docker.io/rancher/mirrored-metrics-server@sha256:d9862115e7c7881280d3d75ca26bda8ffc0fc213315979575bf23ce9826205c0",
+              "docker.io/rancher/mirrored-metrics-server:v0.9.0"
+            ],
+            "sizeBytes": 23258428
+          },
+          {
+            "names": [
+              "quay.io/prometheus-operator/prometheus-operator@sha256:a001ed10a3823bbf2410ea347796d0e35ff8decd24fb98acbe7ab9e98d431c39",
+              "quay.io/prometheus-operator/prometheus-operator:v0.93.0"
+            ],
+            "sizeBytes": 20930563
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-state-metrics/kube-state-metrics@sha256:85108987d044b18a098126732f98602df408888c0f7d456241f5abefb9744bc1",
+              "registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.19.1"
+            ],
+            "sizeBytes": 18897162
+          },
+          {
+            "names": [
+              "quay.io/prometheus-operator/prometheus-config-reloader@sha256:0ccb22ca9f3f6fd9f76ce95585d18bd2e363d421c534dde710be4bd13caa551d",
+              "quay.io/prometheus-operator/prometheus-config-reloader:v0.93.0"
+            ],
+            "sizeBytes": 14570898
+          },
+          {
+            "names": [
+              "quay.io/prometheus/node-exporter@sha256:8c9bac11973b94b59be88d6e11fee4429aa743c8846cdc75d65b18db33f6a106",
+              "quay.io/prometheus/node-exporter:v1.12.1-distroless"
+            ],
+            "sizeBytes": 13123706
+          },
+          {
+            "names": [
+              "docker.io/curlimages/curl@sha256:7c12af72ceb38b7432ab85e1a265cff6ae58e06f95539d539b654f2cfa64bb13",
+              "docker.io/curlimages/curl:latest"
+            ],
+            "sizeBytes": 10652192
+          },
+          {
+            "names": [
+              "ghcr.io/jkroepke/kube-webhook-certgen@sha256:d0e80b2f62fe43bb5e1b96adc692132fb4522e802f4cf673c09b1f94722b8cb6",
+              "ghcr.io/jkroepke/kube-webhook-certgen:1.8.5"
+            ],
+            "sizeBytes": 9083762
+          },
+          {
+            "names": [
+              "docker.io/rancher/klipper-lb@sha256:910944bb0bd94f060a82a56ca1ea1c577d3e49b3473a093a47a985f32e92d94a",
+              "docker.io/rancher/klipper-lb:v0.4.17"
+            ],
+            "sizeBytes": 5280144
+          },
+          {
+            "names": [
+              "docker.io/rancher/mirrored-library-busybox@sha256:101b4afd76732482eff9b95cae5f94bcf295e521fbec4e01b69c5421f3f3f3e5",
+              "docker.io/rancher/mirrored-library-busybox:1.37.0"
+            ],
+            "sizeBytes": 2151353
+          },
+          {
+            "names": [
+              "docker.io/rancher/mirrored-pause@sha256:f548e0e8e3dc1896ca956272154dde3314e8cc4fde0a57577ee9fa1c63f5baf4",
+              "docker.io/rancher/mirrored-pause:3.10.2"
+            ],
+            "sizeBytes": 320805
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "a1105784-65bc-480b-b669-da182aa0e9a1",
+          "containerRuntimeVersion": "containerd://2.3.2-k3s2",
+          "kernelVersion": "6.8.0-138-generic",
+          "kubeProxyVersion": "",
+          "kubeletVersion": "v1.36.3+k3s1",
+          "machineID": "6dcb11235ea4420686939b1af9e82e39",
+          "operatingSystem": "linux",
+          "osImage": "Ubuntu 22.04.5 LTS",
+          "swap": {
+            "capacity": 2147479552
+          },
+          "systemUUID": "03000200-0400-0500-0006-000700080009"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": false,
+              "userNamespaces": false
+            },
+            "name": "runhcs-wcow-process"
+          }
+        ]
+      }
+    }
+  ],
+  "pods_ready": true,
+  "metrics_api": "NAME                 CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   \ndean-modern-14-c5m   1554m        12%      7222Mi          47%",
+  "gnb_pod": "ueransim-gnb-7596db45d6-kf8vv",
+  "sctp_ng_setup_log_verified": true,
+  "checked_at_utc": "2026-10-20T02:53:03.288Z",
+  "restored_attach": [
+    {
+      "imsi": "999700000000001",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 60.0,
+      "pdu_latency_ms": 43.0,
+      "total_attach_latency_ms": 103.0
+    },
+    {
+      "imsi": "999700000000002",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 83.0,
+      "pdu_latency_ms": 41.0,
+      "total_attach_latency_ms": 124.0
+    }
+  ]
+}

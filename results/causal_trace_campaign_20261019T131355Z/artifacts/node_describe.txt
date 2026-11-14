@@ -1,0 +1,115 @@
+$ kubectl describe node dean-modern-14-c5m
+exit=0
+Name:               dean-modern-14-c5m
+Roles:              control-plane
+Labels:             beta.kubernetes.io/arch=amd64
+                    beta.kubernetes.io/instance-type=k3s
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=amd64
+                    kubernetes.io/hostname=dean-modern-14-c5m
+                    kubernetes.io/os=linux
+                    node-role.kubernetes.io/control-plane=true
+                    node.kubernetes.io/instance-type=k3s
+Annotations:        alpha.kubernetes.io/provided-node-ip: 192.168.1.30
+                    flannel.alpha.coreos.com/backend-data: {"VNI":1,"VtepMAC":"52:b6:f1:89:59:e5"}
+                    flannel.alpha.coreos.com/backend-type: vxlan
+                    flannel.alpha.coreos.com/kube-subnet-manager: true
+                    flannel.alpha.coreos.com/public-ip: 192.168.1.30
+                    k3s.io/hostname: dean-Modern-14-C5M
+                    k3s.io/internal-ip: 192.168.1.30
+                    k3s.io/node-args: ["server","--node-ip","192.168.1.30"]
+                    k3s.io/node-config-hash: SA5PDOFDUBL7LKL6V6XSU5CKK7TGA23WGNZTWLNCNINZ2323DZMQ====
+                    k3s.io/node-env: {}
+                    node.alpha.kubernetes.io/ttl: 0
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Wed, 19 Aug 2026 21:58:51 +0700
+Taints:             node.kubernetes.io/unreachable:NoExecute
+                    node.kubernetes.io/unreachable:NoSchedule
+Unschedulable:      false
+Lease:
+  HolderIdentity:  dean-modern-14-c5m
+  AcquireTime:     <unset>
+  RenewTime:       Tue, 20 Oct 2026 03:11:05 +0700
+Conditions:
+  Type             Status    LastHeartbeatTime                 LastTransitionTime                Reason              Message
+  ----             ------    -----------------                 ------------------                ------              -------
+  MemoryPressure   Unknown   Tue, 20 Oct 2026 03:10:55 +0700   Mon, 19 Oct 2026 20:11:56 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+  DiskPressure     Unknown   Tue, 20 Oct 2026 03:10:55 +0700   Mon, 19 Oct 2026 20:11:56 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+  PIDPressure      Unknown   Tue, 20 Oct 2026 03:10:55 +0700   Mon, 19 Oct 2026 20:11:56 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+  Ready            Unknown   Tue, 20 Oct 2026 03:10:55 +0700   Mon, 19 Oct 2026 20:11:56 +0700   NodeStatusUnknown   Kubelet stopped posting node status.
+Addresses:
+  InternalIP:  192.168.1.30
+  Hostname:    dean-Modern-14-C5M
+Capacity:
+  cpu:                12
+  ephemeral-storage:  107786812Ki
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             15734464Ki
+  pods:               110
+Allocatable:
+  cpu:                12
+  ephemeral-storage:  104855010632
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             15734464Ki
+  pods:               110
+System Info:
+  Machine ID:                 6dcb11235ea4420686939b1af9e82e39
+  System UUID:                03000200-0400-0500-0006-000700080009
+  Boot ID:                    a1105784-65bc-480b-b669-da182aa0e9a1
+  Kernel Version:             6.8.0-138-generic
+  OS Image:                   Ubuntu 22.04.5 LTS
+  Operating System:           linux
+  Architecture:               amd64
+  Container Runtime Version:  containerd://2.3.2-k3s2
+  Kubelet Version:            v1.36.3+k3s1
+PodCIDR:                      10.42.0.0/24
+PodCIDRs:                     10.42.0.0/24
+ProviderID:                   k3s://dean-modern-14-c5m
+Non-terminated Pods:          (27 in total)
+  Namespace                   Name                                                        CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                                                        ------------  ----------  ---------------  -------------  ---
+  istio-system                istiod-59d575f656-mm6nj                                     500m (4%)     0 (0%)      2Gi (13%)        0 (0%)         10d
+  kube-system                 coredns-54996dc9b4-wfcxv                                    100m (0%)     0 (0%)      70Mi (0%)        170Mi (1%)     10d
+  kube-system                 local-path-provisioner-58d557dc48-qsxhq                     0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  kube-system                 metrics-server-5b9b894ddc-4tvnp                             100m (0%)     0 (0%)      70Mi (0%)        0 (0%)         10d
+  kube-system                 svclb-traefik-08e59a80-hqbvq                                0 (0%)        0 (0%)      0 (0%)           0 (0%)         60d
+  kube-system                 traefik-59b7647586-bszms                                    0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  alertmanager-kube-prometheus-stack-alertmanager-0           0 (0%)        0 (0%)      200Mi (1%)       0 (0%)         10d
+  monitoring                  kube-prometheus-stack-grafana-7b84f574d9-ll6sd              0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  kube-prometheus-stack-kube-state-metrics-f86c785bd-tjs8x    0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  kube-prometheus-stack-operator-76d8dd58c6-rknxm             0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  monitoring                  kube-prometheus-stack-prometheus-node-exporter-mkds2        0 (0%)        0 (0%)      0 (0%)           0 (0%)         60d
+  monitoring                  prometheus-kube-prometheus-stack-prometheus-0               0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  open5gs                     open5gs-amf-6c8ccb685d-sph55                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-ausf-67d475559-lpjrr                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-bsf-55f974c474-kbqdv                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-mongodb-766db86b48-7mp2h                            0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  open5gs                     open5gs-nrf-6f469bddb7-mhmrt                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-nssf-8f9d75d65-2twh5                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-pcf-7d77dc47b4-vfdgk                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-scp-7bdf7d9fbf-rljt7                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-smf-74dc64b94b-xp9s7                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-udm-c65f85b7-r5mbw                                  100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-udr-74bd654955-7mvxt                                100m (0%)     2 (16%)     128Mi (0%)       1Gi (6%)       10d
+  open5gs                     open5gs-upf-dd99cb4c7-ln2jw                                 0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  open5gs                     open5gs-webui-7bbbb9d978-zw4wg                              0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  open5gs                     ueransim-gnb-7596db45d6-6lkdm                               0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+  open5gs                     ueransim-gnb-ues-6f9769c4fc-x9xdk                           0 (0%)        0 (0%)      0 (0%)           0 (0%)         10d
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests      Limits
+  --------           --------      ------
+  cpu                1700m (14%)   20 (166%)
+  memory             3668Mi (23%)  10410Mi (67%)
+  ephemeral-storage  0 (0%)        0 (0%)
+  hugepages-1Gi      0 (0%)        0 (0%)
+  hugepages-2Mi      0 (0%)        0 (0%)
+Events:
+  Type    Reason                          Age        From              Message
+  ----    ------                          ----       ----              -------
+  Normal  NodeNotReady                    2m         node-controller   Node dean-modern-14-c5m status is now: NodeNotReady
+  Normal  CertificateExpirationOK         <invalid>  k3s-cert-monitor  Node and Certificate Authority certificates managed by k3s are OK
+  Normal  RegisteredNode                  <invalid>  node-controller   Node dean-modern-14-c5m event: Registered Node dean-modern-14-c5m in Controller
+  Normal  NodePasswordValidationComplete  <invalid>  k3s-supervisor    Deferred node password secret validation complete

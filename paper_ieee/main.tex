@@ -12,46 +12,90 @@
 \pgfplotsset{compat=1.18}
 
 \begin{document}
-\title{Load and Host Variability of Attach Latency in a Kubernetes 5G Core with Permissive mTLS}
+\title{Evaluating Service Mesh in a Kubernetes 5G Core: A Measurement Guideline Informed by Load and Host Variability}
 \author{\IEEEauthorblockN{Deandro Najwan Ahmad Syahbanna}
 \IEEEauthorblockA{\textit{Computer Engineering, Department of Electrical Engineering}\\
 \textit{Universitas Indonesia}\\Jakarta, Indonesia\\deandro.najwan@ui.ac.id}}
 \maketitle
 
 \begin{abstract}
-Service meshes can add mutual transport authentication to a cloud-native 5G core, but their latency cost is difficult to interpret when attach times vary across runs. This paper evaluates an Open5GS and UERANSIM testbed without sidecars and with Istio sidecars under permissive mutual TLS. Initial two-user-equipment measurements were performed on bare-metal Kubernetes and Azure Kubernetes Service. A separate on-premises load sweep tested one to thirty-two concurrent user equipments, followed by a diagnostic campaign and a two-user-equipment host-control pilot. Initial mean attach overhead was similar on the two platforms, but that observation does not establish platform equivalence. All observed load-sweep attaches succeeded, while latency overhead varied non-monotonically with load. In the host-control pilot, baseline tail latency improved after nonessential services were paused and the CPU governor was changed; the mesh condition did not improve consistently. Timestamp correlation localized two approximately two-hundred-millisecond spikes to the interval before the access and mobility function logged Registration Complete. The precise mechanism remains unresolved. These results quantify an operational mesh trade-off while exposing the limits of permissive security coverage and conclusions drawn from a single measurement session.
+Service-mesh performance claims in a 5G core depend on which interfaces are intercepted, what security is actually negotiated, and how repeated UE attaches are sampled. We formulate a measurement guideline that specifies protocol scope, functional preflight, run-level replication, load-dependent latency and resource analysis, security-coverage auditing, and tail-event diagnosis. We demonstrate it on an on-premises Open5GS and UERANSIM testbed without sidecars and with Istio sidecars under permissive mutual TLS. A load sweep covers 1--32 concurrent UEs, while later host-control and targeted SCTP experiments examine latency variation. All observed sweep attaches succeeded, while mesh latency overhead was non-monotonic. At two UEs, the baseline sweep had a coefficient of variation of 0.686 across run medians and a p95-to-median ratio of 3.89, exposing variability concealed by the median contrast. Host controls coincided with a smaller baseline tail in a five-run pilot, while the mesh condition did not improve consistently. In a separate eight-UE mTLS intervention, changing the active AMF SCTP delayed-SACK setting from 200 to 20 ms reduced the median run-level PDU p95 from 147.5 to 49.5 ms; restoring 200 ms restored 203--205 ms DATA-to-SACK intervals and two PDU spikes. The result supports delayed SACK as a strong trigger in that testbed, but not as a deterministic explanation for every tail event. The guideline is demonstrated on one testbed, not validated as a universal 5G benchmark.
 \end{abstract}
 \begin{IEEEkeywords}
-5G core, service mesh, mutual TLS, attach latency, Kubernetes
+5G core, service mesh, evaluation methodology, attach latency, Kubernetes
 \end{IEEEkeywords}
 
 \section{Introduction}
 The 5G core uses a service-based architecture in which network functions (NFs) exchange control-plane messages through service-based interfaces (SBIs) \cite{ts23501,ts23502}. Mutual authentication and protected NF communication are important security goals \cite{ts33501,nistzta}. An Istio service mesh can add sidecar proxies and mutual TLS (mTLS) to these exchanges. Its \emph{PERMISSIVE} peer-authentication mode, however, accepts both mTLS and plaintext traffic \cite{istiopeer}; sidecar presence does not establish complete SBI encryption.
 
-A comparison of two means can hide slow runs, dependence between UEs attached in the same run, and changes in host conditions. Prior service-mesh studies show that overhead depends on architecture, configuration, and workload \cite{meshmtls,meshinsight}. We therefore report distributions, attach success, resource use, and security-coverage limits alongside mean overhead. The contributions are an initial two-UE comparison on on-premises Kubernetes and Azure Kubernetes Service (AKS), an on-premises sweep from 1 to 32 UEs with runs as repetitions, and a follow-up diagnosis and host-control pilot for unexplained latency variation. The evidence characterizes the tested mesh configuration; it does not isolate cryptographic cost from proxy cost or establish the physical cause of every spike.
+A comparison of two means can hide slow runs, dependence between UEs attached in the same run, and changes in host conditions. Prior service-mesh studies show that overhead depends on architecture, configuration, and workload \cite{meshmtls,meshinsight}. A 5G attach further crosses a simulated radio access network, N2 signaling, and several core NFs; a delay measured at the UE cannot automatically be assigned to an SBI sidecar. We therefore develop an evaluation sequence that pairs latency distributions with functional boundaries, resource attribution, host-state records, and measured security coverage.
 
-Three questions organize the analysis. First, how much does adding the permissive mesh change attach latency and NF resources under the original two-UE workload on each platform? Second, does increasing simultaneous UE attach from one to 32 create a measurable reliability limit or a consistent latency and CPU scaling pattern? Third, can ordinary host controls explain the unusually slow PDU intervals observed after the load sweep? Separating these questions matters because their campaigns have different run counts, platform coverage, and instrumentation. A numerical result from one campaign is not treated as a replication of another.
+The contribution is a concrete reporting and diagnosis guideline demonstrated through on-premises campaigns: an initial two-UE comparison, a 1--32 UE load sweep, a host-control pilot, and a targeted SCTP intervention. The guideline identifies where a comparison ceases to support a causal claim: UEs in one run share system state; permissive peer authentication does not guarantee mTLS on every SBI route; and a latency interval at the UE cannot be assigned to an SBI proxy without event-level evidence. The empirical result is the behavior of this configuration, not an estimate of cryptographic cost alone.
+
+Three questions guide the demonstration. First, what latency, reliability, and resource differences appear when the tested permissive mesh is added? Second, how do those differences and their between-run variability change with simultaneous UE load? Third, how can an unusually slow attach be localized, and what can a reversible protocol-level intervention establish about a candidate cause? The campaigns differ in time and instrumentation; their measurements remain separate.
 
 \section{Related Work}
-Kulkarni and Fahmy measured security mechanisms in a cloud-native 5G control plane \cite{kulkarni}. Generic service-mesh evaluations show latency and resource costs \cite{meshmtls} that vary by proxy configuration and workload \cite{meshinsight}. NIST defines zero-trust principles \cite{nistzta}, but Istio PERMISSIVE explicitly permits plaintext alongside mTLS \cite{istiopeer}. This paper therefore reports measured request classification as well as the configured security mode.
+Kulkarni and Fahmy measured security mechanisms in a cloud-native 5G control plane \cite{kulkarni}. A service-mesh comparison includes a native-Kubernetes baseline, native mTLS, and alternative mesh architectures, with load, latency, memory, CPU, and errors as measurement dimensions \cite{meshmtls}. MeshInsight decomposes proxy overhead and shows that the dominant component changes with protocol and configuration \cite{meshinsight}. These studies establish that a single ``mTLS overhead'' number is workload-dependent; neither alone specifies how to interpret shared-run UE attach measurements or incomplete security coverage in this 5G testbed.
 
-Kulkarni's dissertation extends the 5G security evaluation \cite{kulkarnithesis}. Aldas and Babakian analyze mesh readiness for 5G discovery and communication \cite{meshreadiness}; Dab \emph{et al.} examine 5G service-function chaining with Network Service Mesh \cite{dab}. Atalay \emph{et al.} measure public-cloud 5G core performance without the present mesh treatment \cite{atalay}. Recent surveys cover cloud-native telecom networks \cite{cloudjourney} and service meshes at the mobile edge \cite{mecmesh}. None reports this testbed's run-level attach response to a UE load sweep.
+Method-oriented work also informs the proposed sequence. Straesser \emph{et al.} connect orchestration benchmark scope to metrics and measurement methods \cite{straesser}. RFC 8172 calls for documenting virtual network function (VNF) infrastructure and shared resources because they affect repeatability and latency tails \cite{rfc8172}. Istio's own benchmarking guidance emphasizes deployment profile, proxy resources, workload, and tail latency \cite{istiobenchmark}. These are precedents for disciplined benchmarking, not claims that no evaluation guidance exists. Our narrower addition is to connect those principles to the protocol boundaries and observability limits of a 5G attach under a partially encrypted service mesh.
 
-Zero-trust reviews synthesize adoption across domains \cite{gambo,mushtaq}, while dos Santos focuses on Kubernetes controls \cite{dosantos}. Panda addresses critical 5G interfaces \cite{panda}; Rathi \emph{et al.} propose identity-based TLS for the SBI \cite{rathi}; Zhang \emph{et al.} examine industrial 5G collaboration \cite{zhangindustrial}; and Alboqmi and Gamble evaluate vulnerability-driven mesh trust \cite{alboqmi}. These address security design rather than the measured latency distribution of an incomplete PERMISSIVE deployment.
+Kulkarni's dissertation extends the 5G security evaluation \cite{kulkarnithesis}. Other 5G work examines mesh readiness \cite{meshreadiness}, service-function chaining \cite{dab}, and public-cloud core performance \cite{atalay}; surveys frame cloud-native telecom and mobile-edge deployments \cite{cloudjourney,mecmesh}. These studies do not report repeated UE-attach behavior under this partially encrypted mesh.
 
-Rodigari \emph{et al.} study zero-trust multi-cloud performance \cite{rodigari}. Orchestration benchmarking by Straesser \emph{et al.} \cite{straesser}, managed Kubernetes versus Nomad comparison \cite{cardas}, managed-cloud CI/CD measurements \cite{khan}, multi-cloud cost modeling \cite{cicchiello}, and a later orchestration dissertation \cite{straesserthesis} inform experimental context but use different workloads. Industry reports discuss standalone 5G, public cloud, and operator security concerns \cite{gsma,telecoms,nokia}; they are context rather than peer-reviewed performance evidence. None of these sources establishes a load knee or a cause for the observed host-sensitive attach tail.
+Zero-trust reviews \cite{gambo,mushtaq}, Kubernetes controls \cite{dosantos}, 5G-interface security \cite{panda}, identity-based SBI TLS \cite{rathi}, industrial 5G collaboration \cite{zhangindustrial}, and vulnerability-driven mesh trust \cite{alboqmi} inform the security context. They do not measure the latency distribution of this PERMISSIVE deployment.
 
-\section{System and Experimental Method}
+Zero-trust multi-cloud performance \cite{rodigari}, orchestration comparison \cite{cardas}, cloud CI/CD \cite{khan}, multi-cloud cost modeling \cite{cicchiello}, and an orchestration dissertation \cite{straesserthesis} use different workloads. Industry reports provide context on 5G, public cloud, and operator security \cite{gsma,telecoms,nokia}, but do not establish a load knee or explain this attach tail.
+
+\begin{table}[t]
+\caption{Methodological Relation to Selected Prior Work}
+\label{tab:prior}\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}p{2.15cm}>{\raggedright\arraybackslash}p{3.5cm}@{}}
+\toprule
+Source & Main evaluation method & Element adapted or extended here\\
+\midrule
+Mesh comparison \cite{meshmtls} & Mesh and native baselines under load & Distinguish proxy, TLS, and partial-coverage contrasts\\
+MeshInsight \cite{meshinsight} & Decompose proxy overhead by workload & Avoid assigning end-to-end attach cost to TLS alone\\
+COFFEE \cite{straesser} & Map orchestration tasks to metrics & Define UE attach and the run-level analysis unit\\
+RFC 8172 \cite{rfc8172} & Report VNF infrastructure and shared resources & Record host controls, sessions, and long-tail limits\\
+Istio guide \cite{istiobenchmark} & Benchmark proxy with production-like setup & Add 5G protocol scope and SBI coverage audit\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Evaluation Guideline}
+The guideline is a sequence of measurement decisions rather than a new latency model. Table~\ref{tab:guideline} states the minimum evidence produced at each step. The order matters: a failed preflight or a route outside the mesh changes what a later latency comparison means. A researcher can apply the sequence to another 5G core, but should adapt its load points, traffic policy, and clock instrumentation to that deployment.
+
+\begin{table}[t]
+\caption{Proposed Evaluation Sequence and Decision Rules}
+\label{tab:guideline}\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.15cm}>{\raggedright\arraybackslash}p{2.60cm}>{\raggedright\arraybackslash}p{3.60cm}@{}}
+\toprule
+Step & Record & Interpretation rule\\
+\midrule
+Scope & NF, protocol, intercepted port, route, security policy & Call traffic protected only when observed evidence supports it\\
+Preflight & Pod readiness, restarts, N2 association, complete attach & Exclude recovery runs using a declared rule\\
+Contrast & Baseline and mesh configuration, software versions, order & Attribute differences to the whole tested configuration unless controls isolate components\\
+Load & UE count, run ID, per-UE timestamps and success & Aggregate UEs within a run before estimating uncertainty across runs\\
+Resource & NF, proxy, database, UPF CPU/RAM; sampling window & Distinguish application from proxy and snapshots from peaks\\
+Tail audit & Run distribution, event timestamps, host state, packet/CPU traces when available & Localize a slow interval; name an unobserved mechanism a hypothesis\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The minimum report contains the workload and timing boundaries, the number and order of independent runs, median and tail latency with a stated percentile convention, attach success, separated application and proxy resource measurements, and an explicit mTLS denominator. It also identifies changes of session or measurement method. A proxy-only control would be necessary to estimate proxy overhead separately from cryptography; without it, ``mesh configuration overhead'' is the identifiable contrast. The demonstrated checklist is supported by one testbed and should be evaluated against other cores and mesh modes before being treated as a general benchmark standard.
+
+\section{Case Study: System and Experimental Method}
 \subsection{Testbed and Security Configuration}
-Open5GS supplies the core NFs; UERANSIM emulates a gNB and UEs. The on-premises platform is single-node bare-metal k3s on an AMD Ryzen 5 5625U host with approximately 15 GiB of RAM. AKS used one Standard\_D4s\_v5 node with four virtual CPUs and 16 GiB of RAM. Hardware, chart versions, and measurement times differ between platforms.
+Open5GS supplies the core NFs; UERANSIM emulates a gNB and UEs. The testbed is single-node bare-metal k3s on an AMD Ryzen 5 5625U host with approximately 15 GiB of RAM.
 
-The on-premises host ran Ubuntu 22.04.5 with six physical cores and 12 hardware threads; the initial core deployment used Open5GS 2.7.0 and Istio 1.24.2. Both clusters had one Kubernetes worker node, avoiding a separate cross-node placement variable in the measured deployments. The Open5GS Helm-chart versions differed across the on-premises and AKS installations. Therefore, platform differences cannot be attributed uniquely to bare metal versus managed Kubernetes. Subscriber settings used a single network slice and the same data-network name in the initial two-UE comparison.
+The host ran Ubuntu 22.04.5 with six physical cores and 12 hardware threads; the core deployment used Open5GS 2.7.0 and Istio 1.24.2. Subscriber settings used a single network slice and the same data-network name in the initial two-UE comparison.
 
 The baseline runs without Istio sidecars. The second condition gives ten SBI NFs Envoy sidecars under Istio PERMISSIVE peer authentication. The UPF, MongoDB, WebUI, and radio simulator remain outside the mesh. Some Open5GS discovery results advertise pod IP addresses, so some calls take passthrough routes. A STRICT configuration prevented UE registration in this implementation; those failed attempts are a feasibility observation, not throughput samples.
 
 The ten injected functions are AMF, AUSF, BSF, NRF, NSSF, PCF, SCP, SMF, UDM, and UDR. The N2 port on the AMF is excluded from proxy interception because gNB--AMF signaling uses SCTP rather than SBI HTTP. UPF traffic includes PFCP and GTP-U and is outside the chosen SBI protection scope. In this topology, retaining a sidecar on the UPF also interfered with data-plane operation, so the functional mesh configuration excluded it altogether. Fig.~\ref{fig:testbed} gives the protocol boundaries. The term mesh condition throughout this paper means this exact permissive configuration.
 
-Open5GS NFs discover peers using addresses returned by the NRF. In the tested implementation, some of these were direct pod addresses rather than Kubernetes Service names. Envoy then classified affected destinations as \texttt{PassthroughCluster}; its usual mesh-cluster mTLS origination did not apply. Under STRICT peer authentication, a plaintext request on such a path could be terminated and registration failed. The same failure pattern was observed during deployment on both platforms. This makes partial coverage a functional constraint of the tested configuration, not merely a missing reporting field.
+Open5GS NFs discover peers using addresses returned by the NRF. In the tested implementation, some of these were direct pod addresses rather than Kubernetes Service names. Envoy then classified affected destinations as \texttt{PassthroughCluster}; its usual mesh-cluster mTLS origination did not apply. Under STRICT peer authentication, a plaintext request on such a path could be terminated and registration failed. This makes partial coverage a functional constraint of the tested configuration, not merely a missing reporting field.
 
 \begin{figure}[t]
 \centering
@@ -67,12 +111,12 @@ Open5GS NFs discover peers using addresses returned by the NRF. In the tested im
 \node[outside] (upf) at (7.6,-0.3) {UPF\\outside mesh};
 \node[outside] (db) at (3.8,-0.3) {MongoDB\\outside mesh};
 \draw[flow] (ue)--node[above,note]{N2/SCTP}(amf);
-\draw[flow] (amf)--node[above,note]{SBI HTTP\\mTLS or plaintext}(peers);
+\draw[flow] (amf)--node[above,note]{SBI HTTP}(peers);
 \draw[flow] (peers)--node[right,note]{via SMF}(upf);
 \node[draw=cyan!65!black,dashed,rounded corners=4pt,fit=(amf)(peers),
  inner sep=6pt,label={[note]below:Istio scope: ten SBI NFs}] {};
 \end{tikzpicture}}
-\caption{Logical testbed and mesh scope. The load and host-control experiments were on-premises only.}
+\caption{Logical on-premises testbed and mesh scope. SBI HTTP can use mTLS or plaintext under PERMISSIVE; N2/SCTP and the UPF remain outside interception.}
 \label{fig:testbed}
 \end{figure}
 
@@ -93,25 +137,24 @@ Radio & Simulated & UE and gNB outside mesh\\
 \end{table}
 
 \subsection{Campaigns, Metrics, and Replication}
-Table~\ref{tab:campaigns} separates campaigns that differ in time and instrumentation. Each run recreates only the UE pod. Its UEs share system state, so one median across UEs is calculated per run before statistics across runs. Initial platform measurements use two UEs per run. The 32-UE load point was collected in a separate session from 1--16 UEs; campaigns are not pooled to increase sample size.
+Table~\ref{tab:campaigns} separates campaigns that differ in time and instrumentation. Each run recreates only the UE pod. Its UEs share system state, so one median across UEs is calculated per run before statistics across runs. Initial measurements use two UEs per run. The 32-UE load point was collected in a separate session from 1--16 UEs; campaigns are not pooled to increase sample size.
 
 \begin{table}[t]
 \caption{Measurement Campaigns}
 \label{tab:campaigns}\centering\scriptsize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}lllr@{}}
-\toprule Campaign & Platform & UEs & Runs/cell\\
+\begin{tabular}{@{}lll@{}}
+\toprule Campaign & UEs & Runs/cell\\
 \midrule
-Initial & On-prem. & 2 & 30\\
-Initial & AKS & 2 & 10\\
-Load sweep & On-prem. & 1, 2, 4, 8, 16, 32 & 20/load\\
-Diagnosis & On-prem. & 2, 8 & 10/load\\
-Host control & On-prem. & 2 & 5/phase\\
+Initial two-UE & 2 & 30\\
+Load sweep & 1, 2, 4, 8, 16, 32 & 20/load\\
+Host control & 2 & 5/phase\\
+SCTP intervention & 8 & 10/block\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-In each measured run, Kubernetes replaces the UE pod, UERANSIM starts its RRC and NAS procedures, and the log parser waits for Registration and PDU Session Establishment success for every configured UE. The gNB and the core are not restarted as part of each repetition. This is a repeat attach workload, not a full-cluster cold start. For the initial platform campaign, the two UEs share one simulator deployment and its restart; treating their two observations as independent would understate uncertainty. For the load sweep, the UE count varies while the selected mesh topology remains the same.
+In each measured run, Kubernetes replaces the UE pod, UERANSIM starts its RRC and NAS procedures, and the log parser waits for Registration and PDU Session Establishment success for every configured UE. The gNB and the core are not restarted as part of each repetition. This is a repeat attach workload, not a full-cluster cold start. In the initial campaign, the two UEs share one simulator deployment and its restart; treating their two observations as independent would understate uncertainty. For the load sweep, the UE count varies while the selected mesh topology remains the same.
 
 Before the host-control pilot, readiness of the core, the gNB--AMF association, and a successful two-UE attach were verified. The pilot logs pod readiness and restart count per run and retains timestamped UE, NF, and Envoy records. A warm-up affected by an obsolete AMF endpoint was excluded before the measured sequence began. It is important to exclude that startup fault consistently: a disconnected gNB would measure recovery of the testbed, not normal attach latency. The pilot's instrumentation is richer than that of the earlier load sweep, which did not preserve all raw Envoy access logs.
 
@@ -121,9 +164,14 @@ T_{\rm reg}&=t_{\rm reg,ok}-t_{\rm RRC,start},\\
 T_{\rm PDU}&=t_{\rm PDU,ok}-t_{\rm PDU,req},\\
 T_{\rm att}&=t_{\rm PDU,ok}-t_{\rm RRC,start}.
 \end{align}
-These are application-log intervals. The measured PDU interval can include time before the AMF logs Registration Complete and is not solely SMF or UPF processing time. For each campaign cell, we report the median, nearest-rank 95th percentile (p95), and sample standard deviation (SD) of run medians. With five host-control runs, p95 equals the largest run median and is a coarse tail estimate.
+These are application-log intervals. The measured PDU interval can include time before the AMF logs Registration Complete and is not solely SMF or UPF processing time. For each campaign cell, we report the median, nearest-rank 95th percentile (p95), and sample standard deviation (SD) of run medians. With five host-control runs, p95 equals the largest run median and is a coarse tail estimate. For a descriptive scale-free view of between-run variation, let $x_r$ be the median total attach latency of run $r$; we calculate
+\begin{equation}
+{\rm CV}=\frac{s(x_r)}{\overline{x}_r},\qquad R_{95}=\frac{Q_{0.95}(x_r)}{{\rm median}(x_r)},
+\label{eq:variability}
+\end{equation}
+where $s$ is sample SD, $\overline{x}_r$ is the mean of run medians, and $Q_{0.95}$ is their nearest-rank p95. Both quantities are dimensionless. CV is sensitive to rare high runs, which is useful for flagging them but does not identify their cause. We do not use a between-run p99 as a principal statistic: with 20 runs, nearest-rank p99 is simply the maximum, and with five runs it is even less stable. Likewise, an in-run percentile is not a tail estimate for a one-UE run.
 
-Open5GS application and Envoy CPU/RAM are distinguished. Initial platform resource values came from container metrics over the measurement window. The load sweep used one post-attach snapshot per run; it does not represent transient peaks. The host-control pilot additionally retained timestamped UE/NF/Envoy logs, Kubernetes readiness, restarts and events, and host and container samples.
+Open5GS application and Envoy CPU/RAM are distinguished. Initial resource values came from container metrics over the measurement window. The load sweep used one post-attach snapshot per run; it does not represent transient peaks. The host-control and SCTP-intervention campaigns additionally retained timestamped UE/NF/Envoy logs, Kubernetes readiness, restarts and events, and host and container samples.
 For the load sweep, percentile-bootstrap 95\% confidence intervals (CIs) used 20,000 resamples of whole runs within each condition, preserving the shared state of UEs in a run. These are pointwise CIs, not simultaneous bands for a fitted scaling law. The reported relative overhead is $(M_{\rm mesh}/M_{\rm base}-1)\times100\%$, where $M$ is the median of run-level attach medians.
 
 The initial throughput workload used TCP \texttt{iperf3} between a UE tunnel and a server behind the UPF, with ten-second transfers. This path is predominantly data plane, whereas the mesh treatment targets SBI control-plane calls. It is included to check whether the functioning configuration damaged user traffic, not to estimate TLS processing throughput. Initial NF CPU/RAM used container time-series metrics; load-sweep CPU/RAM used post-attach \texttt{kubectl top} snapshots. These distinct measurement methods and windows are reported separately rather than combined into one resource trend.
@@ -135,25 +183,22 @@ The temporarily paused units were \texttt{apt-daily.timer}, \texttt{apt-daily-up
 
 The pilot was intentionally a small intervention test rather than a new load sweep. In each of the three phases, baseline and mesh used two UEs and five run repetitions. The same kernel was retained. No process pinning, IRQ pinning, CPU isolation, or PREEMPT\_RT kernel was applied, so the pilot cannot estimate the effects of those interventions. It can only compare the observed phases under the service and governor treatments that were actually applied.
 
-\section{Results}
-\subsection{Initial Two-UE Platform Comparison}
-The initial mean total attach latency was 39.17 ms without sidecars and 115.08 ms with the permissive mesh on-premises, an increase of 193.8\%. AKS means were 41.90 and 123.65 ms, an increase of 195.1\%. These nearby relative changes are descriptive, not an equivalence test. Table~\ref{tab:initial} recalculates distributions using one median of two UEs per run. Its high AKS mesh p95 and SD show a slow run in that session. Previously calculated UE-level Mann--Whitney p-values are not used as principal inference because the two UEs in one run are not independent.
+\section{Case Study Results}
+\subsection{Initial Two-UE On-Premises Comparison}
+In the initial on-premises session, mean total attach latency increased from 39.17 ms without sidecars to 115.08 ms with the permissive mesh, a descriptive increase of 193.8\%. Table~\ref{tab:initial} reports the distribution using one median of two UEs per run. Earlier UE-level significance tests are not used as principal inference because the two UEs in a run share system state and are not independent experimental units.
 
-Table~\ref{tab:procedure} separates the original UE-level procedural means. Both measured phases were slower under the mesh on both platforms, but their relative changes were not the same. On-premises Registration increased by 205.2\% and PDU establishment by 176.7\%; the corresponding AKS changes were 164.6\% and 238.2\%. A similar total mean overhead therefore hides different phase composition. The AKS mesh PDU p95 was 222 ms across its 20 UE observations, versus a PDU median of 40 ms. This tail cannot be inferred from the mean total attach time alone.
+Table~\ref{tab:procedure} separates the original UE-level procedural means. Registration increased by 205.2\% and PDU establishment by 176.7\%. The different phase changes show why total attach latency alone does not identify where the measured delay occurs.
 
 \begin{table}[t]
 \caption{Initial Procedure Means Across UEs, in Milliseconds}
 \label{tab:procedure}\centering\footnotesize
-\begin{tabular}{@{}llrrr@{}}
+\begin{tabular}{@{}lrrr@{}}
 \toprule
-Platform & Procedure & Baseline & Mesh & Change\\
+Procedure & Baseline & Mesh & Change\\
 \midrule
-On-prem. & Registration & 23.60 & 72.02 & +205.2\%\\
-On-prem. & PDU session & 15.57 & 43.07 & +176.7\%\\
-On-prem. & Total attach & 39.17 & 115.08 & +193.8\%\\
-AKS & Registration & 24.30 & 64.30 & +164.6\%\\
-AKS & PDU session & 17.55 & 59.35 & +238.2\%\\
-AKS & Total attach & 41.90 & 123.65 & +195.1\%\\
+Registration & 23.60 & 72.02 & +205.2\%\\
+PDU session & 15.57 & 43.07 & +176.7\%\\
+Total attach & 39.17 & 115.08 & +193.8\%\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -161,36 +206,31 @@ AKS & Total attach & 41.90 & 123.65 & +195.1\%\\
 \begin{table}[t]
 \caption{Initial Total Attach Latency, One Median per Run}
 \label{tab:initial}\centering\footnotesize
-\begin{tabular}{@{}llrrrr@{}}
+\begin{tabular}{@{}lrrrr@{}}
 \toprule
-Platform & Condition & $n$ & Median & p95 & SD\\
- & & runs & \multicolumn{3}{c}{(ms)}\\
+Condition & $n$ & Median & p95 & SD\\
+ & runs & \multicolumn{3}{c}{(ms)}\\
 \midrule
-On-prem. & Baseline & 30 & 37.75 & 44.0 & 4.79\\
-On-prem. & Mesh & 30 & 108.75 & 149.0 & 14.87\\
-AKS & Baseline & 10 & 40.75 & 50.0 & 4.65\\
-AKS & Mesh & 10 & 105.75 & 264.0 & 49.62\\
+Baseline & 30 & 37.75 & 44.0 & 4.79\\
+Mesh & 30 & 108.75 & 149.0 & 14.87\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The initial aggregate CPU of ten SBI NFs and their sidecars changed from 12.54 to 48.08 mCPU on-premises and from 11.58 to 41.91 mCPU on AKS. Corresponding RAM changed from 96.83 to 495.62 MiB and from 98.62 to 447.57 MiB. In the mesh condition, the sidecars accounted for most of the additional footprint. Measured data-plane throughput was approximately 307.04 versus 306.80 Mb/s on-premises (nine valid baseline and ten mesh transfers) and 615.03 versus 608.74 Mb/s on AKS (ten transfers per condition). These are observations under the tested traffic and network placement, not a claim of zero throughput effect in general.
+The initial aggregate CPU of ten SBI NFs and their sidecars changed from 12.54 to 48.08 mCPU. Corresponding RAM changed from 96.83 to 495.62 MiB. In the mesh condition, the sidecars accounted for most of the additional footprint. Measured data-plane throughput was approximately 307.04 versus 306.80 Mb/s (nine valid baseline and ten mesh transfers). These are observations under the tested traffic and network placement, not a claim of zero throughput effect in general.
 
-Table~\ref{tab:initialresource} shows why a total CPU/RAM number is insufficient. On-premises, 38.25 of 48.08 mCPU and 353.59 of 495.62 MiB in the mesh configuration came from the ten sidecars. On AKS, the corresponding contributions were 33.40 of 41.91 mCPU and 307.16 of 447.57 MiB. The application containers' measured resource use did not simply increase by the total mesh increment; much of the new footprint was the proxy layer itself. Absolute throughput differed greatly between the two networks, so cross-platform Mbps are not compared as if the hosts had identical NIC, CNI, and routing conditions.
+Table~\ref{tab:initialresource} shows why a total CPU/RAM number is insufficient. Of the 48.08 mCPU and 495.62 MiB measured under the mesh, 38.25 mCPU and 353.59 MiB came from the ten sidecars. Much of the added footprint was the proxy layer itself.
 
 \begin{table}[t]
 \caption{Initial SBI-NF Resource Footprint}
 \label{tab:initialresource}\centering\footnotesize
-\begin{tabular}{@{}llrr@{}}
+\begin{tabular}{@{}lrr@{}}
 \toprule
-Platform & Component & CPU (mCPU) & RAM (MiB)\\
+Component & CPU (mCPU) & RAM (MiB)\\
 \midrule
-On-prem. & Baseline NFs & 12.54 & 96.83\\
-On-prem. & Mesh NFs & 9.83 & 142.03\\
-On-prem. & Mesh sidecars & 38.25 & 353.59\\
-AKS & Baseline NFs & 11.58 & 98.62\\
-AKS & Mesh NFs & 8.51 & 140.41\\
-AKS & Mesh sidecars & 33.40 & 307.16\\
+Baseline NFs & 12.54 & 96.83\\
+Mesh NFs & 9.83 & 142.03\\
+Mesh sidecars & 38.25 & 353.59\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -235,6 +275,27 @@ UEs & Median difference & Overhead & \multicolumn{2}{c}{Within-run p95 (ms)}\\
 16 & 83.0 (62.5--106.5) & 56.8 (40.6--85.1) & 160.8 & 255.3\\
 32 & 28.3 (3.0--58.0) & 14.1 (1.4--30.4) & 241.7 & 279.0\\
 \bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:loadvariation} applies \eqref{eq:variability} to the 20 run medians in each sweep cell. At two UEs, the baseline CV is 0.686 and its p95 is 3.89 times its median; the mesh values are 0.165 and 1.14. Thus the 172.6\% median mesh overhead at that load coexists with a much less stable baseline tail. The one-UE cells are relatively stable but have an unusually high PDU median under both conditions. This pattern warns against using one median contrast to infer a load-scaling law. The 32-UE row describes a different session and is not a paired continuation of the 1--16-UE series.
+
+\begin{table}[t]
+\caption{Between-Run Attach Variability in the Load Sweep}
+\label{tab:loadvariation}\centering\footnotesize
+\begin{tabular}{@{}rcccc@{}}
+\toprule
+UEs & \multicolumn{2}{c}{CV} & \multicolumn{2}{c}{$R_{95}$}\\
+ & Baseline & Mesh & Baseline & Mesh\\
+\midrule
+1 & 0.008 & 0.011 & 1.02 & 1.02\\
+2 & 0.686 & 0.165 & 3.89 & 1.14\\
+4 & 0.093 & 0.116 & 1.18 & 1.20\\
+8 & 0.141 & 0.115 & 1.20 & 1.09\\
+16 & 0.174 & 0.124 & 1.24 & 1.27\\
+32$^{a}$ & 0.145 & 0.119 & 1.30 & 1.22\\
+\bottomrule
+\multicolumn{5}{@{}p{6.8cm}@{}}{\scriptsize $^{a}$Separate session; each cell has 20 repeated runs. CV and $R_{95}$ use one UE-median total attach value per run.}\\
 \end{tabular}
 \end{table}
 
@@ -287,11 +348,11 @@ UEs & NF CPU & Proxy CPU & NF RAM & Proxy RAM\\
 The 32-UE resource row is also session-separated. In the controlled 1--16-UE portion, proxy CPU increased by 113.3 mCPU as load increased by 15 UEs, while its memory was within roughly 285--325 MiB. NF RAM increased over that same portion. A post-attach sample cannot tell whether the CPU increase was caused by TLS handshakes, HTTP forwarding, connection churn, or another proxy task; no proxy-without-mTLS control was run. A causal decomposition would require that additional configuration and synchronized per-container CPU tracing.
 
 \subsection{Latency Variation Before Host Control}
-A later instrumented campaign reproduced high PDU intervals at fixed loads. For two-UE baseline, ten runs produced a 40.5-ms median of run-median total attach latency, but p95 and SD were 146.7 and 60.9 ms. Two of the 20 UEs in that cell experienced PDU latency above 200 ms in one run. Another diagnostic case at eight UEs under the mesh showed similar pre-AMF delays for a subset of UEs. These separate-session results are not pooled with the load sweep.
+A later instrumented campaign reproduced high PDU intervals at fixed loads. For two-UE baseline, ten runs produced a 40.5-ms median of run-median total attach latency, but p95 and SD were 146.7 and 60.9 ms. Two of the 20 UEs in that cell experienced PDU latency above 200 ms in one run. An eight-UE mesh diagnostic also found pre-AMF delays for a subset of UEs. At this stage, the slow events were not captured with a packet trace; a subsequent, separate SCTP intervention is reported below. These sessions are not pooled with the load sweep.
 
 The diagnostic design recorded timestamped events at more than one component so that an unusually long UE-side PDU interval could be partitioned. This was necessary because the UERANSIM interval starts when the UE logs its PDU request and ends at its success log; it does not directly mark receipt, queuing, or service time at each NF. A high value therefore does not by itself identify the SMF, UPF, or cryptographic proxy as the bottleneck. The analysis matches UE, gNB, and AMF records for the same IMSI and compares the time before and after the AMF completion log. Cross-process log timestamps locate a broad segment, but without a synchronized packet trace of the slow event they do not resolve each packet hop.
 
-Across four diagnostic slow UEs, the gap from the UE log of sending Registration Complete to the AMF log of completion was approximately 201--208 ms. The logged progression from AMF completion to PDU success took about 10--27 ms. This narrows the extra interval to somewhere before the AMF log entry, potentially including UE and gNB scheduling, transport, AMF handling, and logging. Packet traces of normal attaches were obtained, but the slow events were not captured simultaneously; their physical cause remains unresolved.
+Across four diagnostic slow UEs in the earlier campaign, the gap from the UE log of sending Registration Complete to the AMF log of completion was approximately 201--208 ms. The logged progression from AMF completion to PDU success took about 10--27 ms. Those logs alone narrowed the interval to before the AMF log entry but could not separate UE/gNB scheduling, transport, AMF handling, or logging. The later SCTP intervention adds packet-level evidence for a distinct eight-UE mTLS campaign; it should not be retroactively treated as a direct capture of these earlier two-UE baseline events.
 
 \subsection{Host-Control Pilot}
 All 30 measured runs and their 60 UE attaches succeeded. Table~\ref{tab:host} and Fig.~\ref{fig:host} expose five run medians per phase. Under baseline, one slow run dominates the initial p95 of 241.5 ms. The spike was not observed in the next two five-run phases; this does not prove that its mechanism disappeared. The mesh condition did not improve consistently: its median remained near 131--132 ms, and final p95 and SD increased.
@@ -310,6 +371,25 @@ Baseline & Plus performance & 46.5 & 49.0 & 1.99\\
 Mesh & Original & 132.0 & 140.0 & 6.57\\
 Mesh & Services paused & 130.5 & 138.0 & 6.40\\
 Mesh & Plus performance & 132.0 & 146.5 & 10.07\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The pilot repeats the same calculation across five run medians per cell (Table~\ref{tab:hostvariation}). Baseline CV fell from 0.803 in the original phase to 0.053 with services paused and 0.043 with the performance governor. Its $R_{95}$ fell from 3.72 to 1.10 and 1.05. The mesh CV was near 0.05 in the first two phases and rose to 0.075 in the final phase. Since five-run p95 is the largest observation and treatments were applied in a fixed order, these are observed phase summaries, not proof that the host changes removed the slow-event mechanism.
+
+\begin{table}[t]
+\caption{Between-Run Attach Variability in the Host Pilot}
+\label{tab:hostvariation}\centering\footnotesize
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Host phase & Condition & CV & $R_{95}$\\
+\midrule
+Original & Baseline & 0.803 & 3.72\\
+Original & Mesh & 0.050 & 1.06\\
+Services paused & Baseline & 0.053 & 1.10\\
+Services paused & Mesh & 0.049 & 1.06\\
+Plus performance & Baseline & 0.043 & 1.05\\
+Plus performance & Mesh & 0.075 & 1.11\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -364,7 +444,7 @@ Mesh & Plus performance & 85.0 & 47.0\\
 
 The resource samples do not show a single sustained CPU saturation event coinciding with every slow attach. Median NF CPU in the initial pilot phase was about 19.0 mCPU for baseline and 12.25 mCPU for the mesh application containers, while the ten mesh proxies contributed another 36.75 mCPU and approximately 333.25 MiB. After services were paused and the performance governor applied, the corresponding proxy medians were 30.0 mCPU and 316.0 MiB. These samples use Kubernetes and container-runtime measurement intervals much longer than the roughly 200-ms spike, so they cannot exclude a short scheduling stall. CPU utilization and CPU frequency describe different properties: an idle host may still delay a task if the task is descheduled, and a high average frequency need not mean that the particular NF core was running continuously.
 
-In the two slow baseline pilot UEs, PDU intervals were 215 and 219 ms. The UE-to-AMF Registration Complete log gaps were 200.514 and 205.176 ms, while AMF-log-to-UE-PDU-success gaps were 14.840 and 13.372 ms. Their RRC starts were separated by about 2.5 s; the spikes were not simultaneous. The measured SCTP \texttt{sack\_timeout} was 200 ms, but numerical similarity alone cannot establish a delayed-acknowledgment cause. Available host samples and successful normal packet captures cannot distinguish a transport stall from delayed process scheduling.
+In the two slow baseline pilot UEs, PDU intervals were 215 and 219 ms. The UE-to-AMF Registration Complete log gaps were 200.514 and 205.176 ms, while AMF-log-to-UE-PDU-success gaps were 14.840 and 13.372 ms. Their RRC starts were separated by about 2.5 s; the spikes were not simultaneous. These particular events were not packet-captured, so the later delayed-SACK result does not prove that their mechanism was identical.
 
 \subsection{Security Coverage}
 The historical load sweep retained aggregate Envoy-parser counts, not raw access logs. Selected load-point estimates ranged from 50.86 to 68.26 percent and may include repeated or background SBI requests. They cannot establish a security-coverage trend with UE load.
@@ -390,32 +470,60 @@ Plus performance & 457 & 380 & 54.60\\
 The share in Table~\ref{tab:coverage} is $N_{\rm mTLS}/(N_{\rm mTLS}+N_{\rm plain})$ among the classifier's responding outbound SBI observations. HTTP error responses can still be transported over TLS, while transport failures were kept separate from successful responses. Retries and unrelated background NF requests were not deduplicated. The table consequently estimates coverage of the observed request stream under this parser, not the fraction of UE attaches fully protected on every hop. Since authentication requests traversed plaintext passthrough paths, calling the deployment full end-to-end mTLS would overstate its security properties.
 
 \section{Discussion and Threats to Validity}
-The load-sweep result is an operational observation rather than a fitted scaling law: attach succeeded throughout the observed range, sidecar CPU increased over 1--16 UEs, and latency overhead was non-monotonic. Initial mean overhead on AKS and on-premises happened to be close, but hardware allocation, chart version, session time, and run count differed. Load and host-control campaigns were performed only on-premises and cannot be projected to AKS from two initial percentages.
+The load-sweep result is an operational observation rather than a fitted scaling law: attach succeeded throughout the observed range, sidecar CPU increased over 1--16 UEs, and latency overhead was non-monotonic. The load-sweep and host-control campaigns occurred in separate sessions; neither is treated as a direct continuation of the initial comparison.
+
+\subsection{What the Evaluation Sequence Reveals}
+The protocol-scope step prevents a ``fully encrypted'' claim because the working PERMISSIVE configuration retained plaintext passthrough routes. The preflight step separates an obsolete AMF endpoint during warm-up from measured attach behavior. The run-level step exposes a highly variable two-UE baseline despite successful attaches and a stable-looking median. Host controls coincided with a smaller baseline tail in a short sequential pilot, while the mesh tail did not improve consistently. Finally, event correlation and a reversible socket intervention identify delayed SACK as a strong trigger in the later eight-UE mTLS campaign. The sequence demonstrates both how evidence can strengthen a causal explanation and where it must remain limited: the earlier two-UE baseline spikes were not packet-captured in that intervention.
 
 \subsection{Interpreting the Load Effect}
 At two UEs the observed relative attach overhead was 172.6\%, but it was 56.8\% at 16 UEs. This decrease in percentage does not mean that the mesh became inexpensive in absolute terms: the median mesh-minus-baseline difference was still 83.0 ms at 16 UEs. It also does not prove that larger loads amortize a fixed handshake cost, because the baseline itself changed with load and the one-UE PDU interval was anomalously high under both conditions. From the available six load points and a separate 32-UE session, one cannot distinguish a queueing threshold from session drift or workload scheduling. The appropriate result is the empirical curve and its run-level CIs, not a proposed linear or quadratic law.
 
 All observed attaches succeeded, but success measurements have finite precision. At each load there were 20 out of 20 complete runs under each condition; the lower endpoint of a Wilson 95\% interval for the probability of an entire run succeeding is about 83.9\%. This interval is based on independent runs as the analysis unit, not on counting every UE in a shared batch as an independent reliability trial. Thus 100\% observed success supports a statement about the tested workload, not a guarantee of success at all future loads or on another host.
 
-\subsection{Host Variation and Unresolved Mechanism}
+\subsection{Host Variation and Distinct Spike Evidence}
 
-The initial on-premises two-UE run medians were 37.75/108.75 ms for baseline/mesh, whereas the later two-UE load-sweep medians were 62.0/169.0 ms. These sessions used the same nominal conditions but occurred at different times; their absolute values cannot be pooled or treated as a stable reference. The host pilot suggests that baseline latency is sensitive to host conditions, yet identifies no single causative service. Its phases were sequential, with only five runs per cell; one slow initial run dominates baseline p95 and SD, and the mesh did not respond similarly. Short scheduling stalls remain possible. A synchronized SCTP/NGAP capture of a slow attach and process-scheduling traces would be needed to distinguish transport from delayed handling.
+The initial on-premises two-UE run medians were 37.75/108.75 ms for baseline/mesh, whereas the later two-UE load-sweep medians were 62.0/169.0 ms. These sessions used the same nominal conditions but occurred at different times; their absolute values cannot be pooled or treated as a stable reference. The host pilot suggests that baseline latency is sensitive to host conditions, yet identifies no single causative service. Its phases were sequential, with only five runs per cell; one slow initial run dominates baseline p95 and SD, and the mesh did not respond similarly. A later synchronized SCTP/NGAP capture and socket intervention resolved a strong delayed-SACK trigger in the separate eight-UE mTLS campaign, but no equivalent packet capture exists for the earlier two-UE baseline events.
 
-Both slow pilot UEs belonged to one run, but their RRC starts were separated by approximately 2.5 s. This prevents a claim that both encountered a simultaneous host-wide pause. Each showed an approximately 200-ms UE-to-AMF Registration Complete gap, followed by only 13--15 ms to PDU success. The measured SCTP \texttt{sack\_timeout} was also 200 ms, making transport timing one candidate explanation. It is only a hypothesis: no capture tied a delayed SACK to the slow events, and the logging boundary includes scheduling at the UE, gNB, and AMF. Five subsequent baseline runs per treatment without a spike are likewise insufficient to show the mechanism has been eliminated.
+Both slow two-UE baseline pilot observations belonged to one run, but their RRC starts were separated by approximately 2.5 s. This prevents a claim that both encountered a simultaneous host-wide pause. Each showed an approximately 200-ms UE-to-AMF Registration Complete gap, followed by only 13--15 ms to PDU success. Those events were not packet-captured. The later eight-UE mTLS intervention directly associated DATA-to-SACK intervals of 203--205 ms with two PDU spikes and changed the active SCTP delayed-SACK setting in an A--B--A sequence. This supports a transport trigger for that later campaign, but does not establish that the earlier baseline events shared exactly the same message sequence or mechanism. Five-run host-control phases also remain too small and sequential to establish that service or governor changes eliminated the baseline event.
+
+\subsection{Targeted SCTP Delayed-SACK Intervention}
+The earlier event logs motivated a direct test of the SCTP delayed-SACK timer. On the same on-premises testbed, eight concurrent UEs attached under the SBI mTLS PERMISSIVE configuration in three sequential blocks: A at 200 ms, B at 20 ms, and A2 after restoring 200 ms. Each block contained ten runs (80 UE attaches), and all attaches succeeded. The intervention changed the \texttt{SCTP\_DELAYED\_SACK} option on the active AMF--gNB SCTP socket; the SACK frequency remained two. No global sysctl, kernel, service, CPU, pod-resource, or permanent Open5GS configuration was changed. The socket value was read back before, during, and after the campaign.
+
+Table~\ref{tab:sctpintervention} reports one run-level summary per run: each value is the p95 across the eight UE PDU latencies in that run, then summarized across ten runs. The packet-level DATA-to-SACK p95 uses dependent chunks and is shown as mechanistic timing evidence, not as an independent-sample estimate. With the socket setting at 20 ms, the median run-level PDU p95 fell from 147.5 to 49.5 ms; after restoring 200 ms, it was 53.0 ms. PDU observations at or above 200 ms changed from 5/80 to 0/80 and then 2/80. The rare-event count, rather than the pooled p95 alone, shows the partial return of the tail.
+
+\begin{table}[t]
+\caption{Eight-UE SCTP Delayed-SACK Intervention}
+\label{tab:sctpintervention}\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Block & Socket & Run-level PDU & SD across & PDU $\geq$ & DATA--SACK\\
+ & delay & p95 median & runs (ms) & 200 ms & p95 (ms)\\
+\midrule
+A & 200 ms & 147.5 ms & 92.19 & 5/80 & 206.91\\
+B & 20 ms & 49.5 ms & 3.65 & 0/80 & 20.97\\
+A2 & 200 ms & 53.0 ms & 76.80 & 2/80 & 206.95\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the two captured A2 spikes, PDU latency was 235 and 227 ms. The corresponding AMF DATA-to-SACK intervals were 203.16 and 205.20 ms; the next gNB-to-AMF DATA followed each SACK by 57--66 $\mu$s, and AMF scheduling wake-to-dispatch was at most 8 $\mu$s. No increase in CPU-throttling counters or new Kubernetes restart was observed across the three blocks. This A--B--A response, paired with the packet timing and the Open5GS 200-ms socket default, supports delayed SACK as a strong trigger for the PDU tail in this eight-UE mTLS testbed \cite{open5gssack,linuxsctpuapi,rfc4960}. The trigger is not deterministic: the PDU tail occurred in 5/80 UEs in the initial 200-ms block and 2/80 after restoration.
+
+The packet capture used a 256-byte snap length and did not fully decode the NGAP payload for every TSN. The two per-event mappings therefore combine UE timestamps, DATA/SACK ordering, and AMF logs; they strongly support, but do not directly prove by complete payload inspection, which NGAP procedure was delayed. This intervention also differs from the earlier two-UE baseline host-control spikes. It does not establish that delayed SACK caused those separate events or every approximately 200-ms attach tail. A persistent Open5GS configuration change and a larger randomized replication would be needed to estimate generality; neither is claimed here.
 
 \subsection{Deployment and Security Boundaries}
 
 The performance difference represents the tested \emph{mesh configuration}, not isolated mTLS cryptography. Sidecars proxy traffic, PERMISSIVE accepts plaintext, and a sidecar-without-mTLS control was not measured. Failed STRICT and UPF-in-mesh variants show implementation constraints; they do not define a Pareto frontier among functioning alternatives.
 
-AKS exposed additional operational constraints during deployment. AMF initially required SCTP availability on the managed node. A UPF with proxy interception disrupted user traffic, so the final configuration excluded that NF from the mesh. A mismatch between the UE tunnel and UPF interface MTUs also interfered with data-plane transfers until corrected. These issues were resolved before the reported throughput measurements. They show that a similar final percentage overhead can coexist with substantially different integration work; they are not evidence that AKS has the same load curve or host-variation mechanism as the on-premises system.
+
 
 \subsection{Measurement and External Validity}
-Several design choices limit generalization. There was one physical on-premises host and one single-node AKS cluster, with unequal CPUs, different Open5GS chart releases, and no repeated multi-day platform campaign. Baseline and mesh were measured sequentially rather than randomized. The host pilot also used a fixed phase order, and its five-run p95 equals the maximum, making it unstable. The 32-UE point was collected the next day from the 1--16-UE sweep, and neither load sweep nor host treatment was repeated on AKS. A 5G production network could differ in UE behavior, NF scaling, network placement, traffic mix, and certificate policies.
+Several design choices limit generalization. All campaigns used one on-premises host and one testbed configuration. Baseline and mesh runs were sequential rather than randomized; the host pilot also used a fixed phase order, and its five-run p95 equals the maximum, making it unstable. The 32-UE point was collected the next day from the 1--16-UE sweep. The SCTP intervention used ten runs per block in a fixed A--B--A order; time and thermal drift are possible confounders, although packet-level DATA-to-SACK timing changed with the socket option and returned after restoration. A 5G production network could differ in UE behavior, NF scaling, network placement, traffic mix, and certificate policies.
 
-The clocks and boundaries of application logs are another limitation. The total attach interval is useful as a user-visible emulator outcome, but it does not decompose every network exchange. Likewise, resource snapshots after attach may miss transient peaks, and Envoy route classification is weaker evidence than a packet-level audit of every SBI hop. The retained pilot logs improve traceability compared with the historical sweep, yet the two coverage estimates remain methodologically incomparable. These limitations define what the experiment did and did not identify, rather than invalidating the measured contrasts within each campaign.
+The clocks and boundaries of application logs are another limitation. The total attach interval is useful as a user-visible emulator outcome, but it does not decompose every network exchange. Likewise, resource snapshots after attach may miss transient peaks, and Envoy route classification is weaker evidence than a packet-level audit of every SBI hop. Coverage estimates from different windows remain methodologically incomparable. CV and $R_{95}$ make variability visible but can be dominated by a single extreme run; p95 from only five runs equals the maximum. Run-bootstrap CIs assume runs are sufficiently independent despite sequential execution on the same host. The proposed guideline is thus a reproducible reporting procedure demonstrated here, not a validated universal benchmark or complete causal model for all tail events.
 
 \section{Conclusion}
-The evaluated Istio configuration increased attach latency and sidecar resource use in the measured 5G core. All observed on-premises load-sweep attaches succeeded up to 32 UEs, while latency overhead varied without a consistent knee point. Temporary host controls reduced baseline tail latency in a small two-UE pilot but did not consistently improve the mesh condition. Timestamp matching localized two approximately 200-ms slow events to the period before the AMF logged Registration Complete; their physical cause was not established. Initial on-premises and AKS overhead estimates were similar only in their measured sessions. These findings support reporting distribution, run-level uncertainty, and actual security coverage alongside mean overhead.
+This paper proposes a measurement sequence for evaluating service mesh in a Kubernetes 5G core: define the intercepted interfaces and security evidence, preflight the attach path, treat each repeated run as the statistical unit, vary UE load, separate NF and proxy resources, and trace unexpected tail events before assigning cause. The on-premises Open5GS case study shows why those steps matter. All observed load-sweep attaches succeeded to 32 UEs, but latency overhead was non-monotonic and a two-UE baseline had CV 0.686 and p95/median 3.89 across runs. Host controls coincided with a smaller baseline tail in a five-run pilot but not with a consistent mesh improvement. A separate eight-UE mTLS A--B--A intervention reduced run-level PDU tail latency when the active SCTP delayed-SACK setting changed from 200 to 20 ms; restoring 200 ms restored near-200-ms packet-acknowledgment tails and two PDU spikes. This supports delayed SACK as a strong trigger in that campaign, while the earlier two-UE baseline spikes remain mechanistically distinct and unresolved. The guideline produces defensible operational contrasts and explicit uncertainty, but its generality requires replication across testbeds.
 
 \begin{thebibliography}{00}
 \bibitem{ts23501} 3GPP, \emph{System Architecture for the 5G System (5GS)}, TS 23.501. [Online]. Available: \href{https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3144}{3GPP portal}
@@ -423,9 +531,12 @@ The evaluated Istio configuration increased attach latency and sidecar resource 
 \bibitem{ts33501} 3GPP, \emph{Security Architecture and Procedures for 5G System}, TS 33.501. [Online]. Available: \href{https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3169}{3GPP portal}
 \bibitem{nistzta} S. Rose, O. Borchert, S. Mitchell, and S. Connelly, \emph{Zero Trust Architecture}, NIST SP 800-207, 2020, doi: 10.6028/NIST.SP.800-207.
 \bibitem{istiopeer} Istio, "PeerAuthentication," accessed Oct. 2026. [Online]. Available: \href{https://istio.io/latest/docs/reference/config/security/peer_authentication/}{Istio documentation}
-\bibitem{meshmtls} A. Bremler Barr, O. Lavi, Y. Naor, S. Rampal, and J. Tavori, "Technical report: Performance comparison of service mesh frameworks: The mTLS test case," arXiv:2411.02267, 2024, doi: 10.48550/arXiv.2411.02267.
-\bibitem{meshinsight} X. Zhu \emph{et al.}, "Dissecting service mesh overheads," arXiv:2207.00592, 2022, doi: 10.48550/arXiv.2207.00592.
+\bibitem{meshmtls} A. Bremler Barr, O. Lavi, Y. Naor, S. Rampal, and J. Tavori, "Performance comparison of service mesh frameworks: The mTLS test case," in \emph{Proc. IEEE/IFIP NOMS}, 2025, doi: 10.1109/NOMS57970.2025.11073712.
+\bibitem{meshinsight} X. Zhu \emph{et al.}, "Dissecting overheads of service mesh sidecars," in \emph{Proc. ACM SoCC}, pp. 142--157, 2023, doi: 10.1145/3620678.3624652.
 \bibitem{kulkarni} U. Kulkarni and S. Fahmy, "Securing the cloud-native 5G control plane," in \emph{Proc. Secure-FutureG Workshop, IEEE MILCOM}, 2024, doi: 10.1109/MILCOM61039.2024.10774032.
+\bibitem{straesser} M. Straesser, J. Mathiasch, A. Bauer, and S. Kounev, "A systematic approach for benchmarking of container orchestration frameworks," in \emph{Proc. ACM/SPEC ICPE}, pp. 187--198, 2023, doi: 10.1145/3578244.3583726.
+\bibitem{rfc8172} A. Morton, \emph{Considerations for Benchmarking Virtual Network Functions and Their Infrastructure}, RFC 8172, July 2017, doi: 10.17487/RFC8172.
+\bibitem{istiobenchmark} M. O'Keefe, J. Howard, and M. Jog, "Best practices: Benchmarking service mesh performance," Istio, July 2019. [Online]. Available: \href{https://istio.io/latest/blog/2019/performance-best-practices/}{Istio blog}
 \bibitem{kulkarnithesis} U. Kulkarni, \emph{Operator-Centric Strategies for Enhancing Performance and Reliability of Cloud-Native 5G Core and Wi-Fi Access Networks}, Ph.D. dissertation, Purdue Univ., 2025, doi: 10.25394/PGS.30752984.
 \bibitem{meshreadiness} S. Aldas and A. Babakian, "Cloud-native service mesh readiness for 5G and beyond," \emph{IEEE Access}, vol. 11, pp. 132286--132295, 2023, doi: 10.1109/ACCESS.2023.3335994.
 \bibitem{dab} B. Dab, I. Fajjari, M. Rohon, C. Auboin, and A. Diquelou, "Cloud-native service function chaining for 5G based on Network Service Mesh," in \emph{Proc. IEEE ICC}, 2020, doi: 10.1109/ICC40277.2020.9149045.
@@ -440,7 +551,6 @@ The evaluated Istio configuration increased attach latency and sidecar resource 
 \bibitem{zhangindustrial} H. Zhang, Z. Zhang, and L. Chen, "Toward zero trust in 5G Industrial Internet collaboration systems," \emph{Digit. Commun. Netw.}, vol. 11, no. 2, pp. 547--555, 2025, doi: 10.1016/j.dcan.2024.03.011.
 \bibitem{alboqmi} R. Alboqmi and R. F. Gamble, "Enhancing microservice security through vulnerability-driven trust in the service mesh architecture," \emph{Sensors}, vol. 25, no. 3, Art. 914, 2025, doi: 10.3390/s25030914.
 \bibitem{rodigari} S. Rodigari, D. O'Shea, P. McCarthy, M. McCarry, and S. McSweeney, "Performance analysis of zero-trust multi-cloud," in \emph{Proc. IEEE CLOUD}, pp. 730--732, 2021, doi: 10.1109/CLOUD53861.2021.00097.
-\bibitem{straesser} M. Straesser, J. Mathiasch, A. Bauer, and S. Kounev, "A systematic approach for benchmarking of container orchestration frameworks," in \emph{Proc. ACM/SPEC ICPE}, pp. 187--198, 2023, doi: 10.1145/3578244.3583726.
 \bibitem{cardas} A. Cardas, V. Ayala-Rivera, and A. O. Portillo-Dominguez, "A comparative analysis of self-hosted Nomad and managed Kubernetes for container orchestration," in \emph{Proc. IEEE ICITCE}, pp. 5--10, 2025, doi: 10.1109/ICITCE65255.2025.11210789.
 \bibitem{khan} A. Khan, \emph{Comparison of Public Cloud Platforms Using Automated CI/CD Pipelines}, M.Sc. thesis, Aalto Univ., 2024. [Online]. Available: \href{https://aaltodoc.aalto.fi/items/0b273c7d-1c09-4f03-9537-bcdecc2fa815}{Aalto repository}
 \bibitem{cicchiello} F. Cicchiello, \emph{Analysis, Modeling and Implementation of Cost Models for a Multi-Cloud Kubernetes Context}, M.Sc. thesis, Politecnico di Torino, 2021.
@@ -448,5 +558,8 @@ The evaluated Istio configuration increased attach latency and sidecar resource 
 \bibitem{gsma} GSMA Intelligence, "New networks for a new era," Dec. 2025. [Online]. Available: \href{https://www.gsma.com/solutions-and-impact/technologies/networks/gsma_resources/new-networks-for-a-new-era/}{GSMA}
 \bibitem{telecoms} A. Satari, "Telcos and the public cloud: Drivers and challenges," \emph{Telecoms.com}, Feb. 2023. [Online]. Available: \href{https://www.telecoms.com/public-cloud/telcos-and-the-public-cloud-drivers-and-challenges}{Telecoms.com}
 \bibitem{nokia} Nokia and GlobalData, "CSPs say they need stronger 5G network security capabilities as breaches mount," Nov. 2022. [Online]. Available: \href{https://www.nokia.com/about-us/news/releases/2022/11/15/csps-say-they-need-stronger-5g-network-security-capabilities-as-breaches-mount-nokiaglobaldata-research/}{Nokia Newsroom}
+\bibitem{open5gssack} Open5GS, "ogs-sockopt.c," version 2.7.0. [Online]. Available: \href{https://raw.githubusercontent.com/open5gs/open5gs/v2.7.0/lib/core/ogs-sockopt.c}{Open5GS source repository}. Accessed: Oct.  2026.
+\bibitem{linuxsctpuapi} Linux Kernel, "SCTP socket options," version 6.8, \emph{include/uapi/linux/sctp.h}. [Online]. Available: \href{https://raw.githubusercontent.com/torvalds/linux/v6.8/include/uapi/linux/sctp.h}{Linux source repository}. Accessed: Oct. 2026.
+\bibitem{rfc4960} R. Stewart, Ed., "Stream Control Transmission Protocol," RFC 4960, Sep. 2007, Sec. 6.2. [Online]. Available: \href{https://www.rfc-editor.org/rfc/rfc4960.html#section-6.2}{RFC Editor}.
 \end{thebibliography}
 \end{document}
