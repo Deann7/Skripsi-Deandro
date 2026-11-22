@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-10-20T01:52:33.292667Z",
+  "amf_pod": "open5gs-amf-5cdfcb474d-nq6xj",
+  "amf_pid": 300182,
+  "host_sack_timeout_ms": 200,
+  "amf_namespace_sack_timeout_before_ms": 200,
+  "planned_test_timer_ms": 20,
+  "condition": "sbi_mtls_permissive",
+  "load": 8,
+  "repetitions_max": 10,
+  "all_other_host_sysctls_untouched": true,
+  "amf_namespace_sack_timeout_test_ms": 20,
+  "host_timer_after_change_ms": 200
+}

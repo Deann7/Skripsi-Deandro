@@ -1,0 +1,13 @@
+condition,concurrent_ues,runs,metric,median_of_run_medians_ms,p95_across_run_medians_ms,sd_of_run_medians_ms,cv_of_run_medians_pct,bootstrap_95ci_median_low_ms,bootstrap_95ci_median_high_ms,median_of_within_run_p95_ms
+baseline_no_mtls,2,10,Registration,27.25,29.5,1.955,7.21,25.25,29.0,31.5
+baseline_no_mtls,2,10,PDU session,17.75,19.5,1.265,7.19,16.5,18.5,18.0
+baseline_no_mtls,2,10,Total attach,44.75,48.0,2.771,6.2,42.25,47.5,49.0
+baseline_no_mtls,8,10,Registration,39.75,66.0,9.668,22.25,36.75,48.5,59.5
+baseline_no_mtls,8,10,PDU session,22.5,26.0,3.691,17.33,17.75,24.5,122.0
+baseline_no_mtls,8,10,Total attach,63.25,91.0,11.992,18.16,55.0,74.25,161.5
+sbi_mtls_permissive,2,10,Registration,67.5,76.0,4.354,6.29,65.0,72.5,78.0
+sbi_mtls_permissive,2,10,PDU session,37.0,42.5,2.283,6.02,36.25,39.5,38.0
+sbi_mtls_permissive,2,10,Total attach,105.5,118.0,6.123,5.72,101.5,112.75,114.5
+sbi_mtls_permissive,8,10,Registration,91.0,103.0,7.343,8.02,85.5,98.5,118.0
+sbi_mtls_permissive,8,10,PDU session,40.5,47.5,4.348,11.08,35.5,41.25,141.5
+sbi_mtls_permissive,8,10,Total attach,128.25,147.0,9.831,7.48,122.5,140.5,219.0

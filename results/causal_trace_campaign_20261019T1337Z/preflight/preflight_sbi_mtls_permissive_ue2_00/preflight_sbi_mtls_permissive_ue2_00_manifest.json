@@ -1,0 +1,245 @@
+{
+  "run_id": "preflight_sbi_mtls_permissive_ue2_00",
+  "condition": "sbi_mtls_permissive",
+  "concurrent_ues": 2,
+  "run_number": 0,
+  "preflight_only": true,
+  "started_at_utc": "2026-10-19T13:36:12.970Z",
+  "capture_ready_at_utc": "2026-10-19T13:36:13.971Z",
+  "finished_at_utc": "2026-10-19T13:36:21.902Z",
+  "start_monotonic_ns": 1537903455718,
+  "finish_monotonic_ns": 1546835934960,
+  "elapsed_seconds": 8.932479,
+  "expected_ues": 2,
+  "successful_ues": 2,
+  "pod_before": {
+    "open5gs-amf-75d659555d-5zc8s": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-58bcb7c85c-9t97f": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-6bf6946b6d-96jfs": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-h8tm5": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-5b87f58b66-vgfvs": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-5545f54796-7rmvb": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-5fbff8867f-vdd75": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-pcf": 2
+      }
+    },
+    "open5gs-scp-54df7dc4c6-k7zsf": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-5587ccc759-59sm2": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-5f8f5fc48-hqdvw": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-797475cbdb-shc8s": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udr": 2
+      }
+    },
+    "open5gs-upf-dd99cb4c7-l8t2x": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-slpt8": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-sgcc2": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  },
+  "pod_after": {
+    "open5gs-amf-75d659555d-5zc8s": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-58bcb7c85c-9t97f": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-6bf6946b6d-96jfs": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-h8tm5": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-5b87f58b66-vgfvs": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-5545f54796-7rmvb": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-5fbff8867f-vdd75": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-pcf": 2
+      }
+    },
+    "open5gs-scp-54df7dc4c6-k7zsf": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-5587ccc759-59sm2": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-5f8f5fc48-hqdvw": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-797475cbdb-shc8s": {
+      "ready": true,
+      "restarts": {
+        "istio-proxy": 0,
+        "open5gs-udr": 2
+      }
+    },
+    "open5gs-upf-dd99cb4c7-l8t2x": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-slpt8": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-sgcc2": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  },
+  "capture": {
+    "tcp_returncode": 0,
+    "perf_returncode": -15,
+    "pcap_bytes": 194928,
+    "perf_bytes": 2554679,
+    "perf_script_exit": 0,
+    "perf_script_file": "preflight_sbi_mtls_permissive_ue2_00_perf_script.txt"
+  },
+  "ueransim_log_file": "load_sweep_diagnostic_logs/sbi_mtls_permissive/preflight_sbi_mtls_permissive_ue2_00__ue2_run00.log",
+  "failure_reasons": [],
+  "events": "Normal:Pulled:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Created:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Started:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Pulled:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Created:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Started:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Pulled:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Created:open5gs-amf-6c8ccb685d-sph55 x1; Normal:Started:open5gs-amf-6c8ccb685d-sph55 x1; Warning:Unhealthy:open5gs-amf-6c8ccb685d-sph55 x3; Normal:Pulled:open5gs-ausf-67d475559-lpjrr x1; Normal:Created:open5gs-ausf-67d475559-lpjrr x1; Normal:Started:open5gs-ausf-67d475559-lpjrr x1; Normal:Pulled:open5gs-ausf-67d475559-lpjrr x1; Normal:Created:open5gs-ausf-67d475559-lpjrr x1; Normal:Started:open5gs-ausf-67d475559-lpjrr x1; Normal:Pulled:open5gs-ausf-67d475559-lpjrr x1; Normal:Created:open5gs-ausf-67d475559-lpjrr x1; Normal:Started:open5gs-ausf-67d475559-lpjrr x1; Warning:Unhealthy:open5gs-ausf-67d475559-lpjrr x3; Normal:Pulled:open5gs-bsf-55f974c474-kbqdv x1; Normal:Created:open5gs-bsf-55f974c474-kbqdv x1; Normal:Started:open5gs-bsf-55f974c474-kbqdv x1; Normal:Pulled:open5gs-bsf-55f974c474-kbqdv x1; Normal:Created:open5gs-bsf-55f974c474-kbqdv x1; Normal:Started:open5gs-bsf-55f974c474-kbqdv x1; Normal:Pulled:open5gs-bsf-55f974c474-kbqdv x1; Normal:Created:open5gs-bsf-55f974c474-kbqdv x1; Normal:Started:open5gs-bsf-55f974c474-kbqdv x1; Warning:Unhealthy:open5gs-bsf-55f974c474-kbqdv x2; Normal:Pulled:open5gs-mongodb-766db86b48-7mp2h x1; Normal:Created:open5gs-mongodb-766db86b48-7mp2h x1; Normal:Started:open5gs-mongodb-766db86b48-7mp2h x1; Normal:Pulled:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Created:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Started:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Pulled:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Created:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Started:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Pulled:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Created:open5gs-nrf-6f469bddb7-mhmrt x1; Normal:Started:open5gs-nrf-6f469bddb7-mhmrt x1; Warning:Unhealthy:open5gs-nrf-6f469bddb7-mhmrt x6; Normal:Pulled:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Created:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Started:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Pulled:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Created:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Started:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Pulled:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Created:open5gs-nssf-8f9d75d65-2twh5 x1; Normal:Started:open5gs-nssf-8f9d75d65-2twh5 x1; Warning:Unhealthy:open5gs-nssf-8f9d75d65-2twh5 x2; Normal:Pulled:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Created:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Started:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Pulled:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Created:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Started:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Pulled:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Created:open5gs-pcf-7d77dc47b4-vfdgk x1; Normal:Started:open5gs-pcf-7d77dc47b4-vfdgk x1; Warning:BackOff:open5gs-pcf-7d77dc47b4-vfdgk x7; Warning:Unhealthy:open5gs-pcf-7d77dc47b4-vfdgk x2; Normal:Pulled:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Created:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Started:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Pulled:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Created:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Started:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Pulled:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Created:open5gs-scp-7bdf7d9fbf-rljt7 x1; Normal:Started:open5gs-scp-7bdf7d9fbf-rljt7 x1; Warning:Unhealthy:open5gs-scp-7bdf7d9fbf-rljt7 x5; Normal:Pulled:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Created:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Started:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Pulled:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Created:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Started:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Pulled:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Created:open5gs-smf-74dc64b94b-xp9s7 x1; Normal:Started:open5gs-smf-74dc64b94b-xp9s7 x1; Warning:BackOff:open5gs-smf-74dc64b94b-xp9s7 x7; Warning:Unhealthy:open5gs-smf-74dc64b94b-xp9s7 x3; Normal:Pulled:open5gs-udm-c65f85b7-r5mbw x1; Normal:Created:open5gs-udm-c65f85b7-r5mbw x1; Normal:Started:open5gs-udm-c65f85b7-r5mbw x1; Normal:Pulled:open5gs-udm-c65f85b7-r5mbw x1; Normal:Created:open5gs-udm-c65f85b7-r5mbw x1; Normal:Started:open5gs-udm-c65f85b7-r5mbw x1; Normal:Pulled:open5gs-udm-c65f85b7-r5mbw x1; Normal:Created:open5gs-udm-c65f85b7-r5mbw x1; Normal:Started:open5gs-udm-c65f85b7-r5mbw x1; Warning:Unhealthy:open5gs-udm-c65f85b7-r5mbw x7; Normal:Pulled:open5gs-udr-74bd654955-7mvxt x1; Normal:Created:open5gs-udr-74bd654955-7mvxt x1; Normal:Started:open5gs-udr-74bd654955-7mvxt x1; Normal:Pulled:open5gs-udr-74bd654955-7mvxt x1; Normal:Created:open5gs-udr-74bd654955-7mvxt x1; Normal:Started:open5gs-udr-74bd654955-7mvxt x1; Normal:Pulled:open5gs-udr-74bd654955-7mvxt x1; Normal:Created:open5gs-udr-74bd654955-7mvxt x1; Normal:Started:open5gs-udr-74bd654955-7mvxt x1; Warning:BackOff:open5gs-udr-74bd654955-7mvxt x7; Warning:Unhealthy:open5gs-udr-74bd654955-7mvxt x3; Normal:Pulled:open5gs-upf-dd99cb4c7-ln2jw x1; Normal:Created:open5gs-upf-dd99cb4c7-ln2jw x1; Normal:Started:open5gs-upf-dd99cb4c7-ln2jw x1; Normal:Pulled:open5gs-upf-dd99cb4c7-ln2jw x1; Normal:Created:open5gs-upf-dd99cb4c7-ln2jw x1; Normal:Started:open5gs-upf-dd99cb4c7-ln2jw x1; Normal:Pulled:open5gs-webui-7bbbb9d978-zw4wg x1; Normal:Created:open5gs-webui-7bbbb9d978-zw4wg x1; Normal:Started:open5gs-webui-7bbbb9d978-zw4wg x1; Warning:BackOff:open5gs-webui-7bbbb9d978-zw4wg x3; Normal:Pulled:ueransim-gnb-7596db45d6-6lkdm x1; Normal:Created:ueransim-gnb-7596db45d6-6lkdm x1; Normal:Started:ueransim-gnb-7596db45d6-6lkdm x1; Warning:BackOff:ueransim-gnb-7596db45d6-6lkdm x2; Normal:Scheduled:ueransim-gnb-ues-6f9769c4fc-7cpdl x1; Normal:Pulling:ueransim-gnb-ues-6f9769c4fc-7cpdl x1; Normal:Pulled:ueransim-gnb-ues-6f9769c4fc-7cpdl x1; Normal:Created:ueransim-gnb-ues-6f9769c4fc-7cpdl x1; Normal:Started:ueransim-gnb-ues-6f9769c4fc-7cpdl x1; Normal:Killing:ueransim-gnb-ues-6f9769c4fc-9wzmr x1; Normal:SandboxChanged:ueransim-gnb-ues-6f9769c4fc-x9xdk x1; Normal:Pulling:ueransim-gnb-ues-6f9769c4fc-x9xdk x1; Normal:Pulled:ueransim-gnb-ues-6f9769c4fc-x9xdk x1; Normal:Created:ueransim-gnb-ues-6f9769c4fc-x9xdk x1; Normal:Started:ueransim-gnb-ues-6f9769c4fc-x9xdk x1; Warning:BackOff:ueransim-gnb-ues-6f9769c4fc-x9xdk x1; Normal:SuccessfulCreate:ueransim-gnb-ues-6f9769c4fc x1",
+  "application_log_files": [
+    "preflight_sbi_mtls_permissive_ue2_00_perf_record.log",
+    "preflight_sbi_mtls_permissive_ue2_00_tcpdump.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_udm.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_pcf.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_ausf.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_amf.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_udr.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_smf.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_bsf.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_scp.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_nssf.log",
+    "preflight_sbi_mtls_permissive_ue2_00__envoy_nrf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-udm.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-ausf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-nssf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-smf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-upf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-amf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-udr.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-pcf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__ueransim-gnb.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-nrf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-bsf.log",
+    "load_sweep_diagnostic_core_logs/sbi_mtls_permissive/ue2_run00/preflight_sbi_mtls_permissive_ue2_00__open5gs-scp.log",
+    "load_sweep_diagnostic_logs/sbi_mtls_permissive/preflight_sbi_mtls_permissive_ue2_00__ue2_run00.log"
+  ]
+}

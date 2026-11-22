@@ -1,0 +1,8 @@
+2026-11-22T13:01:35.668474973+07:00 [2026-11-22 06:01:35.668] [rls] [debug] UE[1] signal lost
+2026-11-22T13:01:35.668495041+07:00 [2026-11-22 06:01:35.668] [rls] [debug] UE[2] signal lost
+2026-11-22T13:01:35.703680047+07:00 [2026-11-22 06:01:35.703] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:01:35.703692009+07:00 [2026-11-22 06:01:35.703] [rrc] [info] Releasing RRC connection for UE[4]
+2026-11-22T13:01:35.911282509+07:00 [2026-11-22 06:01:35.911] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:01:35.911295835+07:00 [2026-11-22 06:01:35.911] [rrc] [info] Releasing RRC connection for UE[3]
+2026-11-22T13:01:38.706718590+07:00 [2026-11-22 06:01:38.706] [rls] [debug] UE[3] signal lost
+2026-11-22T13:01:38.706739179+07:00 [2026-11-22 06:01:38.706] [rls] [debug] UE[4] signal lost

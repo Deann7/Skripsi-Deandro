@@ -1,0 +1,16 @@
+{
+  "restored_utc": "2026-10-20T02:45:53.462458+00:00",
+  "host_pid": 946841,
+  "fd": 10,
+  "before_fields": [
+    0,
+    20,
+    2
+  ],
+  "after_fields": [
+    0,
+    200,
+    2
+  ],
+  "verified": true
+}

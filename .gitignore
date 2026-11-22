@@ -4,3 +4,8 @@ Referensi/
 logs/
 __pycache__/
 *.py[cod]
+
+# raw perf-record dumps from causal-trace campaigns: created via sudo,
+# root-owned 600 (unreadable by the normal user), huge, and not
+# reproducible data worth versioning anyway
+*.perf.data

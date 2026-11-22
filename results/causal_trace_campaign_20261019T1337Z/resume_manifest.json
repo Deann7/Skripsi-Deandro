@@ -1,0 +1,6 @@
+{
+  "resumed_at_utc": "2026-10-19T14:26:04.508Z",
+  "reason": "readiness checker handled transient UE readiness and terminal subscriber Job pod",
+  "completed_before_resume": "baseline_no_mtls and sbi_mtls_permissive UE=2, 10 runs each",
+  "resume_at_8": true
+}

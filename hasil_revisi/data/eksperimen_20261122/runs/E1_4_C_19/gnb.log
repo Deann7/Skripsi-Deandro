@@ -1,0 +1,20 @@
+2026-11-22T13:19:29.004942680+07:00 [2026-11-22 06:19:29.004] [ngap] [info] PDU session resource(s) setup for UE[37] count[1]
+2026-11-22T13:19:29.022922934+07:00 [2026-11-22 06:19:29.022] [ngap] [info] PDU session resource(s) setup for UE[38] count[1]
+2026-11-22T13:19:30.271385606+07:00 [2026-11-22 06:19:30.271] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:19:30.271406744+07:00 [2026-11-22 06:19:30.271] [rrc] [info] Releasing RRC connection for UE[38]
+2026-11-22T13:19:30.290224226+07:00 [2026-11-22 06:19:30.290] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:19:30.290235757+07:00 [2026-11-22 06:19:30.290] [rrc] [info] Releasing RRC connection for UE[37]
+2026-11-22T13:19:30.453914119+07:00 [2026-11-22 06:19:30.453] [rls] [debug] UE[35] signal lost
+2026-11-22T13:19:30.453950414+07:00 [2026-11-22 06:19:30.453] [rls] [debug] UE[36] signal lost
+2026-11-22T13:19:31.860345633+07:00 [2026-11-22 06:19:31.860] [rrc] [debug] UE[39] new signal detected
+2026-11-22T13:19:31.860402844+07:00 [2026-11-22 06:19:31.860] [rrc] [debug] UE[40] new signal detected
+2026-11-22T13:19:31.860747907+07:00 [2026-11-22 06:19:31.860] [rrc] [info] RRC Setup for UE[40]
+2026-11-22T13:19:31.860751283+07:00 [2026-11-22 06:19:31.860] [rrc] [info] RRC Setup for UE[39]
+2026-11-22T13:19:31.860902011+07:00 [2026-11-22 06:19:31.860] [ngap] [debug] Initial NAS message received from UE[40]
+2026-11-22T13:19:31.860923609+07:00 [2026-11-22 06:19:31.860] [ngap] [debug] Initial NAS message received from UE[39]
+2026-11-22T13:19:31.908812158+07:00 [2026-11-22 06:19:31.908] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:19:31.926956335+07:00 [2026-11-22 06:19:31.926] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:19:31.943019015+07:00 [2026-11-22 06:19:31.942] [ngap] [info] PDU session resource(s) setup for UE[40] count[1]
+2026-11-22T13:19:31.962012721+07:00 [2026-11-22 06:19:31.961] [ngap] [info] PDU session resource(s) setup for UE[39] count[1]
+2026-11-22T13:19:32.650101593+07:00 [2026-11-22 06:19:32.650] [rls] [debug] UE[37] signal lost
+2026-11-22T13:19:32.650125305+07:00 [2026-11-22 06:19:32.650] [rls] [debug] UE[38] signal lost

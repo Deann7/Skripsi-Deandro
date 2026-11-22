@@ -1,0 +1,179 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "security.istio.io/v1",
+      "kind": "PeerAuthentication",
+      "metadata": {
+        "name": "open5gs-strict-mtls",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "mtls": {
+          "mode": "DISABLE"
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-amf",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-ausf",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-bsf",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-nrf",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-nssf",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-pcf",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-scp",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-smf",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-udm",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.istio.io/v1",
+      "kind": "DestinationRule",
+      "metadata": {
+        "name": "skripsi-e1-udr",
+        "namespace": "open5gs"
+      },
+      "spec": {
+        "host": "open5gs-udr-sbi.open5gs.svc.cluster.local",
+        "trafficPolicy": {
+          "tls": {
+            "mode": "DISABLE"
+          }
+        }
+      }
+    }
+  ]
+}

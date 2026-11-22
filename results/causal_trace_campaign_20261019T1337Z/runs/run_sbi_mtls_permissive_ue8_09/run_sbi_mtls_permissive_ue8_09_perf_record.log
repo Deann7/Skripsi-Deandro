@@ -1,0 +1,2 @@
+[ perf record: Woken up 1 times to write data ]
+[ perf record: Captured and wrote 2.654 MB /home/dean/skripsi/results/causal_trace_campaign_20261019T1337Z/runs/run_sbi_mtls_permissive_ue8_09/run_sbi_mtls_permissive_ue8_09.perf.data (5401 samples) ]

@@ -1,0 +1,16 @@
+configs/open5gs-values.yaml
+open5gs-values-install.yaml
+configs/open5gs-values-aks.yaml
+configs/ueransim-gnb-values.yaml
+ueransim-gnb-values-install.yaml
+configs/ueransim-gnb-values-aks.yaml
+configs/istio-peerauthentication.yaml
+iperf3-server.yaml
+configs/iperf3-server-aks.yaml
+scripts/measure_attach_latency.py
+scripts/measure_attach_latency_aks.py
+scripts/measure_throughput.py
+scripts/measure_throughput_aks.py
+scripts/measure_resource_usage.py
+scripts/measure_resource_usage_aks.py
+scripts/run_onprem_load_sweep.py

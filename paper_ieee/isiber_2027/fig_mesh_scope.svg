@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Liberation Serif, Times New Roman, serif">
+<rect x="0" y="0" width="1000" height="420" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000000"/></marker><marker id="arrowg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect x="866" y="40" width="114" height="330" rx="12" fill="#c9c9c9" stroke="#000000" stroke-width="1.6" stroke-dasharray="5,5"/>
+<text x="923.0" y="356" text-anchor="middle" font-size="14" font-weight="normal" font-style="italic" fill="#000000">outside mesh</text>
+<rect x="378" y="40" width="462" height="330" rx="14" fill="#e9e9e9" stroke="#000000" stroke-width="2.2" stroke-dasharray="9,6"/>
+<text x="609.0" y="66" text-anchor="middle" font-size="19" font-weight="bold" font-style="normal" fill="#000000">Istio mesh — PeerAuthentication: PERMISSIVE</text>
+<rect x="15" y="150" width="110" height="90" rx="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="70.0" y="201.0" text-anchor="middle" font-size="22" font-weight="bold" font-style="normal" fill="#000000">UE</text>
+<rect x="170" y="150" width="110" height="90" rx="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="225.0" y="201.0" text-anchor="middle" font-size="22" font-weight="bold" font-style="normal" fill="#000000">gNB</text>
+<rect x="408" y="85" width="130" height="72" rx="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="473.0" y="115" text-anchor="middle" font-size="20" font-weight="bold" font-style="normal" fill="#000000">AMF</text>
+<text x="473.0" y="139" text-anchor="middle" font-size="14" font-weight="normal" font-style="normal" fill="#000000">(SBI + N2)</text>
+<rect x="408" y="225" width="420" height="100" rx="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="618.0" y="253" text-anchor="middle" font-size="19" font-weight="bold" font-style="normal" fill="#000000">9 other SBI NFs</text>
+<text x="618.0" y="279" text-anchor="middle" font-size="14" font-weight="normal" font-style="normal" fill="#000000">AUSF, BSF, NRF, NSSF, PCF,</text>
+<text x="618.0" y="299" text-anchor="middle" font-size="14" font-weight="normal" font-style="normal" fill="#000000">SCP, SMF, UDM, UDR</text>
+<rect x="882" y="90" width="82" height="58" rx="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="923.0" y="126" text-anchor="middle" font-size="18" font-weight="bold" font-style="normal" fill="#000000">UPF</text>
+<rect x="882" y="180" width="82" height="58" rx="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="923.0" y="202" text-anchor="middle" font-size="15" font-weight="bold" font-style="normal" fill="#000000">Mongo-</text>
+<text x="923.0" y="222" text-anchor="middle" font-size="15" font-weight="bold" font-style="normal" fill="#000000">DB</text>
+<line x1="125" y1="195.0" x2="170" y2="195.0" stroke="#000000" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="147.5" y="183.0" text-anchor="middle" font-size="14" font-weight="normal" font-style="italic" fill="#000000">RF-sim</text>
+<line x1="280" y1="195.0" x2="408" y2="124.6" stroke="#000000" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="344.0" y="165.0" text-anchor="middle" font-size="14" font-weight="normal" font-style="italic" fill="#000000">N2 / SCTP</text>
+<line x1="473.0" y1="157" x2="618.0" y2="225" stroke="#000000" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="581.0" y="177" text-anchor="middle" font-size="13" font-weight="normal" font-style="italic" fill="#000000">SBI / HTTP2</text>
+<text x="581.0" y="195" text-anchor="middle" font-size="13" font-weight="normal" font-style="italic" fill="#000000">(Envoy sidecar)</text>
+<line x1="828" y1="241" x2="882" y2="119.0" stroke="#555555" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrowg)"/>
+<line x1="828" y1="315" x2="882" y2="209.0" stroke="#555555" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrowg)"/>
+<text x="868" y="219" text-anchor="middle" font-size="12" font-weight="normal" font-style="italic" fill="#333333">N3/N4, DB</text>
+<text x="868" y="233" text-anchor="middle" font-size="12" font-weight="normal" font-style="italic" fill="#333333">(excluded)</text>
+<text x="609.0" y="354" text-anchor="middle" font-size="13.5" font-weight="normal" font-style="italic" fill="#000000">pod-IP discovery → some traffic falls to PassthroughCluster (plaintext)</text>
+</svg>

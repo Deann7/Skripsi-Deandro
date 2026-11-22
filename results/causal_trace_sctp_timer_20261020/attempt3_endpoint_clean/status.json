@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-10-20T01:57:30.998187Z",
+  "runs": 0,
+  "ue_rows": 0,
+  "ue_successes": 0,
+  "pdu_ge200ms": 0,
+  "test_failure": "RuntimeError('UE resolved no GNB IP, active gNB is 10.42.0.34')",
+  "restored": false,
+  "host_timer_ms": 200,
+  "amf_timer_ms": "200"
+}

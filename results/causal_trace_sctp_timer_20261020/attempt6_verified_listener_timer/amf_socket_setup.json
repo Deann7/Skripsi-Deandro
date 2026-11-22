@@ -1,0 +1,7 @@
+{
+  "at_utc": "2026-10-20T02:10:34.269358Z",
+  "amf_pod": "open5gs-amf-5cdfcb474d-nq6xj",
+  "restart_count_after": 3,
+  "daemon_pid_killed": 7,
+  "timer_readback_after_daemon_restart_ms": 20
+}

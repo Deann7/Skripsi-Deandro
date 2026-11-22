@@ -1,0 +1,4 @@
+campaign,intervention_description,runs,ues,attach_successes,pdu_spikes_ge_200ms,registration_median_of_run_medians_ms,registration_p95_of_run_medians_ms,registration_sd_of_run_medians_ms,pdu_median_of_run_medians_ms,pdu_p95_of_run_medians_ms,pdu_sd_of_run_medians_ms,total_median_of_run_medians_ms,total_p95_of_run_medians_ms,total_sd_of_run_medians_ms
+timer200_followup,causal_followup,10,80,80,2,94.25,137.32499999999993,22.671323051134202,43.75,50.375,4.661902329879224,142.0,187.29999999999998,22.810816147900834
+timer20_live_socket,attempt4_sysctl_changed_after_listener_open,10,80,80,2,81.25,102.875,9.98067577315729,35.75,42.275,3.7360852952433157,119.0,145.55,13.283343789205421
+timer20_amf_restarted,attempt6_sysctl_set_before_amf_socket,10,80,80,3,81.25,89.325,5.9695989070549045,38.0,48.52499999999999,6.622562444653378,126.25,138.92499999999998,13.921306611729294

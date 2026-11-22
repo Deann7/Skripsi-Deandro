@@ -1,0 +1,16 @@
+2026-10-19T21:05:44.767275250+07:00 [2026-10-19 14:05:44.767] [ngap] [debug] UE Context Release Command received
+2026-10-19T21:05:44.767303885+07:00 [2026-10-19 14:05:44.767] [rrc] [info] Releasing RRC connection for UE[9]
+2026-10-19T21:05:44.798228544+07:00 [2026-10-19 14:05:44.798] [ngap] [debug] UE Context Release Command received
+2026-10-19T21:05:44.798252430+07:00 [2026-10-19 14:05:44.798] [rrc] [info] Releasing RRC connection for UE[10]
+2026-10-19T21:05:46.913331284+07:00 [2026-10-19 14:05:46.912] [rrc] [debug] UE[11] new signal detected
+2026-10-19T21:05:46.913347906+07:00 [2026-10-19 14:05:46.912] [rrc] [debug] UE[12] new signal detected
+2026-10-19T21:05:46.913555753+07:00 [2026-10-19 14:05:46.913] [rrc] [info] RRC Setup for UE[11]
+2026-10-19T21:05:46.913565391+07:00 [2026-10-19 14:05:46.913] [rrc] [info] RRC Setup for UE[12]
+2026-10-19T21:05:46.913830018+07:00 [2026-10-19 14:05:46.913] [ngap] [debug] Initial NAS message received from UE[11]
+2026-10-19T21:05:46.913848805+07:00 [2026-10-19 14:05:46.913] [ngap] [debug] Initial NAS message received from UE[12]
+2026-10-19T21:05:46.977750887+07:00 [2026-10-19 14:05:46.977] [ngap] [debug] Initial Context Setup Request received
+2026-10-19T21:05:47.001351326+07:00 [2026-10-19 14:05:47.001] [ngap] [debug] Initial Context Setup Request received
+2026-10-19T21:05:47.020649704+07:00 [2026-10-19 14:05:47.020] [ngap] [info] PDU session resource(s) setup for UE[11] count[1]
+2026-10-19T21:05:47.039873351+07:00 [2026-10-19 14:05:47.039] [ngap] [info] PDU session resource(s) setup for UE[12] count[1]
+2026-10-19T21:05:47.228119253+07:00 [2026-10-19 14:05:47.228] [rls] [debug] UE[9] signal lost
+2026-10-19T21:05:47.228142021+07:00 [2026-10-19 14:05:47.228] [rls] [debug] UE[10] signal lost

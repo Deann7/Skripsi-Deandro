@@ -1,0 +1,1 @@
+{"outcome":"initial filtered-trace preflight failed before measured runs","cause":"AMF restarted and gNB association became stale","recovery":"UE count restored to 2; gNB restarted; NG Setup and 2/2 attach verified"}

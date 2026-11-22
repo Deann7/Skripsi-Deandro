@@ -1,0 +1,10 @@
+kampanye,platform,kondisi,n_ue,jumlah_run,median_ms,p95_ms,sd_ms,ci95_bawah,ci95_atas,selisih_ms_vs_baseline,overhead_persen,blok,timer_ms,run_valid,ue_sukses,ue_target,median_p95_pdu_ms,pdu_ge_200,jumlah_data_sack,data_sack_p95_ms
+E1,on-premises,baseline_no_mtls,2,20,30.5,51.0,5.481,29.5,32.5,,,baseline_no_mtls,,19,38,40,12.0,0,0,
+E1,on-premises,sidecar_plaintext,2,20,91.5,269.5,43.972,88.75,96.0,61.0,200.0,sidecar_plaintext,,18,36,40,33.5,2,0,
+E1,on-premises,sbi_mtls_permissive,2,20,96.0,145.0,17.456,93.0,113.0,65.5,214.7541,sbi_mtls_permissive,,19,38,40,39.0,0,0,
+E2,on-premises,baseline_no_mtls,1,10,224.0,226.0,2.312,221.0,226.0,,,A,200,10,10,10,210.5,10,86,207.166
+E2,on-premises,baseline_no_mtls,1,10,41.5,45.0,1.874,40.0,43.5,-182.5,-81.4732,B,20,10,10,10,28.5,0,90,21.439
+E2,on-premises,baseline_no_mtls,1,10,226.5,231.0,3.302,223.0,229.5,2.5,1.1161,A2,200,10,10,10,213.5,10,82,206.538
+E3,on-premises,baseline_no_mtls,2,10,32.25,37.5,2.767,30.75,35.0,,,A,200,10,20,20,14.0,0,157,206.626
+E3,on-premises,baseline_no_mtls,2,10,32.75,35.5,2.061,31.75,35.0,0.5,1.5504,B,20,10,20,20,14.0,0,160,21.322
+E3,on-premises,baseline_no_mtls,2,10,33.25,37.5,2.395,31.5,36.0,1.0,3.1008,A2,200,10,20,20,14.0,0,160,204.783

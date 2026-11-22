@@ -1,0 +1,9 @@
+{
+  "captured_utc": "2026-10-20T02:28:13.074Z",
+  "amf_pid": 898781,
+  "amf_tids": [
+    898781,
+    898782
+  ],
+  "trace_mode": "perf tracepoints, no sampling, per-event PID filters"
+}

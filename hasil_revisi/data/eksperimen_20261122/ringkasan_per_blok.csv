@@ -1,0 +1,13 @@
+kampanye,blok,kondisi,jumlah_run,ue_sukses,ue_target,median_total_ms,jumlah_spike
+E1,1_A,baseline_no_mtls,10,18,20,29.5,0
+E1,2_B,sidecar_plaintext,10,18,20,92.5,2
+E1,3_C,sbi_mtls_permissive,10,18,20,96.0,0
+E1,4_C,sbi_mtls_permissive,10,20,20,104.25,0
+E1,5_B,sidecar_plaintext,10,18,20,90.0,0
+E1,6_A,baseline_no_mtls,10,20,20,32.25,0
+E2,A,baseline_no_mtls,10,10,10,224.0,10
+E2,B,baseline_no_mtls,10,10,10,41.5,0
+E2,A2,baseline_no_mtls,10,10,10,226.5,10
+E3,A,baseline_no_mtls,10,20,20,32.25,0
+E3,B,baseline_no_mtls,10,20,20,32.75,0
+E3,A2,baseline_no_mtls,10,20,20,33.25,0

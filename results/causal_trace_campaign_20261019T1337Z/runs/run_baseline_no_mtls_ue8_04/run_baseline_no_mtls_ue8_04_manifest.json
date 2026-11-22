@@ -1,0 +1,215 @@
+{
+  "run_id": "run_baseline_no_mtls_ue8_04",
+  "condition": "baseline_no_mtls",
+  "concurrent_ues": 8,
+  "run_number": 4,
+  "preflight_only": false,
+  "started_at_utc": "2026-10-19T14:34:34.353Z",
+  "capture_ready_at_utc": "2026-10-19T14:34:35.355Z",
+  "finished_at_utc": "2026-10-19T14:34:45.658Z",
+  "start_monotonic_ns": 5039287068523,
+  "finish_monotonic_ns": 5050592043033,
+  "elapsed_seconds": 11.304975,
+  "expected_ues": 8,
+  "successful_ues": 8,
+  "pod_before": {
+    "open5gs-amf-5bcffcd4c5-bzc46": {
+      "ready": true,
+      "restarts": {
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-7d5b884c99-w9qcw": {
+      "ready": true,
+      "restarts": {
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-758dfbb667-9r5zd": {
+      "ready": true,
+      "restarts": {
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-h8tm5": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-5fb78db94c-mq655": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-5755cd7968-pqdnw": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-795b586dff-kc4n9": {
+      "ready": true,
+      "restarts": {
+        "open5gs-pcf": 0
+      }
+    },
+    "open5gs-scp-77b54fcd8-rzpfn": {
+      "ready": true,
+      "restarts": {
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-896b49484-cj76p": {
+      "ready": true,
+      "restarts": {
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-86b47b5d6f-vl467": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-54999d8669-xrq4l": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udr": 0
+      }
+    },
+    "open5gs-upf-dd99cb4c7-l8t2x": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-slpt8": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-lxq7t": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  },
+  "pod_after": {
+    "open5gs-amf-5bcffcd4c5-bzc46": {
+      "ready": true,
+      "restarts": {
+        "open5gs-amf": 0
+      }
+    },
+    "open5gs-ausf-7d5b884c99-w9qcw": {
+      "ready": true,
+      "restarts": {
+        "open5gs-ausf": 0
+      }
+    },
+    "open5gs-bsf-758dfbb667-9r5zd": {
+      "ready": true,
+      "restarts": {
+        "open5gs-bsf": 0
+      }
+    },
+    "open5gs-mongodb-766db86b48-h8tm5": {
+      "ready": true,
+      "restarts": {
+        "mongodb": 0
+      }
+    },
+    "open5gs-nrf-5fb78db94c-mq655": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nrf": 0
+      }
+    },
+    "open5gs-nssf-5755cd7968-pqdnw": {
+      "ready": true,
+      "restarts": {
+        "open5gs-nssf": 0
+      }
+    },
+    "open5gs-pcf-795b586dff-kc4n9": {
+      "ready": true,
+      "restarts": {
+        "open5gs-pcf": 0
+      }
+    },
+    "open5gs-scp-77b54fcd8-rzpfn": {
+      "ready": true,
+      "restarts": {
+        "open5gs-scp": 0
+      }
+    },
+    "open5gs-smf-896b49484-cj76p": {
+      "ready": true,
+      "restarts": {
+        "open5gs-smf": 0
+      }
+    },
+    "open5gs-udm-86b47b5d6f-vl467": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udm": 0
+      }
+    },
+    "open5gs-udr-54999d8669-xrq4l": {
+      "ready": true,
+      "restarts": {
+        "open5gs-udr": 0
+      }
+    },
+    "open5gs-upf-dd99cb4c7-l8t2x": {
+      "ready": true,
+      "restarts": {
+        "open5gs-upf": 0
+      }
+    },
+    "open5gs-webui-7bbbb9d978-slpt8": {
+      "ready": true,
+      "restarts": {
+        "open5gs-webui": 0
+      }
+    },
+    "ueransim-gnb-7596db45d6-lxq7t": {
+      "ready": true,
+      "restarts": {
+        "gnodeb": 0
+      }
+    }
+  },
+  "capture": {
+    "tcp_returncode": 0,
+    "perf_returncode": -15,
+    "pcap_bytes": 1074264,
+    "perf_bytes": 2617775,
+    "perf_script_exit": 0,
+    "perf_script_file": "run_baseline_no_mtls_ue8_04_perf_script.txt"
+  },
+  "ueransim_log_file": "load_sweep_diagnostic_logs/baseline_no_mtls/run_baseline_no_mtls_ue8_04__ue8_run04.log",
+  "failure_reasons": [],
+  "events": "Normal:Killing:ueransim-gnb-ues-6c98b97647-mfg5n x1; Normal:Scheduled:ueransim-gnb-ues-6c98b97647-wg95k x1; Normal:Pulling:ueransim-gnb-ues-6c98b97647-wg95k x1; Normal:Pulled:ueransim-gnb-ues-6c98b97647-wg95k x1; Normal:Created:ueransim-gnb-ues-6c98b97647-wg95k x1; Normal:Started:ueransim-gnb-ues-6c98b97647-wg95k x1; Normal:SuccessfulCreate:ueransim-gnb-ues-6c98b97647 x1",
+  "application_log_files": [
+    "run_baseline_no_mtls_ue8_04_perf_record.log",
+    "run_baseline_no_mtls_ue8_04_tcpdump.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-scp.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-udm.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-smf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-nrf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-nssf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-amf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-bsf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-ausf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-pcf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-upf.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__open5gs-udr.log",
+    "load_sweep_diagnostic_core_logs/baseline_no_mtls/ue8_run04/run_baseline_no_mtls_ue8_04__ueransim-gnb.log",
+    "load_sweep_diagnostic_logs/baseline_no_mtls/run_baseline_no_mtls_ue8_04__ue8_run04.log"
+  ]
+}

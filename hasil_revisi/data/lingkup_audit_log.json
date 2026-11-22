@@ -1,0 +1,18 @@
+{
+  "berkas_dibaca": 3997,
+  "berkas_log_txt_hash_unik": 2574,
+  "baris": {
+    "HTTP_400": 0,
+    "HTTP_403": 0,
+    "PAYLOAD_NOT_FORWARDED": 0,
+    "upstream_reset_before_response_started": 6
+  },
+  "baris_teks_unik": {
+    "HTTP_400": 0,
+    "HTTP_403": 0,
+    "PAYLOAD_NOT_FORWARDED": 0,
+    "upstream_reset_before_response_started": 6
+  },
+  "path_kandidat_counter": [],
+  "tidak_dibaca": []
+}

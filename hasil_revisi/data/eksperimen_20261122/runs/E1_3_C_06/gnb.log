@@ -1,0 +1,19 @@
+2026-11-22T13:18:42.013604843+07:00 [2026-11-22 06:18:42.013] [ngap] [info] PDU session resource(s) setup for UE[9] count[1]
+2026-11-22T13:18:42.105714232+07:00 [2026-11-22 06:18:42.105] [rls] [debug] UE[7] signal lost
+2026-11-22T13:18:42.105734730+07:00 [2026-11-22 06:18:42.105] [rls] [debug] UE[8] signal lost
+2026-11-22T13:18:43.189805018+07:00 [2026-11-22 06:18:43.189] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:18:43.189837477+07:00 [2026-11-22 06:18:43.189] [rrc] [info] Releasing RRC connection for UE[10]
+2026-11-22T13:18:43.216134762+07:00 [2026-11-22 06:18:43.216] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:18:43.216156902+07:00 [2026-11-22 06:18:43.216] [rrc] [info] Releasing RRC connection for UE[9]
+2026-11-22T13:18:45.159786918+07:00 [2026-11-22 06:18:45.159] [rrc] [debug] UE[11] new signal detected
+2026-11-22T13:18:45.159806954+07:00 [2026-11-22 06:18:45.159] [rrc] [debug] UE[12] new signal detected
+2026-11-22T13:18:45.160217327+07:00 [2026-11-22 06:18:45.160] [rrc] [info] RRC Setup for UE[11]
+2026-11-22T13:18:45.160346390+07:00 [2026-11-22 06:18:45.160] [rrc] [info] RRC Setup for UE[12]
+2026-11-22T13:18:45.160471868+07:00 [2026-11-22 06:18:45.160] [ngap] [debug] Initial NAS message received from UE[11]
+2026-11-22T13:18:45.160525505+07:00 [2026-11-22 06:18:45.160] [ngap] [debug] Initial NAS message received from UE[12]
+2026-11-22T13:18:45.177912710+07:00 [2026-11-22 06:18:45.177] [rls] [debug] UE[9] signal lost
+2026-11-22T13:18:45.177929691+07:00 [2026-11-22 06:18:45.177] [rls] [debug] UE[10] signal lost
+2026-11-22T13:18:45.234143942+07:00 [2026-11-22 06:18:45.233] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:18:45.271836173+07:00 [2026-11-22 06:18:45.271] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:18:45.295647595+07:00 [2026-11-22 06:18:45.295] [ngap] [info] PDU session resource(s) setup for UE[11] count[1]
+2026-11-22T13:18:45.315648119+07:00 [2026-11-22 06:18:45.315] [ngap] [info] PDU session resource(s) setup for UE[12] count[1]

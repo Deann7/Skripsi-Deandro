@@ -1,0 +1,28 @@
+NAMESPACE      NAME                                                       READY   STATUS    RESTARTS         AGE     IP             NODE                 NOMINATED NODE   READINESS GATES
+istio-system   istiod-59d575f656-7vnhw                                    1/1     Running   0                13h     10.42.0.26     dean-modern-14-c5m   <none>           <none>
+kube-system    coredns-54996dc9b4-xcpjk                                   1/1     Running   0                13h     10.42.0.25     dean-modern-14-c5m   <none>           <none>
+kube-system    local-path-provisioner-58d557dc48-zl4qr                    1/1     Running   0                13h     10.42.0.22     dean-modern-14-c5m   <none>           <none>
+kube-system    metrics-server-5b9b894ddc-j8t5d                            1/1     Running   0                13h     10.42.0.24     dean-modern-14-c5m   <none>           <none>
+kube-system    svclb-traefik-08e59a80-hqbvq                               2/2     Running   44 (6d19h ago)   61d     10.42.0.249    dean-modern-14-c5m   <none>           <none>
+kube-system    traefik-59b7647586-m5l9c                                   1/1     Running   0                13h     10.42.0.27     dean-modern-14-c5m   <none>           <none>
+monitoring     alertmanager-kube-prometheus-stack-alertmanager-0          2/2     Running   0                13h     10.42.0.31     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-grafana-7b84f574d9-hl4rq             3/3     Running   0                13h     10.42.0.28     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-kube-state-metrics-f86c785bd-qcbfk   1/1     Running   0                13h     10.42.0.29     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-operator-76d8dd58c6-bnh7l            1/1     Running   0                13h     10.42.0.23     dean-modern-14-c5m   <none>           <none>
+monitoring     kube-prometheus-stack-prometheus-node-exporter-kdz2h       1/1     Running   0                13h     192.168.1.30   dean-modern-14-c5m   <none>           <none>
+monitoring     prometheus-kube-prometheus-stack-prometheus-0              2/2     Running   0                13h     10.42.0.30     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-amf-5cdfcb474d-nq6xj                               2/2     Running   5 (27m ago)      12h     10.42.0.235    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-ausf-d6d6bcd5b-wzjfp                               2/2     Running   0                12h     10.42.0.230    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-bsf-5f776cc4d9-ns6zw                               2/2     Running   0                12h     10.42.0.233    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-mongodb-766db86b48-h8tm5                           1/1     Running   0                13h     10.42.0.42     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nrf-548b7c88bc-fc8xz                               2/2     Running   0                12h     10.42.0.226    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-nssf-7f459b6945-ws8vn                              2/2     Running   0                12h     10.42.0.231    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-pcf-7c5b5889f4-krnzq                               2/2     Running   2 (12h ago)      12h     10.42.0.228    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-scp-7f784fd869-nxxr8                               2/2     Running   0                12h     10.42.0.234    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-smf-56b8c7c654-fpmzz                               2/2     Running   0                12h     10.42.0.232    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udm-89f6d949f-b6tgv                                2/2     Running   0                12h     10.42.0.229    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-udr-5844985789-nz49h                               2/2     Running   2 (12h ago)      12h     10.42.0.227    dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-upf-dd99cb4c7-l8t2x                                1/1     Running   0                13h     10.42.0.33     dean-modern-14-c5m   <none>           <none>
+open5gs        open5gs-webui-7bbbb9d978-slpt8                             1/1     Running   0                13h     10.42.0.37     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-7596db45d6-kf8vv                              1/1     Running   0                24m     10.42.0.92     dean-modern-14-c5m   <none>           <none>
+open5gs        ueransim-gnb-ues-6f9769c4fc-cdzl5                          1/1     Running   0                2m20s   10.42.0.154    dean-modern-14-c5m   <none>           <none>

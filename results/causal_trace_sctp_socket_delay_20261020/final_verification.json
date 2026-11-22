@@ -1,0 +1,44 @@
+{
+  "verified_utc": "2026-10-20T02:58:41.249405+00:00",
+  "active_pods": 27,
+  "all_active_pods_ready": true,
+  "ue_deployment_replicas": 1,
+  "ue_args": [
+    "ue",
+    "-n",
+    "2"
+  ],
+  "peer_auth_modes": [
+    "PERMISSIVE"
+  ],
+  "amf_gnb_sctp_established": true,
+  "amf_sctp_socket_option_after_all_campaigns": {
+    "raw_hex": "00000000c800000002000000",
+    "assoc_id": 0,
+    "delay_ms": 200,
+    "frequency": 2
+  },
+  "campaign_statuses": {
+    "200ms_initial": "completed",
+    "20ms_intervention": "completed",
+    "200ms_reversal": "completed"
+  },
+  "final_2ue_attach_success": [
+    {
+      "imsi": "999700000000001",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 60.0,
+      "pdu_latency_ms": 43.0,
+      "total_attach_latency_ms": 103.0
+    },
+    {
+      "imsi": "999700000000002",
+      "success": 1,
+      "failure_reason": "",
+      "registration_latency_ms": 83.0,
+      "pdu_latency_ms": 41.0,
+      "total_attach_latency_ms": 124.0
+    }
+  ]
+}

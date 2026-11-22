@@ -1,0 +1,629 @@
+[
+  {
+    "run": "run_sbi_mtls_permissive_ue8_01",
+    "imsi": "999700000000001",
+    "pdu_ms": 240.0,
+    "registration_ms": 144.0,
+    "req_to_success_from_ue_log_ms": 240.00000953674316,
+    "tsn": 1365513705,
+    "data_ts_epoch": 1792463537.253305,
+    "sack_ts_epoch": 1792463537.460911,
+    "data_to_sack_ms": 207.60607719421387,
+    "data_to_sack_perf_window_s": 0.20760607719421387,
+    "amf_scheduler_events": 41,
+    "amf_wakeup_count": 8,
+    "amf_switch_in_count": 9,
+    "wake_to_dispatch_max_ms": 0.055999997130129486,
+    "wake_to_dispatch_p95_ms": 0.01300000076298602,
+    "amf_cpu_scheduled_ms": 4.114000010304153,
+    "data_line": "1792463537.253305 vethb8b3d583 Out IP 10.42.0.92.57203 > 10.42.0.235.38412: sctp (1) [SACK] [cum ack 1706413364] [a_rwnd 106174] [#gap acks 0] [#dup tsns 0] , (2) [DATA] (B)(E) [TSN: 1365513705] [SID: 7] [SSEQ 24] [PPID 0x3c] ",
+    "sack_line": "1792463537.460911 vethb8b3d583 P   IP 10.42.0.235.38412 > 10.42.0.92.57203: sctp (1) [SACK] [cum ack 1365513705] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] ",
+    "scheduler_excerpt": [
+      {
+        "t": 26675.348747,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.349607,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=011"
+      },
+      {
+        "t": 26675.349611,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.349898,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=wrk:worker_0 next_pid=300266 next_prio=120"
+      },
+      {
+        "t": 26675.352802,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=000"
+      },
+      {
+        "t": 26675.352858,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=containerd prev_pid=961362 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.35292,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=R ==> next_comm=containerd next_pid=29726 next_prio=120"
+      },
+      {
+        "t": 26675.352933,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=containerd prev_pid=29726 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.354236,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=kworker/0:2 next_pid=920134 next_prio=120"
+      },
+      {
+        "t": 26675.363088,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=011"
+      },
+      {
+        "t": 26675.363091,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.363268,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/11 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.364392,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=000"
+      },
+      {
+        "t": 26675.364405,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=wrk:worker_0 prev_pid=300266 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.364586,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.366182,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=008"
+      },
+      {
+        "t": 26675.366186,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.366372,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=containerd next_pid=959726 next_prio=120"
+      },
+      {
+        "t": 26675.367231,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26675.367236,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.367417,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.37302,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26675.373023,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.373269,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.561434,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26675.561444,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.562935,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      }
+    ]
+  },
+  {
+    "run": "run_sbi_mtls_permissive_ue8_01",
+    "imsi": "999700000000002",
+    "pdu_ms": 237.0,
+    "registration_ms": 148.0,
+    "req_to_success_from_ue_log_ms": 236.9999885559082,
+    "tsn": 1365513705,
+    "data_ts_epoch": 1792463537.253305,
+    "sack_ts_epoch": 1792463537.460911,
+    "data_to_sack_ms": 207.60607719421387,
+    "data_to_sack_perf_window_s": 0.20760607719421387,
+    "amf_scheduler_events": 41,
+    "amf_wakeup_count": 8,
+    "amf_switch_in_count": 9,
+    "wake_to_dispatch_max_ms": 0.055999997130129486,
+    "wake_to_dispatch_p95_ms": 0.01300000076298602,
+    "amf_cpu_scheduled_ms": 4.114000010304153,
+    "data_line": "1792463537.253305 vethb8b3d583 Out IP 10.42.0.92.57203 > 10.42.0.235.38412: sctp (1) [SACK] [cum ack 1706413364] [a_rwnd 106174] [#gap acks 0] [#dup tsns 0] , (2) [DATA] (B)(E) [TSN: 1365513705] [SID: 7] [SSEQ 24] [PPID 0x3c] ",
+    "sack_line": "1792463537.460911 vethb8b3d583 P   IP 10.42.0.235.38412 > 10.42.0.92.57203: sctp (1) [SACK] [cum ack 1365513705] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] ",
+    "scheduler_excerpt": [
+      {
+        "t": 26675.348747,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/10 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.349607,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=011"
+      },
+      {
+        "t": 26675.349611,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.349898,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=wrk:worker_0 next_pid=300266 next_prio=120"
+      },
+      {
+        "t": 26675.352802,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=000"
+      },
+      {
+        "t": 26675.352858,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=containerd prev_pid=961362 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.35292,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=R ==> next_comm=containerd next_pid=29726 next_prio=120"
+      },
+      {
+        "t": 26675.352933,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=containerd prev_pid=29726 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.354236,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=kworker/0:2 next_pid=920134 next_prio=120"
+      },
+      {
+        "t": 26675.363088,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=011"
+      },
+      {
+        "t": 26675.363091,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/11 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.363268,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/11 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.364392,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=000"
+      },
+      {
+        "t": 26675.364405,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=wrk:worker_0 prev_pid=300266 prev_prio=120 prev_state=S ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.364586,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.366182,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=008"
+      },
+      {
+        "t": 26675.366186,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.366372,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=containerd next_pid=959726 next_prio=120"
+      },
+      {
+        "t": 26675.367231,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26675.367236,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.367417,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.37302,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26675.373023,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.373269,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26675.561434,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26675.561444,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26675.562935,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      }
+    ]
+  },
+  {
+    "run": "run_sbi_mtls_permissive_ue8_02",
+    "imsi": "999700000000006",
+    "pdu_ms": 228.0,
+    "registration_ms": 51.0,
+    "req_to_success_from_ue_log_ms": 228.00016403198242,
+    "tsn": 1365513782,
+    "data_ts_epoch": 1792463549.544139,
+    "sack_ts_epoch": 1792463549.748911,
+    "data_to_sack_ms": 204.7719955444336,
+    "data_to_sack_perf_window_s": 0.2047719955444336,
+    "amf_scheduler_events": 13,
+    "amf_wakeup_count": 3,
+    "amf_switch_in_count": 3,
+    "wake_to_dispatch_max_ms": 0.0030000010156072676,
+    "wake_to_dispatch_p95_ms": 0.0029999973776284605,
+    "amf_cpu_scheduled_ms": 1.1250000061409082,
+    "data_line": "1792463549.544139 vethb8b3d583 Out IP 10.42.0.92.57203 > 10.42.0.235.38412: sctp (1) [SACK] [cum ack 1706413414] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] , (2) [DATA] (B)(E) [TSN: 1365513782] [SID: 1] [SSEQ 39] [PPID 0x3c] ",
+    "sack_line": "1792463549.748911 vethb8b3d583 P   IP 10.42.0.235.38412 > 10.42.0.92.57203: sctp (1) [SACK] [cum ack 1365513782] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] ",
+    "scheduler_excerpt": [
+      {
+        "t": 26687.644056,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=008"
+      },
+      {
+        "t": 26687.644059,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26687.6444,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26687.644585,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26687.644588,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26687.644636,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26687.849416,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=001"
+      },
+      {
+        "t": 26687.849419,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/1 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26687.850155,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/1 next_pid=0 next_prio=120"
+      }
+    ]
+  },
+  {
+    "run": "run_sbi_mtls_permissive_ue8_05",
+    "imsi": "999700000000005",
+    "pdu_ms": 227.0,
+    "registration_ms": 55.0,
+    "req_to_success_from_ue_log_ms": 226.99999809265137,
+    "tsn": 1365513998,
+    "data_ts_epoch": 1792463587.459661,
+    "sack_ts_epoch": 1792463587.660904,
+    "data_to_sack_ms": 201.24292373657227,
+    "data_to_sack_perf_window_s": 0.20124292373657227,
+    "amf_scheduler_events": 12,
+    "amf_wakeup_count": 3,
+    "amf_switch_in_count": 3,
+    "wake_to_dispatch_max_ms": 0.008000002708286047,
+    "wake_to_dispatch_p95_ms": 0.0040000013541430235,
+    "amf_cpu_scheduled_ms": 0.9510000018053688,
+    "data_line": "1792463587.459661 vethb8b3d583 Out IP 10.42.0.92.57203 > 10.42.0.235.38412: sctp (1) [SACK] [cum ack 1706413558] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] , (2) [DATA] (B)(E) [TSN: 1365513998] [SID: 7] [SSEQ 57] [PPID 0x3c] ",
+    "sack_line": "1792463587.660904 vethb8b3d583 P   IP 10.42.0.235.38412 > 10.42.0.92.57203: sctp (1) [SACK] [cum ack 1365513998] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] ",
+    "scheduler_excerpt": [
+      {
+        "t": 26725.559611,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=003"
+      },
+      {
+        "t": 26725.559615,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26725.559946,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26725.560102,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=003"
+      },
+      {
+        "t": 26725.560106,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26725.560147,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26725.761387,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=003"
+      },
+      {
+        "t": 26725.761395,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=kworker/3:0 prev_pid=956969 prev_prio=120 prev_state=I ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26725.761974,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120"
+      }
+    ]
+  },
+  {
+    "run": "run_sbi_mtls_permissive_ue8_07",
+    "imsi": "999700000000001",
+    "pdu_ms": 237.0,
+    "registration_ms": 50.0,
+    "req_to_success_from_ue_log_ms": 236.9999885559082,
+    "tsn": 1365514142,
+    "data_ts_epoch": 1792463610.68675,
+    "sack_ts_epoch": 1792463610.892907,
+    "data_to_sack_ms": 206.15696907043457,
+    "data_to_sack_perf_window_s": 0.20615696907043457,
+    "amf_scheduler_events": 15,
+    "amf_wakeup_count": 3,
+    "amf_switch_in_count": 4,
+    "wake_to_dispatch_max_ms": 0.008999999408842996,
+    "wake_to_dispatch_p95_ms": 0.0030000010156072676,
+    "amf_cpu_scheduled_ms": 1.2100000021746382,
+    "data_line": "1792463610.686750 vethb8b3d583 Out IP 10.42.0.92.57203 > 10.42.0.235.38412: sctp (1) [SACK] [cum ack 1706413654] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] , (2) [DATA] (B)(E) [TSN: 1365514142] [SID: 5] [SSEQ 75] [PPID 0x3c] ",
+    "sack_line": "1792463610.892907 vethb8b3d583 P   IP 10.42.0.235.38412 > 10.42.0.92.57203: sctp (1) [SACK] [cum ack 1365514142] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] ",
+    "scheduler_excerpt": [
+      {
+        "t": 26748.786742,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=010"
+      },
+      {
+        "t": 26748.786745,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/10 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26748.786755,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=R ==> next_comm=migration/10 next_pid=47 next_prio=0"
+      },
+      {
+        "t": 26748.786771,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26748.787038,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26748.787184,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=008"
+      },
+      {
+        "t": 26748.787185,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26748.787217,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26748.99342,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=008"
+      },
+      {
+        "t": 26748.993429,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/8 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26748.99433,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/8 next_pid=0 next_prio=120"
+      }
+    ]
+  },
+  {
+    "run": "run_sbi_mtls_permissive_ue8_09",
+    "imsi": "999700000000001",
+    "pdu_ms": 232.0,
+    "registration_ms": 106.0,
+    "req_to_success_from_ue_log_ms": 232.00011253356934,
+    "tsn": 1365514256,
+    "data_ts_epoch": 1792463634.273947,
+    "sack_ts_epoch": 1792463634.476901,
+    "data_to_sack_ms": 202.95405387878418,
+    "data_to_sack_perf_window_s": 0.20295405387878418,
+    "amf_scheduler_events": 22,
+    "amf_wakeup_count": 5,
+    "amf_switch_in_count": 5,
+    "wake_to_dispatch_max_ms": 0.01300000076298602,
+    "wake_to_dispatch_p95_ms": 0.0040000013541430235,
+    "amf_cpu_scheduled_ms": 2.260000001115259,
+    "data_line": "1792463634.273947 vethb8b3d583 Out IP 10.42.0.92.57203 > 10.42.0.235.38412: sctp (1) [SACK] [cum ack 1706413730] [a_rwnd 106335] [#gap acks 0] [#dup tsns 0] , (2) [DATA] (B)(E) [TSN: 1365514256] [SID: 7] [SSEQ 87] [PPID 0x3c] , (3) [DATA] (B)(E) [TSN: 1365514257] [SID: 6] [SSEQ 87] [PPID 0x3c] ",
+    "sack_line": "1792463634.476901 vethb8b3d583 P   IP 10.42.0.235.38412 > 10.42.0.92.57203: sctp (1) [SACK] [cum ack 1365514257] [a_rwnd 106496] [#gap acks 0] [#dup tsns 0] ",
+    "scheduler_excerpt": [
+      {
+        "t": 26772.370724,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/4 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26772.371524,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=007"
+      },
+      {
+        "t": 26772.371528,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26772.371787,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26772.37406,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=007"
+      },
+      {
+        "t": 26772.374063,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26772.374722,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26772.380654,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=007"
+      },
+      {
+        "t": 26772.380658,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26772.380804,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26772.386116,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=007"
+      },
+      {
+        "t": 26772.386119,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26772.386409,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120"
+      },
+      {
+        "t": 26772.577408,
+        "event": "sched:sched_wakeup",
+        "body": "comm=open5gs-amfd pid=946842 prio=120 target_cpu=007"
+      },
+      {
+        "t": 26772.577421,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=swapper/7 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=open5gs-amfd next_pid=946842 next_prio=120"
+      },
+      {
+        "t": 26772.578327,
+        "event": "sched:sched_switch",
+        "body": "prev_comm=open5gs-amfd prev_pid=946842 prev_prio=120 prev_state=S ==> next_comm=swapper/7 next_pid=0 next_prio=120"
+      }
+    ]
+  }
+]

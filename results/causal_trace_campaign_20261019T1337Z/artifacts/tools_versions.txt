@@ -1,0 +1,10 @@
+$ bash -lc k3s --version; kubectl version --client; tcpdump --version; perf --version; dpkg-query -W -f='${Package} ${Version}\n' containerd 2>/dev/null || true
+exit=0
+k3s version v1.36.3+k3s1 (5aed4d7b)
+go version go1.26.5
+Client Version: v1.36.3+k3s1
+Kustomize Version: v5.8.1
+tcpdump version 4.99.1
+libpcap version 1.10.1 (with TPACKET_V3)
+OpenSSL 3.0.2 15 Mar 2022
+perf version 6.8.12

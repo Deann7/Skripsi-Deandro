@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-10-20T01:57:13.801064Z",
+  "amf_pod": "open5gs-amf-5cdfcb474d-nq6xj",
+  "amf_pid": 300182,
+  "host_timer_before_ms": 200,
+  "amf_timer_before_ms": 200,
+  "experimental_timer_ms": 20,
+  "load": 8,
+  "condition": "mTLS PERMISSIVE",
+  "replicates_max": 10,
+  "approach": "wait for gNB replacement; remove terminating endpoint objects; verify sole DNS endpoint before starting UE"
+}

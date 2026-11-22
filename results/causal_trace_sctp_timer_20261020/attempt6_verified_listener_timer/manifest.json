@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-10-20T02:09:37.496609Z",
+  "amf_pod": "open5gs-amf-5cdfcb474d-nq6xj",
+  "container_restart_count_before": 2,
+  "host_timer_before_ms": 200,
+  "amf_timer_before_ms": 200,
+  "experimental_timer_ms": 20,
+  "load": 8,
+  "condition": "mTLS PERMISSIVE",
+  "max_runs": 10,
+  "intervention": "set AMF network namespace sack_timeout; kill only the open5gs-amfd child so entrypoint restarts it in the same pod namespace; verify container restart and timer readback before captures"
+}

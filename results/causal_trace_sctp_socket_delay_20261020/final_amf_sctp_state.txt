@@ -1,0 +1,4 @@
+State    Recv-Q Send-Q    Local Address:Port  Peer Address:Port Process                              
+LISTEN   0      5           10.42.0.235:38412      0.0.0.0:*     users:(("open5gs-amfd",pid=8,fd=8)) 
+ESTAB    0      0           10.42.0.235:38412   10.42.0.92:57203 users:(("open5gs-amfd",pid=8,fd=10))
+`- ESTAB 0      0      10.42.0.235%eth0:38412   10.42.0.92:57203 users:(("open5gs-amfd",pid=8,fd=10))

@@ -1,0 +1,24 @@
+$ bash -lc date -u --iso-8601=ns; date --iso-8601=ns; timedatectl status; timedatectl timesync-status
+exit=0
+2026-10-19T13:14:16,957087656+00:00
+2026-10-19T20:14:16,958066265+07:00
+               Local time: Mon 2026-10-19 20:14:17 WIB
+           Universal time: Mon 2026-10-19 13:14:17 UTC
+                 RTC time: Mon 2026-10-19 13:14:17
+                Time zone: Asia/Jakarta (WIB, +0700)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+       Server: 185.125.190.56 (ntp.ubuntu.com)
+Poll interval: 2min 8s (min: 32s; max 34min 8s)
+         Leap: normal
+      Version: 4
+      Stratum: 2
+    Reference: 1D586304
+    Precision: 1us (-25)
+Root distance: 5.423ms (max: 5s)
+       Offset: -1.200ms
+        Delay: 394.384ms
+       Jitter: 6.136ms
+ Packet count: 3
+    Frequency: -4.688ppm

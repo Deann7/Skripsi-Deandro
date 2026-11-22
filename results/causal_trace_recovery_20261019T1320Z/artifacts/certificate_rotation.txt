@@ -1,0 +1,1 @@
+time="2026-10-19T20:19:23+07:00" level=fatal msg="Error: service kubelet,kube-proxy,k3s-controller is not recognized"

@@ -1,0 +1,11 @@
+$ bash -lc for x in k3s kubectl crictl tcpdump tshark trace-cmd perf bpftrace; do command -v "$x" || true; done; k3s --version; kubectl version --client; dpkg-query -W -f="${Package} ${Version}\n" containerd.io containerd 2>/dev/null || true; ls /sys/kernel/tracing/events/sched 2>/dev/null; ls /sys/kernel/tracing/events/irq 2>/dev/null
+exit=2
+/usr/local/bin/k3s
+/usr/local/bin/kubectl
+/usr/local/bin/crictl
+/usr/bin/tcpdump
+/usr/bin/perf
+k3s version v1.36.3+k3s1 (5aed4d7b)
+go version go1.26.5
+Client Version: v1.36.3+k3s1
+Kustomize Version: v5.8.1

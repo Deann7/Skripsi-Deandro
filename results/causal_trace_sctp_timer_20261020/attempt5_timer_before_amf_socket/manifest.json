@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-10-20T02:02:30.012032Z",
+  "amf_pod": "open5gs-amf-5cdfcb474d-nq6xj",
+  "container_restart_count_before": 0,
+  "host_timer_before_ms": 200,
+  "amf_timer_before_ms": 200,
+  "experimental_timer_ms": 20,
+  "ue_count": 8,
+  "condition": "mTLS PERMISSIVE",
+  "runs_max": 10,
+  "intervention": "set netns timer then restart only AMF application container so the SCTP listening socket is created after the setting"
+}
