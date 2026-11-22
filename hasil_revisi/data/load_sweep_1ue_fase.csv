@@ -1,0 +1,7 @@
+kondisi,metrik,jumlah_ue,median_ms,minimum_ms,maksimum_ms,jumlah_ge_200ms
+baseline_no_mtls,reg_ms,20,25.0,23.0,26.0,0
+baseline_no_mtls,pdu_ms,20,217.0,214.0,222.0,20
+baseline_no_mtls,total_ms,20,242.0,240.0,246.0,20
+sbi_mtls_permissive,reg_ms,20,68.0,64.0,77.0,0
+sbi_mtls_permissive,pdu_ms,20,232.5,229.0,237.0,20
+sbi_mtls_permissive,total_ms,20,301.5,297.0,307.0,20

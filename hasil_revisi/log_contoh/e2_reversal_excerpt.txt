@@ -1,0 +1,14 @@
+E2_A_01: timer=200 ms, PDU=214.0 ms
+2026-11-22T13:36:51.515764659+07:00 [2026-11-22 06:36:51.515] [nas] [debug] Sending Registration Complete
+2026-11-22T13:36:51.515771822+07:00 [2026-11-22 06:36:51.515] [nas] [debug] Sending PDU Session Establishment Request
+2026-11-22T13:36:51.729963573+07:00 [2026-11-22 06:36:51.729] [nas] [info] PDU Session establishment is successful PSI[1]
+
+E2_B_01: timer=20 ms, PDU=28.0 ms
+2026-11-22T13:37:31.676788556+07:00 [2026-11-22 06:37:31.676] [nas] [debug] Sending Registration Complete
+2026-11-22T13:37:31.676795008+07:00 [2026-11-22 06:37:31.676] [nas] [debug] Sending PDU Session Establishment Request
+2026-11-22T13:37:31.704960364+07:00 [2026-11-22 06:37:31.704] [nas] [info] PDU Session establishment is successful PSI[1]
+
+E2_A2_01: timer=200 ms, PDU=217.0 ms
+2026-11-22T13:38:10.042738907+07:00 [2026-11-22 06:38:10.042] [nas] [debug] Sending Registration Complete
+2026-11-22T13:38:10.042747362+07:00 [2026-11-22 06:38:10.042] [nas] [debug] Sending PDU Session Establishment Request
+2026-11-22T13:38:10.259287674+07:00 [2026-11-22 06:38:10.259] [nas] [info] PDU Session establishment is successful PSI[1]

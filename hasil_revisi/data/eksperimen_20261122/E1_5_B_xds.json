@@ -1,0 +1,169 @@
+{
+  "peer_spec": {
+    "mtls": {
+      "mode": "DISABLE"
+    }
+  },
+  "xds": [
+    {
+      "pod": "open5gs-amf-7d54c8b95c-gm78s",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-ausf-74bf4d49b9-qjq7q",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-bsf-595fc9bd89-m2xj7",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-nrf-6749c88c4b-lhpdn",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-nssf-7b567b8b66-q2qj4",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-pcf-79f7f8585-7mvw2",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-scp-7f4b5f7b-zprn5",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-smf-57c654574c-vgqbc",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-udm-5cdc86457-7ws4z",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    },
+    {
+      "pod": "open5gs-udr-6c88d7dd84-thg9g",
+      "clusters": [
+        "outbound|7777||open5gs-amf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-ausf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-bsf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nrf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-nssf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-pcf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-scp-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-smf-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udm-sbi.open5gs.svc.cluster.local",
+        "outbound|7777||open5gs-udr-sbi.open5gs.svc.cluster.local"
+      ],
+      "tls_capable": []
+    }
+  ]
+}

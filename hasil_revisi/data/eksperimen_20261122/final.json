@@ -1,0 +1,235 @@
+{
+  "context": "default",
+  "peer_spec": {
+    "mtls": {
+      "mode": "PERMISSIVE"
+    }
+  },
+  "destination_rules_existing": [],
+  "nf_inject": {
+    "open5gs-amf": null,
+    "open5gs-ausf": null,
+    "open5gs-bsf": null,
+    "open5gs-nrf": null,
+    "open5gs-nssf": null,
+    "open5gs-pcf": null,
+    "open5gs-scp": null,
+    "open5gs-smf": null,
+    "open5gs-udm": null,
+    "open5gs-udr": null
+  },
+  "ue_args": [
+    "ue",
+    "-n",
+    "2"
+  ],
+  "pods": [
+    {
+      "name": "open5gs-amf-7d54c8b95c-h9kjh",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-amf",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-ausf-74bf4d49b9-lsgtg",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-ausf",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-bsf-595fc9bd89-mppkr",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-bsf",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-mongodb-766db86b48-j8djh",
+      "containers": [
+        {
+          "name": "mongodb",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-nrf-6749c88c4b-dg8xh",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-nrf",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-nssf-7b567b8b66-ll67k",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-nssf",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-pcf-79f7f8585-lj9pj",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-pcf",
+          "ready": true,
+          "restarts": 2
+        }
+      ]
+    },
+    {
+      "name": "open5gs-scp-7f4b5f7b-g7ml4",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-scp",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-smf-57c654574c-f8t8b",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-smf",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-udm-5cdc86457-fx7rb",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-udm",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-udr-6c88d7dd84-r64vs",
+      "containers": [
+        {
+          "name": "istio-proxy",
+          "ready": true,
+          "restarts": 0
+        },
+        {
+          "name": "open5gs-udr",
+          "ready": true,
+          "restarts": 2
+        }
+      ]
+    },
+    {
+      "name": "open5gs-upf-dd99cb4c7-n2c6r",
+      "containers": [
+        {
+          "name": "open5gs-upf",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "open5gs-webui-7bbbb9d978-76j58",
+      "containers": [
+        {
+          "name": "open5gs-webui",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "ueransim-gnb-7596db45d6-bc4pg",
+      "containers": [
+        {
+          "name": "gnodeb",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "ueransim-gnb-ues-6f9769c4fc-dhbvc",
+      "containers": [
+        {
+          "name": "ues",
+          "ready": true,
+          "restarts": 0
+        }
+      ]
+    }
+  ],
+  "matched_initial": {
+    "peer_spec": true,
+    "destination_rules_existing": true,
+    "nf_inject": true,
+    "ue_args": true
+  },
+  "attach_verified_2of2": true
+}

@@ -1,0 +1,29 @@
+SUMBER: reports/tahap2-istio-mtls.md, bagian 3.3. Cuplikan historis.
+
+
+### 3.3 Kecualikan pod non-SBI dari mesh
+
+Tambahkan annotation berikut ke masing-masing Deployment (patch `--set` Helm sesuai chart, atau `kubectl patch`):
+
+```bash
+# UPF, WebUI, MongoDB, UERANSIM (gNB+UE) -> keluar dari mesh sepenuhnya
+for dep in open5gs-upf open5gs-webui open5gs-mongodb; do
+  kubectl patch deployment "$dep" -n open5gs -p \
+    '{"spec":{"template":{"metadata":{"annotations":{"sidecar.istio.io/inject":"false"}}}}}'
+done
+
+kubectl patch deployment ueransim-gnb-ues -n open5gs -p \
+  '{"spec":{"template":{"metadata":{"annotations":{"sidecar.istio.io/inject":"false"}}}}}'
+kubectl patch deployment ueransim-gnb -n open5gs -p \
+  '{"spec":{"template":{"metadata":{"annotations":{"sidecar.istio.io/inject":"false"}}}}}'
+```
+
+```bash
+# AMF -> tetap di-mesh (butuh mTLS di sisi SBI), tapi exclude port N2/NGAP (SCTP 38412) dari Envoy
+kubectl patch deployment open5gs-amf -n open5gs -p \
+  '{"spec":{"template":{"metadata":{"annotations":{
+    "traffic.sidecar.istio.io/excludeInboundPorts":"38412",
+    "traffic.sidecar.istio.io/excludeOutboundPorts":"38412"
+  }}}}}'
+```
+

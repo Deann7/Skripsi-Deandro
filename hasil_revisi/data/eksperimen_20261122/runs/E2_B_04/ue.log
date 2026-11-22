@@ -1,0 +1,30 @@
+2026-11-22T13:37:42.857177795+07:00 GNB_IP: 10.42.0.141
+2026-11-22T13:37:42.858417013+07:00 Launching ue: nr-ue -c ue.yaml
+2026-11-22T13:37:42.860958442+07:00 UERANSIM v3.2.6
+2026-11-22T13:37:42.861461320+07:00 [2026-11-22 06:37:42.861] [nas] [info] UE switches to state [MM-DEREGISTERED/PLMN-SEARCH]
+2026-11-22T13:37:42.861872683+07:00 [2026-11-22 06:37:42.861] [rrc] [debug] New signal detected for cell[1], total [1] cells in coverage
+2026-11-22T13:37:42.861991478+07:00 [2026-11-22 06:37:42.861] [nas] [info] Selected plmn[999/70]
+2026-11-22T13:37:42.861997048+07:00 [2026-11-22 06:37:42.861] [rrc] [info] Selected cell plmn[999/70] tac[1] category[SUITABLE]
+2026-11-22T13:37:42.862016573+07:00 [2026-11-22 06:37:42.861] [nas] [info] UE switches to state [MM-DEREGISTERED/PS]
+2026-11-22T13:37:42.862023646+07:00 [2026-11-22 06:37:42.862] [nas] [info] UE switches to state [MM-DEREGISTERED/NORMAL-SERVICE]
+2026-11-22T13:37:42.862025960+07:00 [2026-11-22 06:37:42.862] [nas] [debug] Initial registration required due to [MM-DEREG-NORMAL-SERVICE]
+2026-11-22T13:37:42.862042450+07:00 [2026-11-22 06:37:42.862] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-11-22T13:37:42.862044163+07:00 [2026-11-22 06:37:42.862] [nas] [debug] Sending Initial Registration
+2026-11-22T13:37:42.862090677+07:00 [2026-11-22 06:37:42.862] [nas] [info] UE switches to state [MM-REGISTER-INITIATED]
+2026-11-22T13:37:42.862093472+07:00 [2026-11-22 06:37:42.862] [rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:37:42.862335168+07:00 [2026-11-22 06:37:42.862] [rrc] [info] RRC connection established
+2026-11-22T13:37:42.862340137+07:00 [2026-11-22 06:37:42.862] [rrc] [info] UE switches to state [RRC-CONNECTED]
+2026-11-22T13:37:42.862342622+07:00 [2026-11-22 06:37:42.862] [nas] [info] UE switches to state [CM-CONNECTED]
+2026-11-22T13:37:42.865778866+07:00 [2026-11-22 06:37:42.865] [nas] [debug] Authentication Request received
+2026-11-22T13:37:42.868358224+07:00 [2026-11-22 06:37:42.868] [nas] [debug] Security Mode Command received
+2026-11-22T13:37:42.868374303+07:00 [2026-11-22 06:37:42.868] [nas] [debug] Selected integrity[2] ciphering[0]
+2026-11-22T13:37:42.874183072+07:00 [2026-11-22 06:37:42.874] [nas] [debug] Registration accept received
+2026-11-22T13:37:42.874193801+07:00 [2026-11-22 06:37:42.874] [nas] [info] UE switches to state [MM-REGISTERED/NORMAL-SERVICE]
+2026-11-22T13:37:42.874196496+07:00 [2026-11-22 06:37:42.874] [nas] [debug] Sending Registration Complete
+2026-11-22T13:37:42.874198480+07:00 [2026-11-22 06:37:42.874] [nas] [info] Initial Registration is successful
+2026-11-22T13:37:42.874200593+07:00 [2026-11-22 06:37:42.874] [nas] [debug] Sending PDU Session Establishment Request
+2026-11-22T13:37:42.874215841+07:00 [2026-11-22 06:37:42.874] [nas] [debug] UAC access attempt is allowed for identity[0], category[MO_sig]
+2026-11-22T13:37:42.895152055+07:00 [2026-11-22 06:37:42.895] [nas] [debug] Configuration Update Command received
+2026-11-22T13:37:42.902831833+07:00 [2026-11-22 06:37:42.902] [nas] [debug] PDU Session Establishment Accept received
+2026-11-22T13:37:42.902842322+07:00 [2026-11-22 06:37:42.902] [nas] [info] PDU Session establishment is successful PSI[1]
+2026-11-22T13:37:42.913302960+07:00 [2026-11-22 06:37:42.913] [app] [info] Connection setup for PDU session[1] is successful, TUN interface[uesimtun0, 10.45.0.39] is up.

@@ -1,0 +1,52 @@
+data/eksperimen_20261122/runs/E1_1_A_02/ue.log
+2026-11-22T13:01:37.122222227+07:00 GNB_IP: 10.42.0.26
+2026-11-22T13:01:37.126856848+07:00 [2026-11-22 06:01:37.126] [999700000000001|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:01:37.126861317+07:00 [2026-11-22 06:01:37.126] [999700000000002|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:01:45.260948568+07:00 [2026-11-22 06:01:45.260] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:01:45.261079987+07:00 [2026-11-22 06:01:45.261] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:01:47.129153973+07:00 [2026-11-22 06:01:47.129] [999700000000002|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:01:47.130083538+07:00 [2026-11-22 06:01:47.130] [999700000000001|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:01:48.135121860+07:00 [2026-11-22 06:01:48.135] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:01:48.136108644+07:00 [2026-11-22 06:01:48.136] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+
+data/eksperimen_20261122/runs/E1_2_B_02/ue.log
+2026-11-22T13:09:42.358448926+07:00 GNB_IP: 10.42.0.42
+2026-11-22T13:09:42.363576973+07:00 [2026-11-22 06:09:42.363] [999700000000002|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:09:42.363582595+07:00 [2026-11-22 06:09:42.363] [999700000000001|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:09:50.523652120+07:00 [2026-11-22 06:09:50.523] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:09:50.726335598+07:00 [2026-11-22 06:09:50.726] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:09:52.366152453+07:00 [2026-11-22 06:09:52.366] [999700000000002|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:09:52.366166139+07:00 [2026-11-22 06:09:52.366] [999700000000001|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:09:53.372096826+07:00 [2026-11-22 06:09:53.372] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:09:53.372120081+07:00 [2026-11-22 06:09:53.372] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:09:55.574150799+07:00 [2026-11-22 06:09:55.574] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+
+data/eksperimen_20261122/runs/E1_3_C_03/ue.log
+2026-11-22T13:17:59.194674984+07:00 GNB_IP: 10.42.0.64
+2026-11-22T13:17:59.200044793+07:00 [2026-11-22 06:17:59.199] [999700000000001|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:17:59.200174657+07:00 [2026-11-22 06:17:59.200] [999700000000002|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:18:01.202652811+07:00 [2026-11-22 06:18:01.202] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:18:01.202866251+07:00 [2026-11-22 06:18:01.202] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:18:03.602108531+07:00 [2026-11-22 06:18:03.602] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:18:03.603082563+07:00 [2026-11-22 06:18:03.603] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:18:04.200160751+07:00 [2026-11-22 06:18:04.200] [999700000000002|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:18:04.201076042+07:00 [2026-11-22 06:18:04.201] [999700000000001|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:18:05.804106344+07:00 [2026-11-22 06:18:05.804] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:18:05.805054724+07:00 [2026-11-22 06:18:05.805] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:18:34.212119294+07:00 [2026-11-22 06:18:34.212] [999700000000002|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:18:34.213047906+07:00 [2026-11-22 06:18:34.213] [999700000000001|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+
+data/eksperimen_20261122/runs/E1_5_B_13/ue.log
+2026-11-22T13:26:42.940006502+07:00 GNB_IP: 10.42.0.86
+2026-11-22T13:26:42.944622957+07:00 [2026-11-22 06:26:42.944] [999700000000002|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:26:42.944640100+07:00 [2026-11-22 06:26:42.944] [999700000000001|rrc] [debug] Sending RRC Setup Request
+2026-11-22T13:26:46.949664197+07:00 [2026-11-22 06:26:46.949] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:26:46.949694875+07:00 [2026-11-22 06:26:46.949] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:26:47.945116700+07:00 [2026-11-22 06:26:47.945] [999700000000002|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:26:47.946045438+07:00 [2026-11-22 06:26:47.946] [999700000000001|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:26:49.549189670+07:00 [2026-11-22 06:26:49.549] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:26:49.550092849+07:00 [2026-11-22 06:26:49.550] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:26:51.751145101+07:00 [2026-11-22 06:26:51.751] [999700000000002|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:26:51.752054813+07:00 [2026-11-22 06:26:51.752] [999700000000001|nas] [error] PLMN selection failure, no cells in coverage
+2026-11-22T13:27:17.957124171+07:00 [2026-11-22 06:27:17.957] [999700000000002|rrc] [error] Cell selection failure, no suitable or acceptable cell found
+2026-11-22T13:27:17.958103017+07:00 [2026-11-22 06:27:17.958] [999700000000001|rrc] [error] Cell selection failure, no suitable or acceptable cell found

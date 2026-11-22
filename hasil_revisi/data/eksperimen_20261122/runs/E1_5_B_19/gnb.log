@@ -1,0 +1,18 @@
+2026-11-22T13:27:39.013190175+07:00 [2026-11-22 06:27:39.013] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:27:39.035314201+07:00 [2026-11-22 06:27:39.035] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:27:39.053827428+07:00 [2026-11-22 06:27:39.053] [ngap] [info] PDU session resource(s) setup for UE[15] count[1]
+2026-11-22T13:27:39.070974647+07:00 [2026-11-22 06:27:39.070] [ngap] [info] PDU session resource(s) setup for UE[16] count[1]
+2026-11-22T13:27:40.965241351+07:00 [2026-11-22 06:27:40.965] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:27:40.965264957+07:00 [2026-11-22 06:27:40.965] [rrc] [info] Releasing RRC connection for UE[16]
+2026-11-22T13:27:40.987545362+07:00 [2026-11-22 06:27:40.987] [ngap] [debug] UE Context Release Command received
+2026-11-22T13:27:40.987561714+07:00 [2026-11-22 06:27:40.987] [rrc] [info] Releasing RRC connection for UE[15]
+2026-11-22T13:27:42.164563857+07:00 [2026-11-22 06:27:42.164] [rrc] [debug] UE[17] new signal detected
+2026-11-22T13:27:42.164631706+07:00 [2026-11-22 06:27:42.164] [rrc] [debug] UE[18] new signal detected
+2026-11-22T13:27:42.165062969+07:00 [2026-11-22 06:27:42.165] [rrc] [info] RRC Setup for UE[18]
+2026-11-22T13:27:42.165079601+07:00 [2026-11-22 06:27:42.165] [rrc] [info] RRC Setup for UE[17]
+2026-11-22T13:27:42.165249595+07:00 [2026-11-22 06:27:42.165] [ngap] [debug] Initial NAS message received from UE[17]
+2026-11-22T13:27:42.165270676+07:00 [2026-11-22 06:27:42.165] [ngap] [debug] Initial NAS message received from UE[18]
+2026-11-22T13:27:42.209332221+07:00 [2026-11-22 06:27:42.209] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:27:42.231218047+07:00 [2026-11-22 06:27:42.231] [ngap] [debug] Initial Context Setup Request received
+2026-11-22T13:27:42.251961052+07:00 [2026-11-22 06:27:42.251] [ngap] [info] PDU session resource(s) setup for UE[17] count[1]
+2026-11-22T13:27:42.270350887+07:00 [2026-11-22 06:27:42.270] [ngap] [info] PDU session resource(s) setup for UE[18] count[1]

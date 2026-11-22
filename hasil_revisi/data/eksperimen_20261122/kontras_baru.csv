@@ -1,0 +1,8 @@
+kampanye,perlakuan,pembanding,selisih_ms,ci95_selisih_bawah,ci95_selisih_atas,overhead_persen,ci95_overhead_bawah,ci95_overhead_atas
+E1,sidecar_plaintext,baseline_no_mtls,61.0,57.5,65.5,200.0,177.6923,220.0
+E1,sbi_mtls_permissive,sidecar_plaintext,4.5,-0.5,23.5,4.918,-0.5208,26.257
+E1,sbi_mtls_permissive,baseline_no_mtls,65.5,62.0,83.5,214.7541,193.8462,283.0508
+E2,B,A,-182.5,-186.0,-179.0,-81.4732,-82.3009,-80.5804
+E2,A2,A,2.5,-2.5,7.0,1.1161,-1.1086,3.125
+E3,B,A,0.5,-2.5,3.0,1.5504,-7.1429,9.6
+E3,A2,A,1.0,-2.0,4.25,3.1008,-5.7143,13.3858
